@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+*.log
+*.tmp
+runs/
+raw_logs/
+evidence/
+*.pcap
+*.evtx
+*.zip
+*.7z

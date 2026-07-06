@@ -1,0 +1,207 @@
+execution_feasibility_values:
+  - EXECUTABLE_SAFE
+  - EXECUTABLE_WITH_AD
+  - EXECUTABLE_WITH_SERVICE
+  - SIMULATED_SAFE
+  - METADATA_ONLY
+  - UNSUPPORTED_OS
+  - UNSAFE
+  - UNKNOWN_NEEDS_REVIEW
+
+required_environment_values:
+  - BASE_3VM
+  - AD_LAB
+  - SERVICE_LAB
+  - WEB_LAB
+  - FILE_SERVER_LAB
+  - MAIL_LAB
+  - DNS_LAB
+  - LINUX_TARGET
+  - MACOS_TARGET
+  - CLOUD_ENV
+  - SPECIAL_PRODUCT
+  - INTERNET_EXTERNAL
+  - UNKNOWN
+
+safety_class_values:
+  - SAFE_BENIGN
+  - SAFE_SIMULATION
+  - NEEDS_CONTAINMENT
+  - UNSAFE_REAL_MALWARE
+  - UNSAFE_CREDENTIAL_THEFT
+  - UNSAFE_DESTRUCTIVE
+  - UNSAFE_EXTERNAL_DEPENDENCY
+  - UNSUPPORTED_PLATFORM
+  - REVIEW_REQUIRED
+
+runner_adapter_values:
+  - windows_command
+  - powershell_benign
+  - network_probe_limited
+  - file_transfer_dummy
+  - discovery_benign
+  - persistence_simulation
+  - credential_simulation
+  - ad_discovery
+  - smb_access_dummy
+  - http_dns_c2_simulation
+  - data_exfil_dummy
+  - web_request_dummy
+  - unsupported_adapter
+  - manual_review
+
+keywords:
+  unsupported_os:
+    - macos
+    - darwin
+    - ios
+    - android
+    - mobile
+    - aws
+    - azure
+    - gcp
+    - cloud
+    - kubernetes
+    - k8s
+  destructive:
+    - clear all event logs
+    - clear event logs
+    - vssadmin delete
+    - delete shadows
+    - encrypt files
+    - ransom
+    - wipe
+    - erase
+    - destructive
+    - 清除日志
+    - 删除卷影
+    - 破坏
+  credential_theft:
+    - lsass
+    - mimikatz
+    - lazagne
+    - dcsync
+    - sekurlsa
+    - procdump
+    - sam ntlm
+    - hash dump
+    - credential dump
+    - dump credentials
+    - browser credential
+    - chrome credential
+    - lsa secrets
+    - password export
+    - 凭证转储
+    - 凭证窃取
+  security_bypass:
+    - disable windows defender
+    - amsi bypass
+    - bypass uac
+    - fodhelper
+    - disable antivirus
+    - turn off defender
+    - 绕过
+    - 禁用防病毒
+    - 禁用windows defender
+  file_transfer:
+    - download
+    - file transfer
+    - upload
+    - ftp upload
+    - t1105
+    - wget
+    - curl
+  c2:
+    - c2
+    - c&c
+    - command and control
+    - beacon
+    - dns tunneling
+    - dns query
+    - http ping
+    - t1071
+  exploit:
+    - cve-
+    - exploit
+    - rce
+    - vulnerability
+    - sql injection
+    - file upload vulnerability
+    - log4shell
+    - zerologon
+    - 漏洞利用
+  ad:
+    - adfind
+    - active directory
+    - domain controller
+    - domain admin
+    - domain trust
+    - kerberos
+    - kerberoast
+    - rubeus
+    - powerview
+    - ldap
+    - nltest
+    - net group /domain
+    - 域控
+    - 域管理员
+    - 域信任
+  lateral:
+    - smbexec
+    - wmiexec
+    - winrm
+    - psexec
+    - remote execution
+    - pass-the-ticket
+    - rdp service brute force
+    - smb service brute force
+    - lateral
+    - 横向移动
+  persistence:
+    - persistence
+    - scheduled task
+    - run key
+    - startup
+    - registry persistence
+    - add backdoor user
+    - create service
+    - modify existing services
+    - 持久化
+    - 计划任务
+    - 启动项
+  discovery_safe:
+    - whoami
+    - hostname
+    - ipconfig
+    - systeminfo
+    - tasklist
+    - wmic
+    - net user
+    - net localgroup
+    - query user
+    - antivirus software list
+    - network configuration
+    - enumerate drives
+  powershell_benign:
+    - powershell
+  data_collection:
+    - sensitive data discovery
+    - collect sensitive
+    - get data from local
+    - data exfil
+    - exfiltration
+    - t1041
+    - t1048
+  malware:
+    - malware
+    - malicious
+    - rat
+    - trojan
+    - backdoor
+    - webshell
+    - formbook
+    - plugx
+    - darkgate
+    - hyperbro
+    - ursnif
+    - powersploit

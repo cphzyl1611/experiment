@@ -1,0 +1,1245 @@
+﻿playbook_id,action_id,action_name,warning
+6000002,6000002-S02-A003,net localgroup - user discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S01-A002,GRIFFON malicious document delivery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S01-A003,SERVHELPER ISO/LNK delivery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S02-A001,DarkGate RAT download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S02-A002,PlugX RAT download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S02-A003,HyperBro RAT download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S03-A001,Nishang system information collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S03-A003,WMIEXEC remote execution,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S03-A004,CVE-2016-0167 kernel LPE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S03-A005,EMPIRE token impersonation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S03-A009,DumpThatLsass LSASS dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S04-A001,Adfind AD enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S04-A002,nltest domain enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S05-A002,Mimikatz download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S06-A003,Mimikatz PowerShell execute,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S06-A004,Pass-the-Ticket attack,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S07-A002,IE/APPDATA browser credential data,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S07-A003,VSS SAM file copy,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S07-A004,vssadmin delete shadows,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000003,6000003-S08-A002,URSNIF registry persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S02-A001,whoami / net groups / systeminfo / tasklist,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S02-A002,WMIEXEC remote execution,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S02-A003,Enumerate drives / AV software via WMI,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S02-A005,Psgetsystem token impersonation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S03-A002,Disable Windows Defender (variant 2),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S03-A003,Disable Windows Defender (variant 3),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S04-A002,Chrome credential data extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S04-A003,Browser history collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S04-A005,Compress collected data,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S04-A006,Certutil obfuscation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S04-A007,AES encrypt collected data,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S05-A002,StorSyncSvc scheduled task persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S05-A004,Clear event logs (variant 1),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S05-A005,Clear event logs (variant 2),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S06-A001,Frp SOCKS tunnel setup,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S06-A005,Tongda OA RCE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S07-A001,SERVHELPER domain check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S07-A002,EMPIRE GPO discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S07-A003,comsvcs.dll LSASS dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S07-A004,nltest DC list,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S07-A005,StandIn DC discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S08-A002,Zerologon SharpZeroLogon,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S08-A004,Pass-the-Ticket attack,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S09-A001,GOSECRETSDUMP NTDS dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S09-A002,ntdsutil NTDS dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S09-A003,VSS SAM file copy,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S01-A002,TRICKBOT macro malicious document,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S02-A001,Revenge RAT download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S02-A002,SHELLSTING download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S02-A003,CROSSC2 download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S02-A004,PlugX download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S03-A001,VerifierEnumerateResource shellcode injection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S03-A002,SymEnumProcesses shellcode injection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S04-A001,PowerShell constrained language bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S04-A002,Zone identifier information collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S04-A003,Office file collection via PowerShell,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S04-A004,Screenshot capture,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S04-A006,Adfind AD enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S04-A008,StandIn DC discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S05-A001,Fodhelper UAC bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S05-A002,Sdclt.exe UAC bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S05-A003,RPC SYSTEM elevation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S05-A004,JuicyPotato token impersonation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S06-A002,VBS startup persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S07-A001,Browser history collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S07-A003,APPDATA credential collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S07-A005,WinRAR compress collected data,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S07-A006,C2 POST with AES+Base64,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S07-A007,Data chunking for exfiltration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S08-A001,Ldapquery domain credential enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S08-A002,Password file search,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S08-A003,Mimikatz LSB steganography bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S08-A005,Mimikatz credential dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S09-A001,SharpStrike lateral movement,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S09-A002,SharpNoPSExec lateral movement,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S09-A006,Mimikatz Pass-the-Ticket,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S11-A003,ADFIND results upload,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S12-A002,Event log clear,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S12-A003,Vssadmin shadow copy delete,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S12-A004,Fake evidence planting,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000006,6000006-S12-A005,Wbadmin backup delete,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S01-A001,PUPYRAT phishing link,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S01-A002,ROOTSAW malicious attachment,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S01-A003,TRICKBOT macro document,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S01-A004,ThinkPHP RCE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S01-A005,PHPCMS RCE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S02-A004,MANGOPUNCH C2 communication,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S03-A001,PS history / whoami / systeminfo,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S03-A002,WMIC software/disk/user enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S03-A003,WMIEXEC remote execution,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S03-A004,AV/VM detection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S04-A001,Psgetsystem token impersonation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S04-A002,CMSTPLUA UAC bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S04-A003,EMPIRE token impersonation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S05-A001,BCDEdit safeboot modification,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S06-A001,Admin account activation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S06-A002,Backdoor user creation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S06-A003,Add user to admin group,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S06-A004,Service creation persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S06-A005,Scheduled task persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S07-A001,LSA secrets dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S07-A002,Password file search,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S07-A003,Browser credentials via AGENTTESLA,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S07-A004,Outlook credentials extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S07-A005,Keylogger deployment,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S08-A001,Ping network discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S08-A002,JScript system analysis,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S08-A004,Domain admin list enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S08-A005,DC discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S08-A007,Domain admin enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S09-A002,APPDATA data collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S09-A003,Browser history collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S09-A004,USB data theft,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S10-A001,Email exfiltration via TASERFIRE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S11-A001,Shadow copy delete,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S11-A002,Local account password change,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000007,6000007-S11-A004,Event log clear,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S01-A001,Phishing email with malicious attachment (x4),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S01-A002,WAF scan (reconnaissance),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S01-A003,ESXi scan (reconnaissance),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S02-A001,Shellcode execution via process injection (x3),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S02-A002,Infected driver loading,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S02-A003,C2 POST communication,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S03-A001,PS sysinfo / whoami / Nishang collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S03-A002,User list enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S03-A003,JScript system analysis,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S03-A005,Domain group enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S03-A006,AV software query,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S04-A002,Sherlock LPE enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S04-A003,CVE-2021-42278 NoPac domain privilege escalation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S05-A001,Defender exclusion path query,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S05-A003,.NET assembly AMSI/ETW bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S05-A005,WDigest plaintext credential enable,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S05-A007,AGENTTESLA credential theft,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S06-A001,Sensitive data discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S06-A002,Office file collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S06-A003,Clipboard data capture,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S06-A004,Browser history collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S06-A005,Compress collected data,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S06-A006,Hidden files discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S07-A003,FTP PII data upload,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S08-A002,Backdoor user creation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S08-A003,Scheduled task persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000008,6000008-S09-A003,Wbadmin backup delete,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S01-A001,SPIKERUSH phishing email,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S01-A005,Esafenet RCE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S03-A001,WMIC AV list query,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S03-A002,AMSI bypass (Matt Graebers),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S03-A003,Zone identifier collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S03-A004,whoami,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S03-A005,System language check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S03-A006,AV product check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S03-A007,Browser history collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S06-A002,Windows Defender disable,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S06-A004,Windows Firewall disable,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S07-A001,StorSyncSvc registry key persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S07-A002,Add guest as admin,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S07-A004,RunOnce registry persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S08-A001,Invoke-Mimikatz credential dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S08-A002,Mimikatz tool execution,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S08-A003,DonPAPI credential extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S08-A005,Screenshot capture,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S08-A006,Firefox credentials extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S08-A007,Chrome credentials extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S09-A002,Frp SOCKS tunnel,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S09-A005,Tongda OA auth bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S09-A006,PINGCASTLE AD enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S09-A008,DCOM lateral movement,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S10-A001,URSNIF Outlook email collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S10-A004,Network share data collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S11-A001,Shadow copy delete,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S11-A002,Stop services,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S11-A003,Wbadmin backup delete,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000009,6000009-S11-A004,Msiexec file delete,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S01-A007,NIKTO web scan,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S01-A010,ThinkPHP LFI,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S02-A001,EtwpCreateEtwThread shellcode,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S02-A002,JALSI shellcode injection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S02-A005,DLL injection via taskmgr,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S02-A006,C2 POST communication,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S03-A001,systeminfo collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S03-A002,Netview domain enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S03-A004,Zone identifier collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S03-A007,AV WMI query,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S03-A008,SharpChromium credential extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S04-A001,Winpeas LPE enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S04-A002,CVE-2016-0167 kernel LPE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S04-A004,Fodhelper UAC bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S05-A001,GPO Defender disable,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S05-A004,PowerShell download bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S06-A002,Mimikatz download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S07-A001,Lazagne browser credentials,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S07-A002,URSNIF Thunderbird credentials,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S07-A003,URSNIF Outlook credentials,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S07-A005,AGENTTESLA credential theft,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S07-A006,USB data theft,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S07-A007,Network share data collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S07-A008,Browser history collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S08-A002,AES encrypt and segment data,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S09-A002,BLUSTEALER C2 exfiltration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S10-A001,VBS startup persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S10-A003,Userinit registry persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S10-A004,Backdoor user creation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S11-A002,Ping network discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S11-A003,Zerologon SharpZeroLogon,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S11-A004,Kerberoasting via Rubeus,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S11-A007,Pass-the-Ticket attack,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S11-A008,SharpAttack lateral movement,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S11-A009,SharpNoPSExec lateral movement,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S12-A003,Timestamp modification,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000010,6000010-S12-A004,Delete network share,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S01-A002,WAF fingerprint scan,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S01-A004,ThinkPHP RCE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S01-A005,Phishing redirect chain,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S02-A002,Nimcall shellcode injection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S02-A005,Beacon DNS TXT record C2,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S03-A001,Sandbox/VM DLL check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S03-A002,VM registry check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S03-A003,AV product check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S03-A004,net localgroup enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S03-A005,PS sysinfo collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S03-A006,User list enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S03-A008,Disk info collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S04-A001,JuicyPotato token impersonation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S04-A004,Winpeas LPE enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S04-A005,BCDEdit safeboot modification,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S05-A003,StorSyncSvc service persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S06-A001,Lazagne email credentials,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S06-A002,DonPAPI credential extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S06-A004,Mimikatz credential dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S06-A006,Screenshot capture,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S06-A007,Keylogger deployment,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S07-A001,PowerView SMB share enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S07-A002,SharpMapExec SMB lateral movement,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S07-A006,Pass-the-Ticket attack,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S07-A007,SharpAttack logged users,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S07-A008,PAExec lateral movement,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S07-A009,SharpStrike lateral movement,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S08-A002,URSNIF Outlook email collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S08-A003,URSNIF Outlook file collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S08-A005,Network share data collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S08-A006,Chrome credentials extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S08-A007,Compress collected data,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S10-A001,Wbadmin backup delete,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S10-A002,Shadow copy WMI delete,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S10-A003,HTA file delete,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000011,6000011-S10-A004,Local account password change,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S01-A002,WordPress plugin SQL dump exploit,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S01-A003,Stable Diffusion WebUI RCE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S01-A005,Nmap WAF detection scan,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S02-A001,CROSSC2 download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S02-A004,BitRAT EXE download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S03-A003,DLL injection via taskmgr,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S03-A005,AV WMI query,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S03-A006,BCDEdit safeboot modification,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S03-A007,PS constrained language mode bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S04-A001,Seatbelt system info collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S04-A002,Disk info via PowerShell,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S04-A003,whoami via PowerShell,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S04-A004,systeminfo collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S04-A005,Adfind domain info collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S05-A001,Sherlock LPE enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S05-A003,Mango tool LPE check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S05-A004,sdclt.exe UAC bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S06-A001,NANOCORE enable RDP,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S06-A002,Registry persistence (RasConMan),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S06-A003,Startup folder persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S07-A001,AGENTTESLA Outlook credentials,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S07-A002,Keylogger via GetAsyncKeyState,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S07-A003,SqlDumper LSASS dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S07-A004,Gsecdump credential dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S08-A001,Kerberoasting via Rubeus,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S09-A002,FLATSHELL data exfiltration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000013,6000013-S09-A003,NEWPASS C2 data exfiltration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S01-A003,HCM CMS arbitrary file upload,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S01-A004,WAF reconnaissance scan,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S02-A001,SysUpdate malware drop,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S02-A003,C2 POST communication,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S02-A004,Proxy configuration for C2,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S03-A001,AV product check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S03-A002,AMSI bypass via DLL hijack,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S03-A003,cURL file download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S03-A004,Screenshot capture,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S03-A005,whoami,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S03-A006,Zone identifier collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S04-A001,Adfind AD enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S04-A002,File and directory enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S04-A003,VM environment check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S04-A004,SharpChromium credential extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S04-A005,IE memory dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S05-A002,Crypto wallet file search,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S05-A004,WinRAR compress collected data,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S07-A003,Userinit registry persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S07-A004,VBS startup persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S08-A002,AES encrypt files,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S08-A003,Stop services,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000014,6000014-S08-A004,Clear event logs,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S01-A004,Firefox browser exploit,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S02-A001,NimShellcodeFluctuation injection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S02-A002,VBA macro shellcode injection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S02-A003,WSL bash execution,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S02-A004,Download .cab payload,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S03-A001,CVE-2024-30088 LPE download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S03-A002,CVE-2024-37726 LPE download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S03-A003,Mimikatz download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S04-A002,Netstat AMSI bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S04-A003,Netview domain info,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S04-A004,systeminfo collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S05-A003,CVE-2016-0167 kernel LPE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S06-A001,MPSEvtMan registry persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S06-A003,Backdoor account creation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S06-A004,Enable RDP,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S07-A001,SHARPCHROME credential extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S07-A002,IE credentials extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S07-A004,PsTools keylogger deployment,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S07-A006,Minidump LSASS credential dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S08-A003,Suo5 proxy tunnel,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S10-A001,Remove local account,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000015,6000015-S10-A003,Stop services,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000016,6000016-S01-A001,STEELDROP phishing email,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000016,6000016-S01-A005,CHINACHOP webshell upload,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000016,6000016-S04-A001,Passcat tool execution,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000016,6000016-S04-A002,systeminfo collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000016,6000016-S04-A003,whoami via PowerShell,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000016,6000016-S04-A005,AV product check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000016,6000016-S05-A001,cURL file download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000016,6000016-S05-A003,Sherlock LPE enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000016,6000016-S05-A005,DazzleUP LPE tool,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000016,6000016-S07-A001,Sensitive data discovery via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000016,6000016-S07-A002,PGP private key collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000016,6000016-S07-A004,Compress collected data,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000016,6000016-S07-A005,Encrypt files with Encryptor.exe,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000017,6000017-S02-A001,NimShellcodeFluctuation shellcode,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000017,6000017-S03-A004,AV WMI query,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000017,6000017-S03-A005,Sandbox/VM DLL check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000017,6000017-S04-A001,Sherlock LPE enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000017,6000017-S04-A002,sdclt.exe UAC bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000017,6000017-S04-A003,Scheduled task persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000017,6000017-S05-A003,Invoke-WCMDump credential extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000017,6000017-S05-A005,AGENTTESLA Outlook credentials,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000017,6000017-S06-A002,Pass-the-Ticket via Mimikatz,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000017,6000017-S06-A004,Zerologon SharpZeroLogon,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000017,6000017-S06-A005,Domain admin enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000017,6000017-S08-A001,Shadow copy delete via shadow.bat,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000017,6000017-S08-A002,Wbadmin backup delete,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000017,6000017-S08-A004,Remove local account via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000018,6000018-S01-A006,IceWarp WebMail RCE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000018,6000018-S03-A002,Memory info discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000018,6000018-S03-A004,ps process list,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000018,6000018-S05-A001,Linux persistence technique,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000018,6000018-S05-A002,Cron job persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000018,6000018-S05-A004,RC script persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000018,6000018-S06-A002,SecretScanner sensitive data scan,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000018,6000018-S06-A003,AES-CBC data encryption,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000018,6000018-S07-A001,Steal files via C2 channel,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000019,6000019-S01-A005,C99Shell PHP webshell upload,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000019,6000019-S03-A004,BCDEdit safeboot modification,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000019,6000019-S04-A002,Zone identifier collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000019,6000019-S04-A003,Local volume enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000019,6000019-S04-A004,Local admin enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000019,6000019-S04-A005,WiFi password extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000019,6000019-S05-A003,Pass-the-Ticket via Mimikatz,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000019,6000019-S05-A004,Createdump LSASS dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000019,6000019-S08-A002,Scheduled task persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000019,6000019-S08-A003,RunOnce registry persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000019,6000019-S08-A004,Shadow copy delete via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000020,6000020-S02-A003,ThinkPHP RCE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000020,6000020-S02-A004,WordPress plugin exploit,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000020,6000020-S03-A001,C2 encoded file retrieval,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000020,6000020-S04-A001,PS constrained language mode bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000020,6000020-S04-A002,whoami via PowerShell,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000020,6000020-S04-A003,tasklist /v process enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000020,6000020-S04-A004,AV product check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000020,6000020-S05-A002,CVE-2016-0167 kernel LPE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000020,6000020-S06-A002,VSS SAM file copy,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000020,6000020-S06-A004,Compress collected data,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000020,6000020-S07-A001,Timestamp modification via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000021,6000021-S05-A002,Scheduled task via Run key (elevated),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000021,6000021-S06-A001,Sherlock LPE enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000021,6000021-S07-A002,INTERNALMONOLOGUE credential extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000021,6000021-S08-A002,Mimikatz via LSB steganography,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000021,6000021-S09-A001,DOGCALL system info collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000021,6000021-S09-A002,systeminfo collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000023,6000023-S02-A005,JSRat webshell upload,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000023,6000023-S04-A001,AV files/folders check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000023,6000023-S04-A002,whoami domain/username,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000023,6000023-S04-A003,ver OS version check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000023,6000023-S04-A004,AV WMI query via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000023,6000023-S05-A001,Sherlock LPE enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000023,6000023-S05-A002,Psgetsystem SYSTEM elevation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000023,6000023-S06-A003,Scheduled task persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000023,6000023-S07-A002,Email PST file enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000023,6000023-S07-A004,SharpWeb browser credentials,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000023,6000023-S07-A005,SHARPHOUND AD session dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000023,6000023-S09-A001,FTP PII data upload,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000023,6000023-S10-A002,Wbadmin backup delete,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000023,6000023-S10-A003,Vssadmin shadow copy delete,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000024,6000024-S03-A001,HellsGateNim shellcode injection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000024,6000024-S04-A001,WMIC running processes,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000024,6000024-S04-A002,ADRecon domain info collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000024,6000024-S05-A002,ver OS version check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000024,6000024-S06-A001,Kill process via PowerShell,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000024,6000024-S07-A001,Mimikatz via NimRunPE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000024,6000024-S07-A002,LSASecretDumper credential extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000024,6000024-S07-A003,SharpADUserIP RDP users enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000024,6000024-S07-A004,Lazagne email credentials dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000024,6000024-S07-A005,CredentialKatz Chrome credentials,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000025,6000025-S04-A002,Hidden PowerShell system info,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000025,6000025-S04-A004,URSNIF IE data collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000025,6000025-S04-A005,WMIC installed patches,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000025,6000025-S05-A003,Winpeas privilege escalation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000025,6000025-S06-A001,Add guest as local admin,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000025,6000025-S06-A004,NANOCORE enable RDP,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000026,6000026-S02-A002,MOUSEISLAND HTTP GET C2,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000026,6000026-S03-A001,JScript target system analysis,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000026,6000026-S03-A002,Sharpsploit DACL listing,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000026,6000026-S03-A003,PowerShell system info collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000026,6000026-S05-A006,Pass-the-Ticket via Mimikatz,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000026,6000026-S07-A002,PS sensitive data identification,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000027,6000027-S02-A003,ThinkPHP RCE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000027,6000027-S05-A003,qprocess process info,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000027,6000027-S06-A001,Sherlock LPE enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000027,6000027-S07-A001,Trickbot scheduled task,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000027,6000027-S08-A004,CookieKatz Chrome cookie theft,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000027,6000027-S08-A006,SARDONIC DC enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000028,6000028-S03-A002,whoami username query,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000028,6000028-S03-A003,ipconfig /all network config,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000028,6000028-S03-A004,tasklist /v process list,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000028,6000028-S03-A005,AGENTTESLA WMI system info,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000028,6000028-S04-A003,WSHRAT privilege escalation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000028,6000028-S05-A001,APC early bird injection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000028,6000028-S05-A005,DumpNParse LSASS credential extraction,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000028,6000028-S06-A001,PS chunk data for exfiltration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000028,6000028-S07-A004,Msiexec delete files,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000029,6000029-S01-A001,TRICKBOT BLM phishing attachment,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000029,6000029-S03-A001,nslookup C2 DNS query,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000029,6000029-S03-A002,C2 encoded file retrieval,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000029,6000029-S04-A002,AGENTTESLA WMI system info,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000029,6000029-S04-A003,SharpAttack domain system info,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000029,6000029-S04-A004,Security software via tasklist,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000029,6000029-S06-A002,Mimikatz credential collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000029,6000029-S06-A004,URSNIF Outlook files collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000029,6000029-S07-A002,Ufida NC Cloud RCE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000029,6000029-S08-A002,Steal data from network shares via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000031,6000031-S02-A004,Saltstack CVE-2020-16846 RCE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000031,6000031-S04-A001,Adfind domain/OS info,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000031,6000031-S04-A002,Chrome bookmarks enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000031,6000031-S04-A004,WMIC running processes,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000031,6000031-S04-A005,WMIC installed patches,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000031,6000031-S05-A001,CredentialKatz Edge credentials,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000031,6000031-S05-A003,Mimikatz credential collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000031,6000031-S06-A002,Adalanche collector domain discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000032,6000032-S04-A002,Security controls process/service check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000032,6000032-S05-A003,Kill process via PowerShell,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000033,6000033-S04-A004,AGENTTESLA WMI system info,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000033,6000033-S05-A001,Privilege escalation vulnerability enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000033,6000033-S06-A001,Invoke-SMBAutoBrute credential check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000033,6000033-S06-A002,Chrome credentials via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000034,6000034-S02-A003,Flask/Jinja2 SSTI,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000034,6000034-S02-A005,Behinder webshell upload (JSON),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000034,6000034-S03-A002,JuicyPotato privilege escalation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000034,6000034-S03-A003,Security controls process/service check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000034,6000034-S04-A003,Nishang virtual environment check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000034,6000034-S04-A005,Netview domain info collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000034,6000034-S05-A001,WMIC software discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000034,6000034-S05-A004,Cryptocurrency wallet credential collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000034,6000034-S05-A005,URSNIF IE data collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000034,6000034-S06-A004,COM hijacking via InprocServer32,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000035,6000035-S03-A001,Hide DLL via ADS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000035,6000035-S03-A003,RegisterApplicationRecoveryCallback shellcode,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000035,6000035-S04-A002,systeminfo detailed config,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000035,6000035-S04-A003,PS current user query,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000035,6000035-S04-A004,PS system services discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000035,6000035-S06-A001,COM object hijacking,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000035,6000035-S06-A002,RunOnce registry key persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000035,6000035-S07-A001,Get-GPPPassword credential dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000035,6000035-S07-A003,InternalMonologue in-memory execution,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000035,6000035-S08-A003,SharpRDP remote command execution,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000036,6000036-S01-A003,Coronavirus phishing attachment,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000036,6000036-S05-A004,Target system info collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000036,6000036-S06-A003,LAZAGNE credential stealing,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000036,6000036-S06-A005,CookieKatz Chrome cookie theft,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000036,6000036-S07-A002,SharpRDP remote command execution,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000037,6000037-S01-A001,Adobe Experience Manager info disclosure,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000037,6000037-S02-A003,Godzilla webshell upload (JSPX),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000037,6000037-S02-A004,NC reverse shell,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000037,6000037-S03-A004,systeminfo OS version,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000037,6000037-S04-A002,JuicyPotato privilege escalation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000037,6000037-S06-A001,WMIC remote process execution,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000037,6000037-S06-A003,SharpRDP remote command execution,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000039,6000039-S01-A004,Nmap WAF detection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000039,6000039-S02-A002,fastjson 1.2.76-1.2.80 RCE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000039,6000039-S02-A003,ThinkPHP 5.0.23 RCE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000039,6000039-S03-A001,Godzilla webshell upload (JSP),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000039,6000039-S04-A002,ver OS version,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000039,6000039-S04-A004,systeminfo OS version,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000039,6000039-S06-A001,Winpeas privilege escalation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000039,6000039-S06-A002,JuicyPotato privilege escalation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000039,6000039-S07-A002,ChromeStealer Chrome credentials,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000039,6000039-S07-A004,Compress victim system data,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000040,6000040-S02-A002,ThinkPHP RCE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000040,6000040-S03-A001,Kinsing miner C2 command,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000040,6000040-S03-A002,Kinsing defense evasion,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000040,6000040-S03-A003,Kinsing information discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000040,6000040-S03-A004,uname system distribution info,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000040,6000040-S05-A001,Kinsing credential access,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000040,6000040-S05-A003,Kinsing attack execution,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000041,6000041-S04-A001,whoami via CMD,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000041,6000041-S04-A002,systeminfo OS version to file,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000041,6000041-S04-A003,Obfuscated PowerView domain discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000041,6000041-S04-A004,Registry VM detection query,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000041,6000041-S05-A003,Chrome credentials via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000042,6000042-S04-A004,JScript target system analysis,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000042,6000042-S05-A001,Privilege escalation vulnerability enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000042,6000042-S05-A003,sdclt.exe UAC bypass,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000043,6000043-S03-A001,SharpAwareness host info enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000043,6000043-S03-A002,ADRecon domain info collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000043,6000043-S03-A003,Chrome bookmarks enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000043,6000043-S03-A004,Nishang virtual environment check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000043,6000043-S04-A001,Privilege escalation vulnerability enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000043,6000043-S04-A002,PS system services discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000043,6000043-S05-A004,CookieKatz Edge cookie theft,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000044,6000044-S05-A002,Seatbelt browser info collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000044,6000044-S05-A003,Screenshot capture via Screenshooter,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000044,6000044-S05-A004,Video capture via Screenshooter,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000046,6000046-S03-A002,SitRep system info collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000046,6000046-S06-A001,Vssadmin delete shadow copies,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S01-A005,APT-U2653 beacon phishing attachment,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S02-A001,Minibike backdoor ZIP download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S02-A002,Minibike backdoor ISO download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S02-A003,Minibike backdoor ZIP download (variant 1),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S02-A004,Minibike backdoor DLL download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S02-A005,Minibus backdoor DLL download,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S03-A001,Bypass PowerShell execution policy,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S04-A001,Audio device list via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S04-A002,Video capture via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S04-A003,Disk info via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S05-A003,Modify Userinit registry key,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S06-A001,PAExec remote command execution,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S06-A002,SharpAttack logged-in users check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S06-A003,atexec lateral movement,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S07-A001,Empty recycle bin,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000047,6000047-S07-A004,Delete shadow copies via WMI,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000048,6000048-S03-A001,APT-C-60 WPS promecefpluginhost.exe hijack,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000048,6000048-S06-A001,SeTrustedCredmanAccessPrivilege credential dump,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000048,6000048-S07-A001,Nbtscan.exe network scan,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S01-A006,METERPRETER Word macro phishing,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S02-A001,Nishang virtual environment check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S02-A004,Get-DomainController via obfuscated PowerView,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S02-A005,AD organizational unit discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S03-A002,File system permission vulnerability discovery,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S03-A003,CVE-2019-1458 kernel LPE,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S03-A004,DazzleUP privilege escalation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S04-A001,Nishang Get-PassHints,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S04-A003,USB data theft via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S04-A004,SharpMove remote command execution,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S05-A001,TRUECORE scheduled task creation,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S05-A003,DOUBLEPIPE .lnk file persistence,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S06-A002,HAVANACRYPT delete encrypted files,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S06-A003,Remove local account via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000049,6000049-S06-A004,Delete backups via Wbadmin,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000050,6000050-S04-A002,Seatbelt system info collection,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000050,6000050-S04-A005,Software discovery via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000050,6000050-S05-A001,PowerView local admin access check,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000050,6000050-S06-A004,Enable RDP via Netsh,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000051,6000051-S04-A001,systeminfo domain info,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000051,6000051-S04-A003,Security software via tasklist,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000051,6000051-S04-A004,Browser listening via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000051,6000051-S05-A003,Fodhelper UAC bypass (CMD),No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000051,6000051-S06-A001,WireTap screenshot capture,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000051,6000051-S06-A005,Steal data from network shares via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000054,6000054-S05-A001,Nishang Get-PassHints,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000054,6000054-S05-A002,Email PST file enumeration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000054,6000054-S05-A003,Browser listening via PS,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000054,6000054-S07-A002,Encrypt file via Encryptor.exe,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000055,6000055-S02-A004,CVE-2023-36025 malicious URL file bypass SmartScreen,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000056,6000056-S07-A002,ICMP tunnel-based exfiltration,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000058,6000058-S01-A003,APT38 SMOOTHRIDE watering hole,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000058,6000058-S07-A001,Collecting Cryptocurrency Wallets via findstr,No matching JSON action found; action_type/os/description may remain UNKNOWN.
+6000004,6000004-S06-A002,X-Scan port scan,"Missing fields: l1_domain, l4_name"
+6000004,6000004-S06-A003,MASSCAN port scan,"Missing fields: l1_domain, l4_name"
+6000008,6000008-S01-A002,WAF scan (reconnaissance),"Missing fields: l1_domain, l4_name"
+6000008,6000008-S01-A003,ESXi scan (reconnaissance),"Missing fields: l1_domain, l4_name"
+6000008,6000008-S01-A004,X-Scan port scan,"Missing fields: l1_domain, l4_name"
+6000010,6000010-S01-A005,X-Scan port scan,"Missing fields: l1_domain, l4_name"
+6000010,6000010-S01-A006,XRAY vulnerability scan,"Missing fields: l1_domain, l4_name"
+6000010,6000010-S01-A007,NIKTO web scan,"Missing fields: l1_domain, l4_name"
+6000011,6000011-S01-A001,X-Scan port scan,"Missing fields: l1_domain, l4_name"
+6000011,6000011-S01-A002,WAF fingerprint scan,"Missing fields: l1_domain, l4_name"
+6000013,6000013-S01-A005,Nmap WAF detection scan,"Missing fields: l1_domain, l4_name"
+6000014,6000014-S01-A004,WAF reconnaissance scan,"Missing fields: l1_domain, l4_name"
+6000017,6000017-S01-A005,WAFW00F WAF detection scan,"Missing fields: l1_domain, l4_name"
+6000018,6000018-S01-A003,NIKTO website enumeration,"Missing fields: l1_domain, l4_name"
+6000018,6000018-S01-A004,WAFW00F WAF detection,"Missing fields: l1_domain, l4_name"
+6000020,6000020-S01-A001,Nmap host liveness detection,"Missing fields: l1_domain, l4_name"
+6000020,6000020-S01-A002,Masscan port scanning,"Missing fields: l1_domain, l4_name"
+6000020,6000020-S01-A003,Nmap service version scan,"Missing fields: l1_domain, l4_name"
+6000020,6000020-S01-A004,Metasploit log4shell vulnerability scan,"Missing fields: l1_domain, l4_name"
+6000023,6000023-S01-A001,VMware ESXi CVE-2019-5544 scan,"Missing fields: l1_domain, l4_name"
+6000023,6000023-S01-A002,NIKTO website enumeration,"Missing fields: l1_domain, l4_name"
+6000023,6000023-S01-A003,GRABBER.PY backup search,"Missing fields: l1_domain, l4_name"
+6000023,6000023-S01-A004,SHELLSHOCK CVE-2014-6271 detection,"Missing fields: l1_domain, l4_name"
+6000024,6000024-S01-A001,NMAP/MSSQL default credential scan,"Missing fields: l1_domain, l4_name"
+6000024,6000024-S01-A002,GRABBER.PY backup search,"Missing fields: l1_domain, l4_name"
+6000024,6000024-S01-A003,VMware ESXi CVE-2019-5544 scan,"Missing fields: l1_domain, l4_name"
+6000025,6000025-S01-A001,Modbus/TCP device fingerprinting,"Missing fields: l1_domain, l4_name"
+6000026,6000026-S01-A001,Modbus/TCP device fingerprinting,"Missing fields: l1_domain, l4_name"
+6000026,6000026-S06-A003,Nmap RDP port scan,"Missing fields: l1_domain, l4_name"
+6000027,6000027-S01-A001,TCP common port scanning,"Missing fields: l1_domain, l4_name"
+6000027,6000027-S01-A002,Modbus/TCP device fingerprinting,"Missing fields: l1_domain, l4_name"
+6000027,6000027-S01-A003,GRABBER.PY backup search,"Missing fields: l1_domain, l4_name"
+6000027,6000027-S01-A004,WAFW00F WAF detection,"Missing fields: l1_domain, l4_name"
+6000028,6000028-S01-A001,TCP common port scanning,"Missing fields: l1_domain, l4_name"
+6000028,6000028-S01-A003,Nmap WAF fingerprint detection,"Missing fields: l1_domain, l4_name"
+6000031,6000031-S01-A001,Nmap HTTP directory enumeration,"Missing fields: l1_domain, l4_name"
+6000031,6000031-S01-A002,Nmap WAF detection,"Missing fields: l1_domain, l4_name"
+6000031,6000031-S01-A003,GRABBER.PY backup search,"Missing fields: l1_domain, l4_name"
+6000032,6000032-S01-A005,UDP RDP port scan,"Missing fields: l1_domain, l4_name"
+6000033,6000033-S07-A001,Nmap SMB safe mode scan,"Missing fields: l1_domain, l4_name"
+6000034,6000034-S01-A001,Nmap HTTP directory enumeration,"Missing fields: l1_domain, l4_name"
+6000034,6000034-S01-A002,TCP random port scan,"Missing fields: l1_domain, l4_name"
+6000037,6000037-S01-A004,GRABBER.PY backup search,"Missing fields: l1_domain, l4_name"
+6000039,6000039-S01-A001,TCP well-known port scan,"Missing fields: l1_domain, l4_name"
+6000039,6000039-S01-A002,RDP CVE-2019-0708 scan,"Missing fields: l1_domain, l4_name"
+6000039,6000039-S01-A003,SQLMap Oracle fingerprinting,"Missing fields: l1_domain, l4_name"
+6000039,6000039-S01-A004,Nmap WAF detection,"Missing fields: l1_domain, l4_name"
+6000040,6000040-S01-A001,GRABBER.PY file inclusion scan,"Missing fields: l1_domain, l4_name"
+6000040,6000040-S01-A004,GRABBER.PY backup search,"Missing fields: l1_domain, l4_name"
+6000046,6000046-S01-A001,Nessus vulnerability scan,"Missing fields: l1_domain, l4_name"
+6000002,837019,"Host Command Line - Network local groups, user discovery","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,836487,"Phishing Email - malicious attachments, FIN7, GRIFFON, Windows 11 themed lures","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,886440,"Phishing Email - Malicious Attachment, FIN11, SERVHELPER account theme lures","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,380126,"Malicious File Transfer - DarkGate Malware Dropper .AU3 File Download, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,378863,"Malicious File Transfer - PlugX Trojan .EXE File, Download, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,383390,"Malicious File Transfer - HyperBro Loader .EXE File Download, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,382753,Host command line - Gathering Information Using the Nishang Framework,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,837176,"Host Command Line - APT10, WMIEXEC, Processes, VBS Variants","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,882941,"Host Command Line - CVE-2016-0167, Privilege Escalation, 32-bit","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,882925,"Host command line - EMPIRE, Token Privilege Escalation","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,881821,"Host Command Line - APT43, BENCHMARK, Check Antivirus","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,382887,Host Command Line - Dump the Lsass process memory using the DumpThatLsass tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,382991,Host Command Line - Gather information about the target domain using Adfind2.ps1,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,837028,"Host Command Line - Active Directory, Nltest, Domain Trust","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,383004,Host Command Line - List Domain Controllers Using nltest,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,885131,"Malicious File Transfer - MIMIKATZ PowerShell, Obfuscated using LSB Steganography, Download, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,882702,"Host command line - MIMIKATZ PowerShell, download obfuscated file by appending to JPEG, execute in memory","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,383005,Host Command Line - Passing Exported Tickets Using Mimikatz,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,381066,Host Command Line - Checking for Zerologon Vulnerabilities with the SharpZeroLogon Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,883534,Host Command Line - Identifying Sensitive Data in Plain Text via PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,882984,"Host Command Line - URSNIF, Collecting Data from Internet Explorer","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,381064,Host command line - Collecting User Data and Credentials from APPDATA via Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,883511,Host command line - copy system and SAM volume shadow files,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,380191,"Host command line - Deleting Volume Shadow Copies Using Vssadmin, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,380737,Host Command Line - Check FTP Connections via PowerShell Script,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000003,882981,"Host command line - URSNIF, Mshta and PowerShell Persistence","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,382444,"Host Command Line - use ""whoami"" to display the username of the current user","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,382870,"Host Command Line - Display Groups Using ""whoami""","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,837176,"Host Command Line - APT10, WMIEXEC, Processes, VBS Variants","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,380742,"Host Command Line - Displays a list of available drives, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,382320,"Host Command Line - Use the ""systeminfo"" command to display the operating system version, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,380092,"Host command line - use ""tasklist /v"" to display a list of applications and services","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,882939,"Host Command Line - WMI Query, Driver List","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,382467,"Host Command Line - Collecting Antivirus Programs using WMIC, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,380095,Host command line - Elevate Privileges to SYSTEM Using Psgetsystem,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,882999,"Protected Sandbox - FIN11, PROCESSHACKER, Disable Security Software","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,883099,"Protected sandbox - FIN11, security tools and database scripts disabled","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,883534,Host Command Line - Identifying Sensitive Data in Plain Text via PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,379268,Host Command Line - Stealing Google Chrome Request Data,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,382313,Host Command Line - Collecting Browser Data Using PowerShell Scripts,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,382884,Host Command Line - Compresses the data collected from the victim system,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,883583,Host Command Line - Using certutil.exe to avoid detection,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,382930,Host Command Line - Encrypt a file (dummy.txt) using Encryptor.exe,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,382443,"Host Command Line - Use schtasks to create a scheduled task ""StorSyncSvc""","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,882739,"Protected Sandbox - Clear Windows Security Event Log, PowerShell","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,883087,"Protected Sandbox - Clear Windows System Event Log, PowerShell","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,386433,Command and Control - Frp Forward Proxy SSH,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,386759,"Web Application Vulnerability - Tongda OA v11.9, getdata, arbitrary command execution vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,883114,"Host Command Line - FIN11, SERVHELPER, PowerShell Domain and Administrator Checks, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,882491,"Host Command Line - EMPIRE, Group Policy Discovery","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,382699,Host Command Line - Dump credentials by executing comsvcs.dll Minidump,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,383004,Host Command Line - List Domain Controllers Using nltest,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,383010,Host Command Line - Discovering Domain Controllers Using the StandIn Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,381066,Host Command Line - Checking for Zerologon Vulnerabilities with the SharpZeroLogon Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,383005,Host Command Line - Passing Exported Tickets Using Mimikatz,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,880889,Host command line - Dumping Secrets with GOSECRETSDUMP,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,882473,Host Command Line - Dumping secrets using Ntdsutil,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000004,883511,Host command line - copy system and SAM volume shadow files,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,383251,"Phishing - Malicious and Encrypted Microsoft Office Excel .XLSM Email Attack, Variant -4","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,380687,"Malicious File Transfer - Revenge Malware Dropper, .EXE File Download, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,884021,"Command and Control - SHELLSTING, Payload Download, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,880443,Malicious File Transfer - CROSSC,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,378844,"Malicious File Transfer - PlugX Trojan .EXE File, Download, Variant -6","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,378795,Host Command Line - Shellcode Execution via VerifierEnumerateResource Function,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,378735,Host Command Line - Shellcode Execution via SymEnumProcesses Callback,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,379237,Host Command Line - Bypassing Constrained Language Mode Enforcement via Powershell Runspace,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,379841,Host command line - Execute a Powershell script to identify the system's zone information,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,883608,Host Command Line - Get data from the local hard disk through PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,379846,"Host command line - Screen Capture Using Powershell Script, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,382991,Host Command Line - Gather information about the target domain using Adfind2.ps1,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,383010,Host Command Line - Discovering Domain Controllers Using the StandIn Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,882898,"Host Command Line - Bypassing UAC with Fodhelper, PowerShell Variant","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,380090,"Host command line - evasioning User Access Control via sdclt.exe, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,378957,Host Command Line - Elevate to SYSTEM via custom RPC client,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,382676,Host Command Line - Execute the JuicyPotato tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,382456,Host Command Line - Copy .VBS File for Persistence,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,382473,"Host Command Line - Use PowerShell script to collect browser data into a file, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,381064,Host command line - Collecting User Data and Credentials from APPDATA via Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,882542,"Host command line - URSNIF, Collecting Data from Microsoft Outlook Files","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,382453,"Host Command Line - Compressing Data Using WinRAR, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,380731,Host Command Line - Send a POST Request that Contains Base64 Encoded Data to C2,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,883447,Host Command Line - Use PowerShell to chunk data,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,378724,Host Command Line - Collecting Domain Credentials Using Ldapquery,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,382890,"Host command line - Find file names containing ""password"" using PowerShell","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,883607,Host Command Line - Clipboard Data,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,882979,"Host command line - URSNIF, collects data from Microsoft Outlook registry keys","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,883415,Host Command Line - Search WSL Bash History for Credentials,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,882699,"Host command line - Windows, MIMIKATZ (2.2.0), using LSB steganography to download obfuscated files to disk","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,382490,Host Command Line - Collecting credentials using a modified Mimikatz (2.2.0 20190710) tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,378762,Host Command Line - Execute commands against lateral targets using SharpStrike,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,378740,Host Command Line - Execute commands on a landscape target using SharpNoPSExec,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,383005,Host Command Line - Passing Exported Tickets Using Mimikatz,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,886466,"Data Breach - ADFIND.EXE Results, Active Directory Reconnaissance","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,382468,"Protected Sandbox - Clear all event logs, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,380191,"Host command line - Deleting Volume Shadow Copies Using Vssadmin, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,378960,Host Command Line - fake evidence via fake image loading event,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000006,382305,Host Command Line - Deleting Backups Using Wbadmin,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,885005,"Phishing Email - malicious attachments, ROOTSAW, European government campaigns, Variant -3","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,885760,"Phishing Email - Malicious Attachments, TRICKBOT, order confirmation lure","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,383965,"Web Security Validation - ThinkPHP, Remote Code Execution (RCE) Vulnerability, Variant -4","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,381448,"Web Security Validation - PHPCMS v9, Remote Code Execution Vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,886867,"Command and Control - MANGOPUNCH C2 Check-in, APT35","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,379217,Host Command Line - Execute the Invoke-Sysinfo PowerShell script PsHistory command,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,883331,Host command line - Benign: Executing whoami via PowerShell in Windows,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,883624,Host Command Line - System Information Discovery,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,382881,Host command line - Collect OS Installation Date using WMIC,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,382485,"Host Command Line - Use the ""systeminfo"" command to display the operating system version, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,883229,Host Command Line - Discovering Software via PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,382882,Host Command Line - Gathering disk information from a target via Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,379855,"Host command line - List existing accounts on the system, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,837176,"Host Command Line - APT10, WMIEXEC, Processes, VBS Variants","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,881240,Host command line - Benign: Check for active antivirus,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,882597,"Host Command Line - using Nishang‘s Check-VM, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,380095,Host command line - Elevate Privileges to SYSTEM Using Psgetsystem,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,381075,Host Command Line - Bypassing User Access Control via CMSTPLUA COM Interface,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,882925,"Host command line - EMPIRE, Token Privilege Escalation","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,882874,Host Command Line - Weakening defenses using BCDEdit safeboot,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,883505,Host command line - Activate Administrator Account,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,382873,Host Command Line - Add a backdoor user via the Net User command,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,382244,Host Command Line - Manipulating User Accounts Using Net API,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,379842,Host command line - Creating a New Service Using the SharPersist Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,382693,Host Command Line - Create a new scheduled task using the SharPersist tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,379118,Host Command Line - Extracting Credentials from LSA Secrets via LSASecretDumper,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,379853,Host command line - Collecting Credentials (Cryptocurrency Wallets) Using Find-str Command,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,882969,"Host Command Line - AGENTTESLA, Get Credentials from File","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,882965,"Host command line - Windows 10, AGENTTESLA, obtains credentials from the system registry, benign","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,382879,"Host Command Line - Executing Keylogger using GetAsyncKeyState(), Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,378797,Host Command Line - Discovering Remote Systems via the Ping Utility,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,379229,Host Command Line - Executes JScript to analyze the target system,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,382958,Host command line - List Domain Administrators Using Net Utility,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,383004,Host Command Line - List Domain Controllers Using nltest,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,883529,Host Command Line - Enumerate Domain Admins,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,381064,Host command line - Collecting User Data and Credentials from APPDATA via Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,382473,"Host Command Line - Use PowerShell script to collect browser data into a file, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,883476,Host Command Line - Stealing Data from USB Using PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,886865,"Data breach email - APT35, system information attachment","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,381062,Host Command Line - Deleting Shadow Copies using Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,837507,"Host command line - Remove local account access via Command Prompt, benign","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000007,382468,"Protected Sandbox - Clear all event logs, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,880907,"Phishing Email - APT-U3707, Malicious Attachments, Credential Theft Ukrainian Government Services","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,383038,"Phishing Email - APT29 Threat Group .DLL Email Attacks, Using Cobalt Strike Beacon, Variant -3","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,881468,"Phishing Email - Malicious Links, APT-U2500, QAKBOT, phishing campaigns targeting multiple organizations","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,837390,"Phishing Email - Malicious attachments, APT29, SPIKERUSH dropper, election themes, DOCM Variants","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,886926,"Scanning campaign - WAFW00F, WAF detection","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,836787,"Scanning campaign - VMWare ESXI Vulnerability Scan, CVE-2019-5544","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,379431,Host Command Line - Execute Compressed Shellcode,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,378453,Host Command Line - Parsing injection shellcode using runtime system call numbers,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,379423,Host Command Line - Execute Encrypted Shellcode using Exocet Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,382255,Host Command Line - Loads and hides the infected driver,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,380731,Host Command Line - Send a POST Request that Contains Base64 Encoded Data to C2,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,379224,Host Command Line - Get computer system information via PowerShell parameter tricks triggered from the command line,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,881485,Host Command Line - Benign: Whoami in Windows via Python,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,382753,Host command line - Gathering Information Using the Nishang Framework,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,379855,"Host command line - List existing accounts on the system, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,379229,Host Command Line - Executes JScript to analyze the target system,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,382978,Host Command Line - Collecting Domain Group Information Using the SharpAttack Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,883162,"Host command line - Antivirus Queries using WMI, PowerShell","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,883458,Host Command Line - Enumerating Privilege Escalation Vulnerabilities,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,378760,Host Command Line - Checking for SamAccountName Impersonation Vulnerability (CVE-2021-42278) via NoPac Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,382259,Host Command Line - Execute WMIC command to get exclusion configuration for Windows Defender,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,379264,Host Command Line - Execute .NET assemblies in memory,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,382690,Host Command Line - Enable WDigest Authentication via the Registry,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,882969,"Host Command Line - AGENTTESLA, Get Credentials from File","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,883534,Host Command Line - Identifying Sensitive Data in Plain Text via PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,883608,Host Command Line - Get data from the local hard disk through PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,882976,"Host command line - REMCOS, Clipboard Collection","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,382313,Host Command Line - Collecting Browser Data Using PowerShell Scripts,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,382884,Host Command Line - Compresses the data collected from the victim system,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,883604,Host Command Line - Hidden Files and Directories,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,887446,FTP-based Exfil - upload Personally Identifiable Information data (various compressions),"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,382873,Host Command Line - Add a backdoor user via the Net User command,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,382916,"Host Command Line - add persistent scheduled task, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000008,382305,Host Command Line - Deleting Backups Using Wbadmin,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,837391,"Phishing Email - Malicious Attachments, APT29, SPIKERUSH dropper, election theme, DOC Variant","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,380701,"Web Application Vulnerability - Esafenet Electronic Document Security Management System, CNVD-2023-59457, /CDGServer3/LinkFilterService, Remote Code Execution Vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,380210,"Host command line - Collecting Antivirus software using WMIC, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,378971,Host Command Line - Execute AMSI bypass PowerShell script (Matt Graebers reflection method using WMF5 automatic logging bypass),"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,379841,Host command line - Execute a Powershell script to identify the system's zone information,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,382243,Host Command Line - Get Username via Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,381892,Host Command Line - Collecting System Language via Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,881240,Host command line - Benign: Check for active antivirus,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,882598,"Host Command Line - Browser Listening using PowerShell, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,380206,"Host Command Line - Disable Defender feature, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,382891,Host Command Line - Disable Windows Firewall using all profile settings,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,382461,"Host Command Line - Create a new registry key ""StorSyncSvc"" in the HKCU hive","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,382465,"Host Command Line - Use the ""net user"" command to add the guest user as a local administrator user","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,381079,"Host Command Line - Create New Registry Key for RunOnce, Variant -3","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,380089,Host command line - Execute Invoke-Mimikatz (using AMSI bypass),"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,382683,Host Command Line - Collecting Credentials Using Mimikatz (2.2.0 20220919) Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,378754,Host Command Line - Dump Credentials Using the DonPAPI Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,883469,Host command line - Screen Capture Using .NET and C,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,883188,Host Command Line - Dump Mozilla Firefox Credentials Dump,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,883220,"Host Command Line - Windows, Dump Google Chrome Web Credentials and History Using PowerShell","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,386434,Command and Control - Frp Forward Proxy RDP,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,381452,"Web Application Vulnerability - Tongda OA, print.php, file deletion vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,386854,Web Security Validation - Tongda OA - Login Authentication evasion Vulnerability,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,886475,"Active Directory - PINGCASTLE, Trust Enumeration with Null Session","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,887316,Lateral Movement - Distributed Component Object Model (DCOM) Remote Command Execution,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,882542,"Host command line - URSNIF, Collecting Data from Microsoft Outlook Files","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,883475,Host Command Line - Stealing Data from Network Shared Drives Using Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,380755,Host Command Line - Deleting shadow copies via the shadow.bat script,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,381065,Host command line - Use Taskkill to stop critical services,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,382305,Host Command Line - Deleting Backups Using Wbadmin,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000009,382321,Host Command Line - Executes the Msiexec.exe command to delete files,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,887448,"Scanning Activity - NIKTO, Website Enumeration","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,382834,"Web Security Validation - ThinkPHP, Multi-language Local File Inclusion Vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,378445,Host Command Line - Execute Shellcode using EtwpCreateEtwThread function,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,378755,Host Command Line - Executing Shellcode via .NET DLL using JALSI Framework,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,378478,Host Command Line - Injection of DLL from Task Manager to hide the process,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,380731,Host Command Line - Send a POST Request that Contains Base64 Encoded Data to C2,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,381915,"Host Command Line - Use the ""systeminfo"" command to display the operating system version and write to a file, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,382752,Host command line - Collecting Domain Information Using the Netview Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,379841,Host command line - Execute a Powershell script to identify the system's zone information,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,883162,"Host command line - Antivirus Queries using WMI, PowerShell","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,381904,Host Command Line - Collecting Information from Browsers Using SharpChromium,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,380733,Host Command Line - Execute commands using Winpeas Windows Privilege Escalation Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,882941,"Host Command Line - CVE-2016-0167, Privilege Escalation, 32-bit","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,882898,"Host Command Line - Bypassing UAC with Fodhelper, PowerShell Variant","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,883225,Host Command Line - Use PowerShell to modify group policy to disable Windows Defender,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,379848,Host command line - Downloading Files Using Powershell Web Requests,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,379057,"Malicious File Transfer - Mimikatz Hacktool (Microsoft Signed) .EXE File, Download","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,382441,Host Command Line - Dump saved browser credentials using Lazagne tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,882983,"Host command line - URSNIF, Get Data from Mozilla ThunderBird","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,882542,"Host command line - URSNIF, Collecting Data from Microsoft Outlook Files","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,882969,"Host Command Line - AGENTTESLA, Get Credentials from File","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,883476,Host Command Line - Stealing Data from USB Using PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,883475,Host Command Line - Stealing Data from Network Shared Drives Using Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,382473,"Host Command Line - Use PowerShell script to collect browser data into a file, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,883641,Protected Sandbox - Segmenting and encrypting data using PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,885681,"Command and Control - BLUSTEALER, exfiltrating traffic","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,382308,"Host Command Line - Copy the file ""certutil.exe"" to the Program Data folder for persistence","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,382486,"Host Command Line - Using cmd.exe to modify the registry ""Userinit"" key in the ""HKEY"" hive, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,382873,Host Command Line - Add a backdoor user via the Net User command,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,378797,Host Command Line - Discovering Remote Systems via the Ping Utility,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,381066,Host Command Line - Checking for Zerologon Vulnerabilities with the SharpZeroLogon Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,382976,Host Command Line - Kerberoasting with Rubeus Tool (SigFlip),"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,383005,Host Command Line - Passing Exported Tickets Using Mimikatz,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,378457,Host Command Line - Check for local administrator privileges on a remote target,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,378740,Host Command Line - Execute commands on a landscape target using SharpNoPSExec,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,883566,Host Command Line - Modify Timestamps Using PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000010,883339,Host Command Line - Deleting network share connections with subst,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,886927,"Scanning campaign - Nmap HTTP-waf-fingerprint, WAF detection","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,381380,"Web Security Validation - ThinkPHP 5.0.22, Remote Command Execution Vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,886359,"Phishing Email - Malicious Link, opening redirect chains","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,378973,Host Command Line - shellcode execution via parallel Nimcall tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,379854,"Host command line - Use the ""nslookup"" command to query the DNS of C&C sever","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,382929,Host Command Line - Check the loaded modules of sandbox and VM related DLLs,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,382880,Host Command Line - query registry keys for virtual machine detection,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,881240,Host command line - Benign: Check for active antivirus,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,837019,"Host Command Line - Network local groups, user discovery","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,379224,Host Command Line - Get computer system information via PowerShell parameter tricks triggered from the command line,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,379855,"Host command line - List existing accounts on the system, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,379232,Host Command Line - Get computer system information via a hidden PowerShell window triggered from the command line,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,382316,Host Command Line - Collecting disk information from the target via WMIC.exe,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,382676,Host Command Line - Execute the JuicyPotato tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,380733,Host Command Line - Execute commands using Winpeas Windows Privilege Escalation Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,882874,Host Command Line - Weakening defenses using BCDEdit safeboot,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,382926,Host Command Line - Exclude Defender scan paths,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,382443,"Host Command Line - Use schtasks to create a scheduled task ""StorSyncSvc""","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,382687,Host Command Line - Dump saved email credentials using Lazagne tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,378754,Host Command Line - Dump Credentials Using the DonPAPI Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,382683,Host Command Line - Collecting Credentials Using Mimikatz (2.2.0 20220919) Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,883469,Host command line - Screen Capture Using .NET and C,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,883643,Host Command Line - Keylogger,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,378830,Host Command Line - Discovering SMB Shares Using PowerView Scripts,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,378732,Host Command Line - Checking SMB Logins with SharpMapExec,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,383005,Host Command Line - Passing Exported Tickets Using Mimikatz,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,378829,Host Command Line - Checking logged in users on a remote system using SharpAttack,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,378457,Host Command Line - Check for local administrator privileges on a remote target,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,378438,Host Command Line - Execute commands on a remote machine using PAExec,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,378762,Host Command Line - Execute commands against lateral targets using SharpStrike,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,882979,"Host command line - URSNIF, collects data from Microsoft Outlook registry keys","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,882542,"Host command line - URSNIF, Collecting Data from Microsoft Outlook Files","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,883475,Host Command Line - Stealing Data from Network Shared Drives Using Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,882594,"Host Command Line - Windows, Dump Google Chrome Web Credentials and History using PowerShell, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,382884,Host Command Line - Compresses the data collected from the victim system,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,382305,Host Command Line - Deleting Backups Using Wbadmin,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,381907,Host Command Line - Deleting Shadow Copies via WMI Objects,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,382917,Host Command Line - Deleting HTA files via VBA macro,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000011,837507,"Host command line - Remove local account access via Command Prompt, benign","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,886529,Web Application Vulnerability - WordPress Custom Contact Table Plugin Vulnerability Exploitation,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,381552,"Web Application Vulnerability - Stable Diffusion WebUI, mainfile.php, Remote Command Execution Vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,886928,"Scanning Activity - Nmap HTTP-waf-detect with aggro, WAF detection (403s)","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,880443,Malicious File Transfer - CROSSC,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,378540,"Malicious File Transfer - BitRAT RAT .EXE file used in APT-C-36 campaign, Download, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,378478,Host Command Line - Injection of DLL from Task Manager to hide the process,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,883162,"Host command line - Antivirus Queries using WMI, PowerShell","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,882874,Host Command Line - Weakening defenses using BCDEdit safeboot,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,379237,Host Command Line - Bypassing Constrained Language Mode Enforcement via Powershell Runspace,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,377951,Host Command Line - Collecting information from a system using Seatbelt,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,382882,Host Command Line - Gathering disk information from a target via Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,382243,Host Command Line - Get Username via Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,883624,Host Command Line - System Information Discovery,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,382991,Host Command Line - Gather information about the target domain using Adfind2.ps1,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,883458,Host Command Line - Enumerating Privilege Escalation Vulnerabilities,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,377942,Host Command Line - Checking Privilege Escalation attack vectors with Mango tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,380090,"Host command line - evasioning User Access Control via sdclt.exe, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,882819,"Host Command Line - NANOCORE, Enable Remote Desktop Connection","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,379843,"Host command line - Creates a new registry key ""RasConMan"" in the HKCU hive","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,883652,"Host Command Line - Add programs to Windows startup scripts, current user","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,882965,"Host command line - Windows 10, AGENTTESLA, obtains credentials from the system registry, benign","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,382879,"Host Command Line - Executing Keylogger using GetAsyncKeyState(), Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,380714,Host Command Line - SqlDumperDump Credentials,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,378144,Host Command Line - Dump credentials by executing the Gsecdump tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,382976,Host Command Line - Kerberoasting with Rubeus Tool (SigFlip),"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,881090,"Command and Control - APT-U4713, FLATSHELL, Exfiltration, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000013,836870,"Command and Control - Turla, NEWPASS, Command and Control, Data Exfil","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,886631,"Exploit Page - KaiXin Exploit Kit, Login Page","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,381265,"Web Application Vulnerability - hjsoft HCM Human Resources Management System, /w_selfservice/oauthservlet/, arbitrary file upload vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,886927,"Scanning campaign - Nmap HTTP-waf-fingerprint, WAF detection","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,382761,Host command line - Drop malware module (SysUpdate) to the file system,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,380731,Host Command Line - Send a POST Request that Contains Base64 Encoded Data to C2,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,883249,Host Command Line - Traffic Redirection via Connect Proxy in PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,881240,Host command line - Benign: Check for active antivirus,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,882567,Host command line - evasion Anti-Malware Scan Interface,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,382751,Host command line - Downloading a Custom Script Using cURL,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,382476,"Host Command Line - Screen Capture Using Powershell Script, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,382243,Host Command Line - Get Username via Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,379841,Host command line - Execute a Powershell script to identify the system's zone information,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,382991,Host Command Line - Gather information about the target domain using Adfind2.ps1,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,379858,"Host command line - collect system file and directory information, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,882597,"Host Command Line - using Nishang‘s Check-VM, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,381904,Host Command Line - Collecting Information from Browsers Using SharpChromium,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,883217,Protected Sandbox - Grab the credentials of the IE process in memory via Comsvcs,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,379853,Host command line - Collecting Credentials (Cryptocurrency Wallets) Using Find-str Command,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,382453,"Host Command Line - Compressing Data Using WinRAR, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,382308,"Host Command Line - Copy the file ""certutil.exe"" to the Program Data folder for persistence","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,382486,"Host Command Line - Using cmd.exe to modify the registry ""Userinit"" key in the ""HKEY"" hive, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,380195,"Host command line - Encrypting a file (encfile.txt) using Encryptor.exe, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,380734,"Host Command Line - Stop specific services using Powershell commands, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000014,882738,"Protected Sandbox - Clear Windows System Event Log, PowerShell","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,887187,"Phishing Email - Malicious attachments, EICAR COM file attachments","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,886672,Vulnerability Page Access - FireFox Exploitation - Metasploit CVE-2014-8636 & CVE-2015-0802,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,379411,Host Command Line - Hiding Beacon Shellcode using NimShellcodeFluctuation,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,378456,Host Command Line - Shellcode injection into processes via VBA macros,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,882287,"Host Command Line - Windows 11, WSL Execution, Check Internet Connection in Bash, Benign","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,380097,Host command line - downloads malicious files to a temporary folder,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,378234,"Malicious File Transfer - Windows 11 Kernel Privilege Escalation Vulnerability, CVE-2024-30088, .EXE File, Download","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,378218,"Malicious File Transfer - MSI Central Local Privilege Escalation Vulnerability, CVE-2024-37726, Payload, Download","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,379057,"Malicious File Transfer - Mimikatz Hacktool (Microsoft Signed) .EXE File, Download","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,379233,"Host Command Line - Execute batch command ""Netstat UDP Connections"" with special characters","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,382752,Host command line - Collecting Domain Information Using the Netview Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,883624,Host Command Line - System Information Discovery,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,882941,"Host Command Line - CVE-2016-0167, Privilege Escalation, 32-bit","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,379851,"Host command line - Creates a new registry key ""MPSEvtMan"" in the HKLM hive","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,883615,Host command line - Create an Account belong Administrator Group,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,883466,Host command line - Enable Remote Desktop locally,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,882521,"Host Command Line - SHARPCHROME, Login Credentials Dump","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,883187,Host Command Line - Print IE stored certificate information,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,382758,"Host command line - Keylogger using PsTools, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,378129,Host Command Line - Generate memory dumps using the Minidump PowerShell script,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,386415,Command and Control - Suo5 Forward Proxy_Jsp_RDP,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,837506,"Host Command Line - Windows, Benign: Removing local account access via PowerShell","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000015,381065,Host command line - Use Taskkill to stop critical services,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000016,836388,"Phishing Email - APT45, STEELDROP, malicious attachments, required file decoys, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000016,886683,"Web Shell campaign - CHINACHOP, Initial Connection","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000016,378131,Host Command Line - Execute the Passcat tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000016,883624,Host Command Line - System Information Discovery,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000016,382243,Host Command Line - Get Username via Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000016,881240,Host command line - Benign: Check for active antivirus,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000016,382751,Host command line - Downloading a Custom Script Using cURL,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000016,883458,Host Command Line - Enumerating Privilege Escalation Vulnerabilities,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000016,377940,Host Command Line - Execute the DazzleUP tool for Privilege Escalation,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000016,883534,Host Command Line - Identifying Sensitive Data in Plain Text via PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000016,382252,Host Command Line - Collect .Pgp Private Keys Using dir and findstr Commands,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000016,382884,Host Command Line - Compresses the data collected from the victim system,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000016,380732,Host Command Line - Encrypting Files Using Encryptor.exe (619815.txt),"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000017,379411,Host Command Line - Hiding Beacon Shellcode using NimShellcodeFluctuation,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000017,382467,"Host Command Line - Collecting Antivirus Programs using WMIC, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000017,382929,Host Command Line - Check the loaded modules of sandbox and VM related DLLs,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000017,883458,Host Command Line - Enumerating Privilege Escalation Vulnerabilities,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000017,380090,"Host command line - evasioning User Access Control via sdclt.exe, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000017,382916,"Host Command Line - add persistent scheduled task, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000017,378143,Host Command Line - Execute the Invoke-WCMDump tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000017,882965,"Host command line - Windows 10, AGENTTESLA, obtains credentials from the system registry, benign","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000017,383005,Host Command Line - Passing Exported Tickets Using Mimikatz,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000017,381066,Host Command Line - Checking for Zerologon Vulnerabilities with the SharpZeroLogon Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000017,883529,Host Command Line - Enumerate Domain Admins,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000017,380755,Host Command Line - Deleting shadow copies via the shadow.bat script,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000017,382305,Host Command Line - Deleting Backups Using Wbadmin,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000017,837506,"Host Command Line - Windows, Benign: Removing local account access via PowerShell","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000018,381316,"Web Application Vulnerability - IceWarp WebMail, /webmail/basic/, Remote Command Execution Vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000018,378154,Host Command Line - Discover memory information,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000018,378166,"Host Command Line - Use the ""ps"" command to display a list of applications and services","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000018,383512,"Host command line - Linux host intrusion threats, persistence, Variant -5","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000018,378273,Host Command line - Persistence via Cron Jobs,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000018,378186,Host Command Line - Preserve startup or login scripts via RC scripts,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000018,378303,"Container Security - SecretScanner, scans sensitive information or private data in a specific file system","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000018,378155,Host Command Line - Encrypt data using the AES-CBC algorithm,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000018,378287,Host Command line - Stealing files through C&C channels,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000019,384816,"Web Security Validation - C99Shell PHP7 based WebShell upload to web server, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000019,882874,Host Command Line - Weakening defenses using BCDEdit safeboot,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000019,379841,Host command line - Execute a Powershell script to identify the system's zone information,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000019,380728,Host Command Line - Enumerate Local Volumes,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000019,883126,Host command line - Enumerate Local Administrators,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000019,883429,Host Command Line - WiFi Password from PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000019,383005,Host Command Line - Passing Exported Tickets Using Mimikatz,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000019,379097,Host Command Line - Use Createdump tool to dump Lsass process memory,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000019,380087,"Host command line - create persistence via scheduled task named ""Classic Sound""","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000019,381079,"Host Command Line - Create New Registry Key for RunOnce, Variant -3","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000019,381062,Host Command Line - Deleting Shadow Copies using Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000020,383965,"Web Security Validation - ThinkPHP, Remote Code Execution (RCE) Vulnerability, Variant -4","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000020,886529,Web Application Vulnerability - WordPress Custom Contact Table Plugin Vulnerability Exploitation,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000020,380098,Host command line - Create a command with C2 servers and get encode file,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000020,379237,Host Command Line - Bypassing Constrained Language Mode Enforcement via Powershell Runspace,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000020,382243,Host Command Line - Get Username via Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000020,380092,"Host command line - use ""tasklist /v"" to display a list of applications and services","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000020,881240,Host command line - Benign: Check for active antivirus,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000020,882941,"Host Command Line - CVE-2016-0167, Privilege Escalation, 32-bit","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000020,883511,Host command line - copy system and SAM volume shadow files,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000020,382884,Host Command Line - Compresses the data collected from the victim system,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000020,883566,Host Command Line - Modify Timestamps Using PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000021,883647,Host Command Line - scheduled tasks called by the run key and highest privilege,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000021,883458,Host Command Line - Enumerating Privilege Escalation Vulnerabilities,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000021,883130,"Host Command Line - INTERNALMONOLOGUE, Get Credentials","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000021,882701,"Host Command Line - MIMIKATZ PowerShell, using LSB steganography to download obfuscated files and execute in memory","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000021,836758,"Host Command Line - APT37, DOGCALL, Gather system information","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000021,883624,Host Command Line - System Information Discovery,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000023,385993,Web Security Validation - JSRat PowerShell and JS-based WebShell upload to web server,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000023,377846,"Host Command Line - Checks for the presence of antivirus related files and folders, Variant-1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000023,382982,"Host Command Line - Use the ""whoami"" command to display the current domain and username","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000023,377954,"Host Command Line - Use ""ver"" to display the operating system version","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000023,883162,"Host command line - Antivirus Queries using WMI, PowerShell","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000023,883458,Host Command Line - Enumerating Privilege Escalation Vulnerabilities,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000023,380095,Host command line - Elevate Privileges to SYSTEM Using Psgetsystem,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000023,382916,"Host Command Line - add persistent scheduled task, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000023,883565,Host Command Line - Email personal storage table enumeration,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000023,381914,"Host Command Line - Saving Browser Credentials Using SharpWeb Dump, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000023,882471,"Host command line - Active Directory Reconnaissance with SHARPHOUND, Session Dump, PowerShell","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000023,887446,FTP-based Exfil - upload Personally Identifiable Information data (various compressions),"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000023,883278,Protected Sandbox - Deleting System Backups via Wbadmin,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000023,883276,Protected Sandbox - Deleting Volume Shadows Using Vss Administrator,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000024,379273,Host Command Line - Injecting Shellcode using HellsGateNim Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000024,382871,Host Command Line - Use WMIC to get information about currently running processes,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000024,383001,Host Command Line - Use ADRecon to collect information about the target domain,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000024,377954,"Host Command Line - Use ""ver"" to display the operating system version","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000024,380736,"Host Command Line - Killing a specific process using Powershell command, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000024,379413,Host Command Line - Executing Mimikatz using the NimRunPE tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000024,379118,Host Command Line - Extracting Credentials from LSA Secrets via LSASecretDumper,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000024,382955,Host Command Line - Enumerate RDP Login Users Using the SharpADUserIP Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000024,380108,Hosting Command Line - Dumping Saved Email Credentials Using Lazagne Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000024,377820,Host Command Line - CredentialKatz tool steals Google Chrome stored login credentials,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000025,379232,Host Command Line - Get computer system information via a hidden PowerShell window triggered from the command line,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000025,882984,"Host Command Line - URSNIF, Collecting Data from Internet Explorer","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000025,377955,Host Command Line - Use WMIC to get the patches installed on the local workstation,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000025,380733,Host Command Line - Execute commands using Winpeas Windows Privilege Escalation Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000025,883510,Host Command Line - Add the Guest user to the local administrator group,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000025,882819,"Host Command Line - NANOCORE, Enable Remote Desktop Connection","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000026,886388,"Command and Control - MOUSEISLAND, HTTP GET request for SNOWCONE.PHOTO loader","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000026,379229,Host Command Line - Executes JScript to analyze the target system,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000026,379129,Host Command Line - Listing DACLs of System Files Using Sharpsploit,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000026,379224,Host Command Line - Get computer system information via PowerShell parameter tricks triggered from the command line,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000026,383005,Host Command Line - Passing Exported Tickets Using Mimikatz,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000026,883534,Host Command Line - Identifying Sensitive Data in Plain Text via PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000027,381380,"Web Security Validation - ThinkPHP 5.0.22, Remote Command Execution Vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000027,377935,"Host Command Line - Display information about a process using the ""qprocess"" command","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000027,883458,Host Command Line - Enumerating Privilege Escalation Vulnerabilities,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000027,377922,Host Command Line - Creates Scheduled Task for Trickbot on your system,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000027,377818,Host Command Line - CookieKatz tool steals Google Chrome browser stored cookie data,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000027,836466,"Host Command Line - SARDONIC, Domain Controller Enumeration","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000028,382444,"Host Command Line - use ""whoami"" to display the username of the current user","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000028,380753,"Host Command Line - Use ""ipconfig /all"" to display all current TCP/IP network configurations","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000028,380092,"Host command line - use ""tasklist /v"" to display a list of applications and services","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000028,882988,"Host Command Line - AGENTTESLA, using WMI query to discover local system information, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000028,382676,Host Command Line - Execute the JuicyPotato tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000028,882603,"Host Command Line - Asynchronous procedure call using early bird injection, benign","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000028,379125,Host Command Line - Extracting Credentials from LSASS via the DumpNParse Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000028,883447,Host Command Line - Use PowerShell to chunk data,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000028,382321,Host Command Line - Executes the Msiexec.exe command to delete files,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000029,886436,"Phishing Email - Malicious Attachment, TRICKBOT, Black Lives Matter themed lures","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000029,379854,"Host command line - Use the ""nslookup"" command to query the DNS of C&C sever","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000029,380098,Host command line - Create a command with C2 servers and get encode file,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000029,882988,"Host Command Line - AGENTTESLA, using WMI query to discover local system information, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000029,383011,Host Command Line - Collecting Domain System Information Using the SharpAttack Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000029,883501,Host Command Line - Security Software Identification with Task List,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000029,380729,Host Command Line - Collecting Credentials Using Mimikatz (2.2.0 20200308) Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000029,882542,"Host command line - URSNIF, Collecting Data from Microsoft Outlook Files","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000029,386491,"2023 Red/blue Exercise - Ufida NC Cloud, uapjs, Remote Code Execution Vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000029,883475,Host Command Line - Stealing Data from Network Shared Drives Using Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000031,386769,"Web Security Validation - Saltstack SSH Client Salt API, CVE-2020-16846, Remote Command Execution Vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000031,381074,Host Command Line - Use Adfind to gather information about the target domain and operating system,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000031,883480,Host Command Line - Enumerate Google Chrome Bookmarks,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000031,382871,Host Command Line - Use WMIC to get information about currently running processes,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000031,377955,Host Command Line - Use WMIC to get the patches installed on the local workstation,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000031,377821,Host Command Line - CredentialKatz tool steals Microsoft Edge browser stored login credentials,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000031,382454,Host Command Line - Collecting Credentials Using Mimikatz (2.2.0 20220617) Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000031,382990,Host Command Line - Discover Domain Environment by using Adalanche Collector,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000032,382474,"Host Command Line - Check Security Controls processes, services, and drivers","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000032,382482,"Host Command Line - Killing a specific process using Powershell command, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000033,882989,"Host command line - AGENTTESLA, using WMI query to discover local system information, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000033,883458,Host Command Line - Enumerating Privilege Escalation Vulnerabilities,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000033,378745,Host Command Line - Checking Credentials Using Invoke-SMBAutoBrute,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000033,882594,"Host Command Line - Windows, Dump Google Chrome Web Credentials and History using PowerShell, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000034,384300,Web Security Validation - Python Flask/Jinja2 server-side template injection,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000034,387501,Web Security Validation - Behinder Webshell upload and communication traffic (behinder_v4_0_6_jsp_json),"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000034,382676,Host Command Line - Execute the JuicyPotato tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000034,382474,"Host Command Line - Check Security Controls processes, services, and drivers","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000034,883531,Host Command Line - Use Nishang to check if you are running in a virtual environment,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000034,382752,Host command line - Collecting Domain Information Using the Netview Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000034,883232,Host Command Line - Discovering Software via WMIC,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000034,379853,Host command line - Collecting Credentials (Cryptocurrency Wallets) Using Find-str Command,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000034,882984,"Host Command Line - URSNIF, Collecting Data from Internet Explorer","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000034,882454,Host command line - Hijacking Component Object Model using InprocServer32,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000035,883455,Host command line - Hiding dll using alternate data streams,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000035,379261,Host Command Line - Execute Shellcode via RegisterApplicationRecoveryCallback callback function,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000035,380200,"Host command line - Display detailed configuration information about the computer using ""systeminfo"", Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000035,883173,Host Command Line - Use PowerShell language to query the current user,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000035,883622,Host Command Line - Discovering System Services Using PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000035,883389,"Host Command Line - Windows, Component Object Model Hijacking","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000035,380198,"Host Command Line - Create new registry key for RunOnce, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000035,377919,Host Command Line - Use Get-GPPPassword.ps1 to dump credentials,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000035,378141,Host Command Line - Dump credentials by executing the InternalMonologue tool in memory,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000035,378464,Host Command Line - Execute commands on remote machines using SharpRDP,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000036,886713,"Phishing Email - Malicious Attachments, Corona virus lure, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000036,377959,"Host Command Line - collects information from the target system,Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000036,883203,"Protected Sandbox - LAZAGNE, Credentials Stealing, Execution, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000036,377818,Host Command Line - CookieKatz tool steals Google Chrome browser stored cookie data,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000036,378464,Host Command Line - Execute commands on remote machines using SharpRDP,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000037,382419,"Web Application Vulnerability - Adobe Experience Manager //content/dam/formsanddocuments.form.validator.html, Sensitive Information Disclosure Vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000037,387128,Web Security Validation - Godzilla Webshell upload and communication traffic (godzilla_v3_0_0_java_aes_base64_jspx),"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000037,386469,Command and Control - NC rebound shell -c parameter interactive shell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000037,382320,"Host Command Line - Use the ""systeminfo"" command to display the operating system version, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000037,382676,Host Command Line - Execute the JuicyPotato tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000037,378471,Host Command Line - Execute a process on a remote computer using Wmic,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000037,378464,Host Command Line - Execute commands on remote machines using SharpRDP,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000039,886928,"Scanning Activity - Nmap HTTP-waf-detect with aggro, WAF detection (403s)","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000039,381439,"Web Security Validation - fastjson 1.2.76-1.2.80, (aspectjtools file reading), remote code execution vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000039,381220,"Web Security Validation - ThinkPHP 5.0.23, Remote Command Execution Vulnerability","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000039,386792,Web Security Validation - Godzilla Webshell upload and communication traffic (godzilla_v4_0_1_java_aes_base64_jsp),"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000039,377954,"Host Command Line - Use ""ver"" to display the operating system version","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000039,382485,"Host Command Line - Use the ""systeminfo"" command to display the operating system version, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000039,380733,Host Command Line - Execute commands using Winpeas Windows Privilege Escalation Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000039,382676,Host Command Line - Execute the JuicyPotato tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000039,377817,Host Command Line - ChromeStealer tool steals Google Chrome browser stored login credentials,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000039,382884,Host Command Line - Compresses the data collected from the victim system,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000040,383965,"Web Security Validation - ThinkPHP, Remote Code Execution (RCE) Vulnerability, Variant -4","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000040,383492,"Host command line - 2022 Kinsing Malware Campaign, Miner, Command and Control","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000040,383452,"Host command line - 2022 Kinsing Malware Campaign, Miner, Defense Evasion","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000040,383484,"Host command line - 2022 Kinsing malware campaign, mining software, Information Discovery","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000040,378269,"Host Command line - Use the ""uname"" command to display the current system distribution information","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000040,383471,"Host command line - 2022 Kinsing Malware Campaign, Miner, Credential Access","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000040,383423,"Host command line - 2022 Kinsing malware campaign, mining software, attack execution","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000041,883335,"Host Command Line - Execute whomai from the command prompt in Windows, benign","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000041,381915,"Host Command Line - Use the ""systeminfo"" command to display the operating system version and write to a file, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000041,382963,Host Command Line - Discovering Domain Environment Using Obfuscated PowerView Scripts,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000041,382880,Host Command Line - query registry keys for virtual machine detection,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000041,882594,"Host Command Line - Windows, Dump Google Chrome Web Credentials and History using PowerShell, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000042,379229,Host Command Line - Executes JScript to analyze the target system,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000042,883458,Host Command Line - Enumerating Privilege Escalation Vulnerabilities,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000042,380090,"Host command line - evasioning User Access Control via sdclt.exe, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000043,382968,Host command line - Enumerate Host Information Using the SharpAwareness Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000043,383001,Host Command Line - Use ADRecon to collect information about the target domain,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000043,883480,Host Command Line - Enumerate Google Chrome Bookmarks,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000043,883531,Host Command Line - Use Nishang to check if you are running in a virtual environment,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000043,883458,Host Command Line - Enumerating Privilege Escalation Vulnerabilities,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000043,883622,Host Command Line - Discovering System Services Using PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000043,377819,Host Command Line - CookieKatz tool steals Microsoft Edge browser stored cookie data,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000044,382483,"Host Command Line - Collecting Information from Browsers Using Seatbelt, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000044,382877,Host Command Line - Capture Screenshots Using Screenshooter,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000044,382488,Host Command Line - Capturing Video Using Screenshooter,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000046,377938,Host Command Line - Use the SitRep tool to collect information from the system,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000046,380191,"Host command line - Deleting Volume Shadow Copies Using Vssadmin, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,883733,"Phishing Email - Malicious Attachments, APT-U2653, Beacons, Case Distribution and Management System lures, Variant -8","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,380510,"Malicious File Transfer - Minibike Backdoor Malware .ZIP File, Download, Used by Tortoiseshell Threat Group, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,380514,"Malicious File Transfer - Minibike Backdoor Malware .ISO File, Download, Used by Tortoiseshell Threat Group, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,380512,"Malicious File Transfer - Minibike Backdoor Malware .ZIP File Used by Tortoiseshell Threat Group, Download, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,380515,"Malicious File Transfer - Minibike Backdoor Malware .DLL File, Download, Used by Tortoiseshell Threat Group, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,380513,"Malicious File Transfer - Minibus Backdoor Malware .DLL File, Download, Used by Tortoiseshell Threat Group, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,881695,"Host Command Line - Bypassing PowerShell Execution Policy, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,382484,"Host Command Line - Gathering Audio Device List Using Powershell, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,883462,Host Command Line - Video Capture Using PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,382882,Host Command Line - Gathering disk information from a target via Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,382486,"Host Command Line - Using cmd.exe to modify the registry ""Userinit"" key in the ""HKEY"" hive, Variant -1","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,378438,Host Command Line - Execute commands on a remote machine using PAExec,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,378829,Host Command Line - Checking logged in users on a remote system using SharpAttack,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,376665,Host Command line - Lateral movement using atexec tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,381077,Host Command Line - empty the recycle bin,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000047,381907,Host Command Line - Deleting Shadow Copies via WMI Objects,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000048,377302,"Host Command line - APT-C-60, hijacks WPS promecefpluginhost.exe component to execute malicious code, CVE-2024-7262, dual-machine mode","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000048,379126,Host Command Line - Dump stored credentials using SeTrustedCredmanAccessPrivilege,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000048,378824,Host Command Line - execute the Nbtscan.exe tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,885243,"Phishing Email - Malicious Attachments in Word Docs, METERPRETER, Malicious Macros","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,883531,Host Command Line - Use Nishang to check if you are running in a virtual environment,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,382998,Host Command Line - Get-DomainController function executed using obfuscated PowerView script,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,837025,"Host Command Line - Active Directory, Organizational Unit Discovery","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,883432,Host command line - Find file system permission vulnerabilities,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,882757,"Host Command Line - CVE-2019-1458, Exploit","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,377940,Host Command Line - Execute the DazzleUP tool for Privilege Escalation,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,883532,Host Command Line - Get-PassHints using Nishang,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,883476,Host Command Line - Stealing Data from USB Using PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,378463,Host Command Line - Execute commands on a remote machine using SharpMove,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,881414,"Host Command Line - TRUECORE, create a scheduled task, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,882243,"Host Command Line - DOUBLEPIPE, establishing persistence by launching a .lnk file","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,882127,"Host Command Line - HAVANACRYPT, delete the files in the encrypted path","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,837506,"Host Command Line - Windows, Benign: Removing local account access via PowerShell","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000049,382305,Host Command Line - Deleting Backups Using Wbadmin,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000050,381083,Host Command Line - Gathering Information from a System Using Seatbelt,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000050,883229,Host Command Line - Discovering Software via PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000050,378814,Host Command Line - Checking Local Administrator Access Using PowerView Scripts,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000050,883155,Host Command Line - Enable Remote Desktop using Netsh,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000051,378260,Host Command line - Obtain current computer domain information from systeminfo,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000051,883501,Host Command Line - Security Software Identification with Task List,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000051,883467,Host Command Line - Browser Listening Using PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000051,882898,"Host Command Line - Bypassing UAC with Fodhelper, PowerShell Variant","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000051,382315,Host Command Line - Capturing Screenshots Using the WireTap Tool,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000051,883475,Host Command Line - Stealing Data from Network Shared Drives Using Powershell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000054,883532,Host Command Line - Get-PassHints using Nishang,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000054,883565,Host Command Line - Email personal storage table enumeration,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000054,883467,Host Command Line - Browser Listening Using PowerShell,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000054,382930,Host Command Line - Encrypt a file (dummy.txt) using Encryptor.exe,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000055,382501,"Command and Control - Download malicious URL to execute and exploit CVE-2023-36025 to execute remote malicious files Network traffic, Variant -2","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000056,887449,ICMP tunnel-based Exfil/upload Personally Identifiable Information data (various compressions),"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000058,837121,"Exploit Page - APT38, SMOOTHRIDE, Hacked Legitimate Websites","Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000058,379853,Host command line - Collecting Credentials (Cryptocurrency Wallets) Using Find-str Command,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
+6000061,887257,Scanning activity - TCP scans commonly used database ports,"Missing fields: attck_technique, l1_domain, l4_code, l4_name, stage_logic"
