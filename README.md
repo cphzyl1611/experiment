@@ -29,6 +29,9 @@
 - `docs/03_testbed_gap_analysis.md`
 - `docs/04_runner_design.md`
 - `docs/05_next_steps.md`
+- `docs/06_manual_review_plan.md`
+- `data/reports/warning_summary.md`
+- `data/reports/warning_summary.csv`
 
 ## Feasibility Summary
 
@@ -48,6 +51,19 @@ Run plan 当前统计：
 - Phase 2 增加 AD_LAB 后候选：180 actions。
 - Phase 3 增加服务环境后候选：352 actions。
 - 需要人工复核或跳过：1,675 actions。
+
+## Warnings and Manual Review
+
+`data/errors/action_pool_warnings.csv` 已汇总到 `data/reports/warning_summary.md` 和 `data/reports/warning_summary.csv`：
+
+| warning_type | count | 说明 |
+| --- | ---: | --- |
+| markdown_json_name_mismatch | 579 | Markdown 人工归因动作与 JSON 原始动作名称不完全匹配，不是解析失败。 |
+| missing_attribution_fields | 665 | 部分 JSON-only 或未匹配 action 缺少 L1/L4/ATT&CK/stage_logic 字段。 |
+
+`data/errors/parse_errors.csv` 当前只有表头；未记录 fatal parse errors。
+
+人工复核计划见 `docs/06_manual_review_plan.md`。复核顺序建议为：先看 Phase 1 的 468 条，再看 AD_LAB 的 180 条；UNSAFE 保持跳过或安全模拟，unsupported OS 保持透明计数。
 
 ## Current Testbed
 

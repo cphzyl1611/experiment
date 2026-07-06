@@ -62,6 +62,15 @@ RUN_PLAN_FIELDS = [
     "skip_reason",
 ]
 
+WARNING_SUMMARY_FIELDS = [
+    "warning_type",
+    "count",
+    "affected_playbook_count",
+    "representative_actions",
+    "likely_reason",
+    "suggested_fix",
+]
+
 SERVICE_ENVIRONMENTS = {"SERVICE_LAB", "WEB_LAB", "FILE_SERVER_LAB", "DNS_LAB", "MAIL_LAB"}
 MANUAL_REVIEW_TERMS = (
     "credential",
@@ -1007,4 +1016,90 @@ def build_run_plan_summary_markdown(rows: list[dict[str, str]]) -> str:
         "- Phase 2 requires AD_LAB and remains blocked for real credential theft or destructive behavior.",
         "- Phase 3 requires local dummy services only; no public C2 or external targets are allowed.",
     ]
+    return "\n".join(lines).rstrip() + "\n"
+
+
+def warning_type_for(message: str) -> str:
+    normalized = clean_cell(message)
+    if normalized == "No matching JSON action found; action_type/os/description may remain UNKNOWN.":
+        return "markdown_json_name_mismatch"
+    if normalized.startswith("Missing fields:"):
+        return "missing_attribution_fields"
+    if "交付物1 could not be parsed" in normalized:
+        return "delivery1_fallback_to_json"
+    return "other_warning"
+
+
+def warning_explanation(warning_type: str) -> tuple[str, str]:
+    explanations = {
+        "markdown_json_name_mismatch": (
+            "Markdown 人工归因动作与 JSON 原始动作名称不完全匹配; this is not a fatal parse failure.",
+            "Add a mapping override or improve fuzzy matching for renamed/abbreviated actions.",
+        ),
+        "missing_attribution_fields": (
+            "The source action lacks one or more L1/L4/ATT&CK/stage_logic fields after Markdown+JSON merge.",
+            "Review the action in 交付物1 and the source playbook; fill missing attribution manually where needed.",
+        ),
+        "delivery1_fallback_to_json": (
+            "交付物1 was unavailable or not parseable, so JSON extraction was used as fallback.",
+            "Check the Markdown table format and UTF-8 encoding, then rerun the action-pool builder.",
+        ),
+        "other_warning": (
+            "The warning does not match a known bucket and should be inspected directly.",
+            "Review the raw warning row and add a more specific warning_type if it recurs.",
+        ),
+    }
+    return explanations.get(warning_type, explanations["other_warning"])
+
+
+def summarize_warning_rows(rows: list[dict[str, str]]) -> list[dict[str, str]]:
+    grouped: dict[str, list[dict[str, str]]] = defaultdict(list)
+    for row in rows:
+        grouped[warning_type_for(row.get("warning", ""))].append(row)
+
+    order = {
+        "markdown_json_name_mismatch": 0,
+        "missing_attribution_fields": 1,
+        "delivery1_fallback_to_json": 2,
+        "other_warning": 3,
+    }
+    summary = []
+    for warning_type, warning_rows in sorted(grouped.items(), key=lambda item: (order.get(item[0], 99), item[0])):
+        likely_reason, suggested_fix = warning_explanation(warning_type)
+        summary.append(
+            {
+                "warning_type": warning_type,
+                "count": str(len(warning_rows)),
+                "affected_playbook_count": str(len({row.get("playbook_id", UNKNOWN) for row in warning_rows})),
+                "representative_actions": representative_actions(warning_rows),
+                "likely_reason": likely_reason,
+                "suggested_fix": suggested_fix,
+            }
+        )
+    return summary
+
+
+def build_warning_summary_markdown(summary_rows: list[dict[str, str]], parse_error_rows: list[dict[str, str]]) -> str:
+    lines = [
+        "# Warning Summary",
+        "",
+        "This report summarizes non-fatal warnings from `data/errors/action_pool_warnings.csv`.",
+        "",
+        "## Summary Table",
+        markdown_table(WARNING_SUMMARY_FIELDS, [[row.get(field, UNKNOWN) for field in WARNING_SUMMARY_FIELDS] for row in summary_rows]),
+        "",
+        "## Interpretation Notes",
+        "",
+        "- `markdown_json_name_mismatch`: Markdown 人工归因动作与 JSON 原始动作名称不完全匹配，不是解析失败；相关 action 仍保留人工归因字段，只是 action_type/os/description 可能为 UNKNOWN。",
+        "- `missing_attribution_fields`: 部分 JSON-only 或未匹配 action 缺少 L1/L4/ATT&CK/stage_logic 字段，需要人工补齐或接受 UNKNOWN。",
+        "",
+        "## Parse Error Status",
+        "",
+    ]
+    if parse_error_rows:
+        lines.append(f"Fatal parse error rows recorded: {len(parse_error_rows)}")
+        lines.append("")
+        lines.append(markdown_table(["source_file", "error"], [[row.get("source_file", UNKNOWN), row.get("error", UNKNOWN)] for row in parse_error_rows[:20]]))
+    else:
+        lines.append("No fatal parse errors were recorded.")
     return "\n".join(lines).rstrip() + "\n"

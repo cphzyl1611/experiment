@@ -165,6 +165,43 @@ class PipelineUtilsTests(unittest.TestCase):
         finally:
             path.unlink(missing_ok=True)
 
+    def test_warning_summary_groups_name_mismatch_and_parse_error_note(self):
+        utils = load_utils()
+        warnings = [
+            {
+                "playbook_id": "6000002",
+                "action_id": "6000002-S02-A003",
+                "action_name": "net localgroup - user discovery",
+                "warning": "No matching JSON action found; action_type/os/description may remain UNKNOWN.",
+            },
+            {
+                "playbook_id": "6000003",
+                "action_id": "6000003-S02-A001",
+                "action_name": "DarkGate RAT download",
+                "warning": "No matching JSON action found; action_type/os/description may remain UNKNOWN.",
+            },
+            {
+                "playbook_id": "6000004",
+                "action_id": "887001",
+                "action_name": "Some JSON-only action",
+                "warning": "Missing fields: l1_domain, l4_code, l4_name",
+            },
+        ]
+
+        summary = utils.summarize_warning_rows(warnings)
+
+        self.assertEqual(summary[0]["warning_type"], "markdown_json_name_mismatch")
+        self.assertEqual(summary[0]["count"], "2")
+        self.assertEqual(summary[0]["affected_playbook_count"], "2")
+        self.assertIn("net localgroup", summary[0]["representative_actions"])
+        self.assertIn("not a fatal parse failure", summary[0]["likely_reason"])
+        self.assertIn("mapping override", summary[0]["suggested_fix"])
+        self.assertEqual(summary[1]["warning_type"], "missing_attribution_fields")
+
+        markdown = utils.build_warning_summary_markdown(summary, parse_error_rows=[])
+        self.assertIn("No fatal parse errors were recorded.", markdown)
+        self.assertIn("Markdown 人工归因动作与 JSON 原始动作名称不完全匹配", markdown)
+
 
 if __name__ == "__main__":
     unittest.main()
