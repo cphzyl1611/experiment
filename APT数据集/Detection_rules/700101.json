@@ -1,0 +1,214 @@
+{
+  "data": {
+    "args": { "exploit_hash": {} },
+    "enable": true,
+    "action_type": "exploit",
+    "os": "any",
+    "must_sandbox": false,
+    "is_endpoint": true,
+    "severity": 4,
+    "uuid": "f74fd21a-d6f6-4085-a6be-9c1bd6ce114c",
+    "ver": 1,
+    "vid": "700101",
+    "notes": "Digidations Recommends:  The vendor has released an upgrade patch to fix the vulnerability. The patch link is: https://plugins.trac.wordpress.org/changeset/2401010/loginizer.",
+    "name": "Web Application Vulnerability - Wordpress Loginizer Plugin,  CVE-2020-27615,  SQL injection Vulnerability",
+    "desc": "This detection rule simulates WordPress Loginier before 1.6.4 has an SQL injection vulnerability, which is related to loginer_login.failed and lz_valid_ip. WordPress is a blog platform developed using the PHP language by the WordPress Foundation. This platform supports setting up personal blog websites on PHP and MySQL servers. Download manager is a website download management plugin used within it. \\n\\nPlease refer to:\\nhttps://cve.mitre.org/cgi-bin/cvename.cgi?name=CVE -2020-27615\\nhttps://wpdeeply.com/loginizer-before-1-6-4-sqli-injection/",
+    "created_at": "0001-01-01 08:05:43",
+    "updated_at": "2025-04-30 16:26:32",
+    "is_apt": false,
+    "brt_version": "4.9.0",
+    "common_detection_alerts": [
+      {
+        "message": "WordPress Login Attempt Detection",
+        "source": "Palo Alto Networks",
+        "source_identifier": "37480"
+      },
+      {
+        "message": "ET POLICY Cleartext WordPress Login",
+        "source": "Suricata",
+        "source_identifier": "2012843"
+      },
+      {
+        "message": "ET POLICY Http Client Body contains pwd= in cleartext",
+        "source": "Suricata",
+        "source_identifier": "2012888"
+      },
+      {
+        "message": "ET POLICY Cleartext WordPress Login",
+        "source": "Suricata",
+        "source_identifier": "2012843"
+      },
+      {
+        "message": "ET POLICY Http Client Body contains pwd= in cleartext",
+        "source": "Suricata",
+        "source_identifier": "2012888"
+      },
+      {
+        "message": "ET POLICY Cleartext WordPress Login",
+        "source": "Suricata",
+        "source_identifier": "2012843"
+      },
+      {
+        "message": "ET POLICY Http Client Body contains pwd= in cleartext",
+        "source": "Suricata",
+        "source_identifier": "2012888"
+      },
+      {
+        "message": "SQL injection on parameter log in /wp-login.php",
+        "source": "Imperva Web Application Firewall",
+        "source_identifier": null
+      }
+    ],
+    "tags": [
+      {
+        "uuid": "f74fd21a-d6f6-4085-a6be-9c1bd6ce114c",
+        "tag_type": "attack_name",
+        "tag": "SQL注入",
+        "tag_en": "SQL injection",
+        "type": 2
+      },
+      {
+        "uuid": "f74fd21a-d6f6-4085-a6be-9c1bd6ce114c",
+        "tag_type": "mitre_techniques",
+        "tag": "T1190 - 公开应用程序利用",
+        "tag_en": "T1190 - Exploit Public-Facing Application",
+        "type": 2
+      },
+      {
+        "uuid": "f74fd21a-d6f6-4085-a6be-9c1bd6ce114c",
+        "tag_type": "control",
+        "tag": "WAF",
+        "tag_en": "WAF",
+        "type": 2
+      },
+      {
+        "uuid": "f74fd21a-d6f6-4085-a6be-9c1bd6ce114c",
+        "tag_type": "control",
+        "tag": "NGFW",
+        "tag_en": "NGFW",
+        "type": 2
+      },
+      {
+        "uuid": "f74fd21a-d6f6-4085-a6be-9c1bd6ce114c",
+        "tag_type": "control",
+        "tag": "IDS/IPS",
+        "tag_en": "IDS/IPS",
+        "type": 2
+      },
+      {
+        "uuid": "f74fd21a-d6f6-4085-a6be-9c1bd6ce114c",
+        "tag_type": "cve",
+        "tag": "CVE-2020-27615",
+        "tag_en": "CVE-2020-27615",
+        "type": 2
+      },
+      {
+        "uuid": "f74fd21a-d6f6-4085-a6be-9c1bd6ce114c",
+        "tag_type": "mitre_mitigation",
+        "tag": "M1050",
+        "tag_en": "M1050",
+        "type": 2
+      },
+      {
+        "uuid": "f74fd21a-d6f6-4085-a6be-9c1bd6ce114c",
+        "tag_type": "mitre_mitigation",
+        "tag": "M1051",
+        "tag_en": "M1051",
+        "type": 2
+      },
+      {
+        "uuid": "f74fd21a-d6f6-4085-a6be-9c1bd6ce114c",
+        "tag_type": "software",
+        "tag": "WordPress Loginizer Plugin",
+        "tag_en": "WordPress Loginizer Plugin",
+        "type": 2
+      },
+      {
+        "uuid": "f74fd21a-d6f6-4085-a6be-9c1bd6ce114c",
+        "tag_type": "vendor",
+        "tag": "WordPress",
+        "tag_en": "WordPress",
+        "type": 2
+      },
+      {
+        "uuid": "f74fd21a-d6f6-4085-a6be-9c1bd6ce114c",
+        "tag_type": "attack_type",
+        "tag": "注入",
+        "tag_en": "Injection",
+        "type": 2
+      },
+      {
+        "uuid": "f74fd21a-d6f6-4085-a6be-9c1bd6ce114c",
+        "tag_type": "mitre_tactics",
+        "tag": "TA0001 - 初始访问",
+        "tag_en": "TA0001 - Initial Access",
+        "type": 2
+      }
+    ],
+    "old_tags": {
+      "control": ["Control:WAF", "Control:NGFW"],
+      "mitre_mitigation": ["ATT\u0026CK:M1050", "ATT\u0026CK:M1051"],
+      "nist_control": null,
+      "os": ["OS:ANY"],
+      "run_as": null,
+      "src_destination": ["Src:External:Untrusted+Dst:DMZ"],
+      "user": null,
+      "user_control": null,
+      "user_mitre_mitigation": [],
+      "user_nist_control": null,
+      "user_os": null,
+      "user_run_as": null,
+      "user_src_destination": null,
+      "verodin": ["ATT\u0026CK:Initial Access", "ATT\u0026CK:T1190"],
+      "catetory": null,
+      "affected_software": ["Wordpress - Loginizer"],
+      "app": ["http", "wordpress"],
+      "target": ["web"],
+      "cve": ["CVE-2020-27615"]
+    },
+    "exploit_action": {
+      "auth_type": "",
+      "default_ports": [80],
+      "dnslog": false,
+      "execute_file": "700101_0.secbin",
+      "family": "web",
+      "md5sum": "5713163834f34821b339714ac68ccfd5",
+      "need_auth": false,
+      "rasp": {},
+      "service_key": "services/www"
+    },
+    "arch": ["x86_64"],
+    "trees": [
+      "Behavior Type\u003eGeneral-Behavior",
+      "Attacker Location\u003eGeneral-Location",
+      "OS/Platform\u003eGeneral-OS/Platform",
+      "Attack Vector\u003eGeneral-Web",
+      "Covert\u003eNo",
+      "Stage of Attack\u003eExploitation"
+    ],
+    "is_vulnhub": false,
+    "is_self": false,
+    "is_delete": false,
+    "last_run": {
+      "time": "",
+      "error": false,
+      "count": 0,
+      "jobId": 0,
+      "jobGroupId": 0,
+      "jobGroupActionId": 0
+    },
+    "selfActionTags": []
+  },
+  "payload": {
+    "auth_type": "",
+    "default_ports": [80],
+    "dnslog": false,
+    "execute_file": "700101_0.secbin",
+    "family": "web",
+    "md5sum": "5713163834f34821b339714ac68ccfd5",
+    "need_auth": false,
+    "rasp": {},
+    "service_key": "services/www"
+  },
+  "sequences": null
+}

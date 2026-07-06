@@ -1,0 +1,404 @@
+{
+  "data": {
+    "enable": true,
+    "action_type": "host_cli",
+    "os": "unknow",
+    "must_sandbox": false,
+    "is_endpoint": true,
+    "severity": 3,
+    "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+    "ver": 16,
+    "vid": "373535",
+    "timeout_ms": 1000,
+    "notes": "Digidations recommends running this Rule as Root or a non-administrator user on OS macOS Validator.",
+    "name": "Host Command Line - Loading com.UserAgent.va.plist file via launchctl in macOS",
+    "action_mitigation": "",
+    "metadata_version": 31,
+    "desc": "This validation rule simulates an adversary attempt to load an Agent for Macma Malware via launchctl.",
+    "created_at": "2025-04-25 23:13:58",
+    "updated_at": "2025-04-25 23:13:58",
+    "is_apt": false,
+    "is_self": false,
+    "is_net_host_cli": false,
+    "is_delete": false,
+    "is_vulnhub": false,
+    "common_detection_alerts": [],
+    "tags": [
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "control",
+        "tag": "AV",
+        "tag_en": "AV",
+        "type": 1
+      },
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "control",
+        "tag": "EDR/XDR",
+        "tag_en": "EDR/XDR",
+        "type": 1
+      },
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "control",
+        "tag": "HIDS",
+        "tag_en": "HIDS",
+        "type": 1
+      },
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "control",
+        "tag": "AV",
+        "tag_en": "AV",
+        "type": 1
+      },
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "control",
+        "tag": "EDR/XDR",
+        "tag_en": "EDR/XDR",
+        "type": 1
+      },
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "malware_os",
+        "tag": "MacOS",
+        "tag_en": "MacOS",
+        "type": 1
+      },
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "malware_type",
+        "tag": "黑客工具",
+        "tag_en": "Hacking Tool",
+        "type": 1
+      },
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "mitre_techniques",
+        "tag": "T1569.001 - Launchctl",
+        "tag_en": "T1569.001 - Launchctl",
+        "type": 1
+      },
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "mitre_tactics",
+        "tag": "TA0002 - 攻击执行",
+        "tag_en": "TA0002 - Execution",
+        "type": 1
+      },
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "src_destination",
+        "tag": "Src:Internal:Trusted",
+        "tag_en": "Src:Internal:Trusted",
+        "type": 1
+      },
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "run_as",
+        "tag": "Root",
+        "tag_en": "Root",
+        "type": 1
+      },
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "os",
+        "tag": "macOS:12 Monterey",
+        "tag_en": "macOS:12 Monterey",
+        "type": 1
+      },
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "os",
+        "tag": "macOS:13 Ventura",
+        "tag_en": "macOS:13 Ventura",
+        "type": 1
+      },
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "os",
+        "tag": "macOS:14 Sonoma",
+        "tag_en": "macOS:14 Sonoma",
+        "type": 1
+      },
+      {
+        "uuid": "b18675c2-b73e-456d-809b-85092e12084b",
+        "tag_type": "mitre_mitigation",
+        "tag": "M1018",
+        "tag_en": "M1018",
+        "type": 1
+      }
+    ],
+    "old_tags": {
+      "control": null,
+      "mitre_mitigation": null,
+      "nist_control": null,
+      "os": null,
+      "run_as": null,
+      "src_destination": null,
+      "user": null,
+      "user_control": null,
+      "user_mitre_mitigation": null,
+      "user_nist_control": null,
+      "user_os": null,
+      "user_run_as": null,
+      "user_src_destination": null,
+      "verodin": [
+        "run_as Root",
+        "os macOS:12 Monterey",
+        "os macOS:13 Ventura",
+        "control AV",
+        "mitre_techniques T1569.001 - Launchctl",
+        "control EDR/XDR",
+        "control HIDS",
+        "mitre_mitigation ATT\u0026CK:M1018",
+        "src_destination Src:Internal:Trusted",
+        "os macOS:14 Sonoma",
+        "mitre_tactics TA0002 - 攻击执行"
+      ],
+      "catetory": null,
+      "affected_software": null,
+      "app": null,
+      "target": null,
+      "cve": null
+    },
+    "trees": [
+      "Attack Vector\u003eOS",
+      "Attacker Location\u003eExternal",
+      "Behavior Type\u003eGeneral-Behavior",
+      "OS/Platform\u003eMac",
+      "Stage of Attack\u003eAction on Target"
+    ],
+    "host_cli_action": {
+      "delivery_failed_result": "blocked",
+      "delivery_wait_time": 5,
+      "destination_exists_result": "overwrite",
+      "host_cli_action_file_transfer_libraries": [
+        {
+          "destination_directory": "/tmp/{{v_action_id}}",
+          "destination_name": "UserAgent",
+          "file_name": "UserAgent",
+          "file_owner": "system",
+          "file_transfer_library": 999056112,
+          "filesize": 1515136,
+          "md5sum": "7b8d6c50b8989e0a7fb9754952e2e772",
+          "sha1sum": "5b853e2a226a15a2cdbacd17642a75c6bd4e7fe2",
+          "sha256sum": "e2ef100c6746cc224193c4d1dfdbf81d7e94d224a0890799fa5e06b2436de97c"
+        },
+        {
+          "destination_directory": "/tmp/{{v_action_id}}",
+          "destination_name": "com.UserAgent.va.plist",
+          "file_name": "com.UserAgent.va.plist",
+          "file_owner": "system",
+          "file_transfer_library": 999056113,
+          "filesize": 649,
+          "md5sum": "b9bb75b4d03ab9e388428d83ce342228",
+          "sha1sum": "37f52157bdbcc66d367d61c33967ebd16f2e2cc8",
+          "sha256sum": "6fbf8170b37bc854ec66da821fa9200cbc9f006e0272572cc95b8235b640a79f"
+        }
+      ],
+      "monitor_connections": "off",
+      "raw_text": "mkdir -p /tmp/UserAgent/lib/\r\ncp /tmp/{{v_action_id}}/UserAgent /tmp/UserAgent/lib; cp /tmp/{{v_action_id}}/com.UserAgent.va.plist /Library/LaunchAgents\r\nlaunchctl load -w /Library/LaunchAgents/com.UserAgent.va.plist\r\n/bin/cat /tmp/test.txt\r\nlaunchctl unload /Library/LaunchAgents/com.UserAgent.va.plist\r\n rm -rf \"/Library/LaunchAgents/com.UserAgent.va.plist\" \"/tmp/{{v_action_id}}\" \"/tmp/test.txt\" \"/tmp/UserAgent\"\r\n",
+      "shell": "bash",
+      "steps": [
+        {
+          "check_events": true,
+          "command": "mkdir -p /tmp/UserAgent/lib/",
+          "prompt": "auto",
+          "sleep": 4,
+          "step_order": 1,
+          "success_check": "zero",
+          "success_order": 1,
+          "timeout": 60
+        },
+        {
+          "check_events": true,
+          "command": "cp /tmp/{{v_action_id}}/UserAgent /tmp/UserAgent/lib; cp /tmp/{{v_action_id}}/com.UserAgent.va.plist /Library/LaunchAgents",
+          "prompt": "auto",
+          "sleep": 4,
+          "step_order": 2,
+          "success_check": "zero",
+          "success_order": 1,
+          "timeout": 60
+        },
+        {
+          "check_events": true,
+          "command": "launchctl load -w /Library/LaunchAgents/com.UserAgent.va.plist",
+          "prompt": "auto",
+          "sleep": 4,
+          "step_order": 3,
+          "success_check": "zero",
+          "success_order": 1,
+          "timeout": 60
+        },
+        {
+          "check_events": true,
+          "command": "/bin/cat /tmp/test.txt",
+          "prompt": "auto",
+          "sleep": 4,
+          "step_order": 4,
+          "success_check": "match",
+          "success_match": "Sample\\ Service\\ from",
+          "success_order": 1,
+          "timeout": 60
+        },
+        {
+          "check_events": true,
+          "cleanup": true,
+          "command": "launchctl unload /Library/LaunchAgents/com.UserAgent.va.plist",
+          "prompt": "auto",
+          "sleep": 4,
+          "step_order": 5,
+          "success_check": "zero",
+          "success_order": 1,
+          "timeout": 60
+        },
+        {
+          "check_events": true,
+          "cleanup": true,
+          "command": " rm -rf \"/Library/LaunchAgents/com.UserAgent.va.plist\" \"/tmp/{{v_action_id}}\" \"/tmp/test.txt\" \"/tmp/UserAgent\"",
+          "prompt": "auto",
+          "sleep": 4,
+          "step_order": 6,
+          "success_check": "zero",
+          "success_order": 1,
+          "timeout": 60
+        }
+      ]
+    },
+    "required_parms": [],
+    "is_http": false,
+    "args": { "custom_shell_path": "" },
+    "arch": null,
+    "last_run": {
+      "time": "",
+      "error": false,
+      "count": 0,
+      "jobId": 0,
+      "jobGroupId": 0,
+      "jobGroupActionId": 0
+    },
+    "selfActionTags": []
+  },
+  "payload": {
+    "delivery_failed_result": "blocked",
+    "delivery_wait_time": 5,
+    "destination_exists_result": "overwrite",
+    "host_cli_action_file_transfer_libraries": [
+      {
+        "check_date": "0001-01-01 00:00:00",
+        "destination_directory": "/tmp/{{v_action_id}}",
+        "destination_name": "UserAgent",
+        "file_name": "UserAgent",
+        "file_owner": "system",
+        "file_transfer_library": 999056112,
+        "file_type": "mach",
+        "filesize": 1515136,
+        "first_submission_date": "0001-01-01 00:00:00",
+        "last_submission_date": "0001-01-01 00:00:00",
+        "md5sum": "7b8d6c50b8989e0a7fb9754952e2e772",
+        "sha1sum": "5b853e2a226a15a2cdbacd17642a75c6bd4e7fe2",
+        "sha256sum": "e2ef100c6746cc224193c4d1dfdbf81d7e94d224a0890799fa5e06b2436de97c"
+      },
+      {
+        "check_date": "0001-01-01 00:00:00",
+        "destination_directory": "/tmp/{{v_action_id}}",
+        "destination_name": "com.UserAgent.va.plist",
+        "file_name": "com.UserAgent.va.plist",
+        "file_owner": "system",
+        "file_transfer_library": 999056113,
+        "file_type": "xml",
+        "filesize": 649,
+        "first_submission_date": "0001-01-01 00:00:00",
+        "last_submission_date": "0001-01-01 00:00:00",
+        "md5sum": "b9bb75b4d03ab9e388428d83ce342228",
+        "sha1sum": "37f52157bdbcc66d367d61c33967ebd16f2e2cc8",
+        "sha256sum": "6fbf8170b37bc854ec66da821fa9200cbc9f006e0272572cc95b8235b640a79f"
+      }
+    ],
+    "monitor_connections": "off",
+    "raw_text": "mkdir -p /tmp/UserAgent/lib/\r\ncp /tmp/{{v_action_id}}/UserAgent /tmp/UserAgent/lib; cp /tmp/{{v_action_id}}/com.UserAgent.va.plist /Library/LaunchAgents\r\nlaunchctl load -w /Library/LaunchAgents/com.UserAgent.va.plist\r\n/bin/cat /tmp/test.txt\r\nlaunchctl unload /Library/LaunchAgents/com.UserAgent.va.plist\r\n rm -rf \"/Library/LaunchAgents/com.UserAgent.va.plist\" \"/tmp/{{v_action_id}}\" \"/tmp/test.txt\" \"/tmp/UserAgent\"\r\n",
+    "shell": "bash",
+    "steps": [
+      {
+        "check_events": true,
+        "command": "mkdir -p /tmp/UserAgent/lib/",
+        "prompt": "auto",
+        "sleep": 4,
+        "step_order": 1,
+        "success_check": "zero",
+        "success_order": 1,
+        "timeout": 60
+      },
+      {
+        "check_events": true,
+        "command": "cp /tmp/{{v_action_id}}/UserAgent /tmp/UserAgent/lib; cp /tmp/{{v_action_id}}/com.UserAgent.va.plist /Library/LaunchAgents",
+        "prompt": "auto",
+        "sleep": 4,
+        "step_order": 2,
+        "success_check": "zero",
+        "success_order": 1,
+        "timeout": 60
+      },
+      {
+        "check_events": true,
+        "command": "launchctl load -w /Library/LaunchAgents/com.UserAgent.va.plist",
+        "prompt": "auto",
+        "sleep": 4,
+        "step_order": 3,
+        "success_check": "zero",
+        "success_order": 1,
+        "timeout": 60
+      },
+      {
+        "check_events": true,
+        "command": "/bin/cat /tmp/test.txt",
+        "prompt": "auto",
+        "sleep": 4,
+        "step_order": 4,
+        "success_check": "match",
+        "success_match": "Sample\\ Service\\ from",
+        "success_order": 1,
+        "timeout": 60
+      },
+      {
+        "check_events": true,
+        "cleanup": true,
+        "command": "launchctl unload /Library/LaunchAgents/com.UserAgent.va.plist",
+        "prompt": "auto",
+        "sleep": 4,
+        "step_order": 5,
+        "success_check": "zero",
+        "success_order": 1,
+        "timeout": 60
+      },
+      {
+        "check_events": true,
+        "cleanup": true,
+        "command": " rm -rf \"/Library/LaunchAgents/com.UserAgent.va.plist\" \"/tmp/{{v_action_id}}\" \"/tmp/test.txt\" \"/tmp/UserAgent\"",
+        "prompt": "auto",
+        "sleep": 4,
+        "step_order": 6,
+        "success_check": "zero",
+        "success_order": 1,
+        "timeout": 60
+      }
+    ]
+  },
+  "blue_sugges": null,
+  "sequences": [
+    {
+      "uuid": "d187c236-ad50-4b8a-a714-e1f420c5f3b2",
+      "ver": 0,
+      "vid": "386378",
+      "name": "Malicious Campaign Scenario - macOS.Macma Malware（macOS）campaign",
+      "desc": "This validation scenario covers various activities of the macOS.Macma Malware under macOS. The macOS.Macma backdoor is a malicious payload discovered by Google TAG in August 2021 and published in November 2021. The backdoor appears to have been developed for many years and there are currently two versions. In the newer version, adversary exploited the remote code execution (RCE) 0day vulnerability in WebKit at the time and the local privilege escalation (LPE) vulnerability in the XNU kernel to deliver the Macma payload to unsuspecting Mac users with root privileges through a watering hole attack campaign. In earlier versions, adversary relied on social engineering to trick users into running trojan applications that delivered similar payloads.",
+      "stop_on_error": false,
+      "profiles": null,
+      "tags": null,
+      "created_at": "2025-04-25 23:13:51",
+      "updated_at": "" 
+    }
+  ]
+}

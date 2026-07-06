@@ -1,0 +1,208 @@
+{
+    "id": "f49f708f-64e1-4f39-a6be-ac3f5c29bcfb",
+    "name": "Web Security Detection Scenario - Microsoft Exchange Series Version Vulnerability Detection Scenario",
+    "desc": "This detection scenario simulates the exploitation of vulnerabilities in the Microsoft Exchange series of versions. A series of serious security vulnerabilities have been discovered in Microsoft's Exchange Server mail server, which exist in the Exchange Server's Web service and may be exploited by adversary to remotely execute malicious code and obtain unauthorized access to the affected server. These include the Microsoft Exchange Server server-side request forgery vulnerability (CVE-2022-41040), the Microsoft Exchange Server remote code execution vulnerability (CVE-2021-34473), and the Microsoft Exchange Server POST-Based reflective XSS vulnerability (CVE-2021-41349). Microsoft Exchange Server is an email service program of Microsoft Corporation in the United States. It provides functions such as mail access, storage, forwarding, voice mail, and mail filtering.",
+    "vid": "600110",
+    "simulation_type": "sequence",
+    "is_apt": false,
+    "remendation": 4,
+    "product": "",
+    "sequence_steps": [
+        {
+            "name": "Application Vulnerability - Microsoft Exchange Server,  CVE-2022-41040,   Server-Side Request Forgery Vulnerability",
+            "desc": "This detection rule simulates the exploitation of Microsoft Exchange Server 2019 and earlier versions of Autodiscover service‘s a Server-Side request forgery (SSRF) vulnerability, which allows authenticated remote Adversaries to gain high-level access when exploited by adversary. \\n\\nPlease refer to:\\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2022-41040 https://www.microsoft.com/en-us/security/blog/2022/09/30/analyzing-attacks-using-the-exchange-vulnerabilities-cve-2022-41040-and-cve-2022-41082/",
+            "order": 1,
+            "actions": [
+                {
+                    "args": null,
+                    "enable": false,
+                    "action_type": "exploit",
+                    "os": "any",
+                    "must_sandbox": false,
+                    "is_endpoint": true,
+                    "severity": 0,
+                    "uuid": "28908f8d-bc7b-411c-b86c-d65a60718130",
+                    "ver": 0,
+                    "vid": "700171",
+                    "name": "Application Vulnerability - Microsoft Exchange Server,  CVE-2022-41040,   Server-Side Request Forgery Vulnerability",
+                    "created_at": "",
+                    "updated_at": "",
+                    "is_apt": false,
+                    "old_tags": null,
+                    "arch": [
+                        "x86_64"
+                    ],
+                    "is_vulnhub": false,
+                    "is_self": false,
+                    "is_delete": false,
+                    "last_run": {
+                        "time": "",
+                        "error": false,
+                        "count": 0,
+                        "jobId": 0,
+                        "jobGroupId": 0,
+                        "jobGroupActionId": 0
+                    },
+                    "selfActionTags": null
+                }
+            ]
+        },
+        {
+            "name": "Application Vulnerability - Microsoft Exchange Server,  CVE-2021-34473,  Remote Code Execution Vulnerability",
+            "desc": "This detection rule simulates exploitation for Microsoft Exchange Server's code injection vulnerability. The following products and versions are affected: Microsoft Exchange Server 2013 Cumulative Update 23, Microsoft Exchange Server 2019 Cumulative Update 9,Microsoft Exchange Server 2016 Cumulative Update 20,Microsoft Exchange Server 2016 Cumulative Update 19,Microsoft Exchange Server 2019 Cumulative Update 8。Microsoft Exchange Server is an email service program developed by Microsoft in the United States. It provides functions such as email access, storage, forwarding, voice mail, and email filtering and filtering. \\n\\nPlease refer to:\\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-34473 https://nvd.nist.gov/vuln/detail/CVE-2021-34473",
+            "order": 2,
+            "actions": [
+                {
+                    "args": null,
+                    "enable": false,
+                    "action_type": "exploit",
+                    "os": "any",
+                    "must_sandbox": false,
+                    "is_endpoint": true,
+                    "severity": 0,
+                    "uuid": "a7fcda74-7189-45c7-af49-2ca4db7fdc89",
+                    "ver": 0,
+                    "vid": "700242",
+                    "name": "Application Vulnerability - Microsoft Exchange Server,  CVE-2021-34473,  Remote Code Execution Vulnerability",
+                    "created_at": "",
+                    "updated_at": "",
+                    "is_apt": false,
+                    "old_tags": null,
+                    "arch": [
+                        "x86_64"
+                    ],
+                    "is_vulnhub": false,
+                    "is_self": false,
+                    "is_delete": false,
+                    "last_run": {
+                        "time": "",
+                        "error": false,
+                        "count": 0,
+                        "jobId": 0,
+                        "jobGroupId": 0,
+                        "jobGroupActionId": 0
+                    },
+                    "selfActionTags": null
+                }
+            ]
+        },
+        {
+            "name": "Application Vulnerability - Microsoft Exchange Server,  CVE-2021-41349,  POST-Based,  Reflected XSS Vulnerability",
+            "desc": "This detection rule simulates Microsoft Exchange Server has a spoofing vulnerability, please note that this CVE ID is different from CVE-2021-42305. Adversary can exploit this vulnerability for spoofing attacks. This vulnerability may lead to adversary exploiting the victim's identity to perform unauthorized operations on the Exchange Server. Digidations recommends that users take timely measures to fix this vulnerability and reduce risks. \\n\\nPlease refer to:\\nhttps://msrc.microsoft.com/update-guide/vulnerability/CVE-2021-41349\\nhttps://nvd.nist.gov/vuln/detail/CVE-2021-41349",
+            "order": 3,
+            "actions": [
+                {
+                    "args": null,
+                    "enable": false,
+                    "action_type": "exploit",
+                    "os": "any",
+                    "must_sandbox": false,
+                    "is_endpoint": true,
+                    "severity": 0,
+                    "uuid": "968d60e8-aa6a-4876-b8ba-f260027f9597",
+                    "ver": 0,
+                    "vid": "700144",
+                    "name": "Application Vulnerability - Microsoft Exchange Server,  CVE-2021-41349,  POST-Based,  Reflected XSS Vulnerability",
+                    "created_at": "",
+                    "updated_at": "",
+                    "is_apt": false,
+                    "old_tags": null,
+                    "arch": [
+                        "x86_64"
+                    ],
+                    "is_vulnhub": false,
+                    "is_self": false,
+                    "is_delete": false,
+                    "last_run": {
+                        "time": "",
+                        "error": false,
+                        "count": 0,
+                        "jobId": 0,
+                        "jobGroupId": 0,
+                        "jobGroupActionId": 0
+                    },
+                    "selfActionTags": null
+                }
+            ]
+        },
+        {
+            "name": "Application Vulnerability - Microsoft Exchange Server,  CVE-2020-16875,  Authenticated Remote Code Execution Vulnerability",
+            "desc": "This detection rule simulates a remote code execution vulnerability in Microsoft Exchange server, which is caused by improper validation of command-line parameters. Adversary can exploit this vulnerability to run arbitrary code in the system user context. The following products and versions are affected: Microsoft Exchange Server 2016 Cumulative Update 17, Microsoft Exchange Server 2016 Cumulative Update 16, Microsoft Exchange Server 2019 Cumulative Update 6, and Microsoft Exchange Server 2019 Cumulative Update 5. Microsoft Exchange Server is an email service program developed by Microsoft in the United States. It provides functions such as email access, storage, forwarding, voice mail, and email filtering and filtering. \\n\\nPlease refer to:\\nhttps://portal.msrc.microsoft.com/en-us/security-guidance/advisory/CVE-2020-16875",
+            "order": 4,
+            "actions": [
+                {
+                    "args": null,
+                    "enable": false,
+                    "action_type": "exploit",
+                    "os": "any",
+                    "must_sandbox": false,
+                    "is_endpoint": true,
+                    "severity": 0,
+                    "uuid": "d1e9493a-8686-48b9-b445-1d6cf054aaf3",
+                    "ver": 0,
+                    "vid": "700301",
+                    "name": "Application Vulnerability - Microsoft Exchange Server,  CVE-2020-16875,  Authenticated Remote Code Execution Vulnerability",
+                    "created_at": "",
+                    "updated_at": "",
+                    "is_apt": false,
+                    "old_tags": null,
+                    "arch": [
+                        "x86_64"
+                    ],
+                    "is_vulnhub": false,
+                    "is_self": false,
+                    "is_delete": false,
+                    "last_run": {
+                        "time": "",
+                        "error": false,
+                        "count": 0,
+                        "jobId": 0,
+                        "jobGroupId": 0,
+                        "jobGroupActionId": 0
+                    },
+                    "selfActionTags": null
+                }
+            ]
+        },
+        {
+            "name": "Application Vulnerability - Microsoft Exchange,  CVE-2021-26855,  Server-Side Request Forgery Vulnerability",
+            "desc": "This detection rule simulates the exploitation for Microsoft Exchange Server security vulnerability. Adversary can construct malicious HTTP requests and authenticate them through Exchange Server. Then scan the internal network to obtain sensitive user information. Microsoft Exchange Server is an email service program developed by Microsoft in the United States. It provides functions such as email access, storage, forwarding, voice mail, and email filtering and filtering. \\n\\nThe following products and versions are affected: \\nMicrosoft Exchange Server 2013 Cumulative Update 23, \\nMicrosoft Exchange Server 2019 Cumulative Update 7,\\nMicrosoft Exchange Server 2016 Cumulative Update 18,\\nMicrosoft Exchange Server 2016 Cumulative Update 19,\\nMicrosoft Exchange Server 2019 Cumulative Update 8。 \\n\\nhttps://nvd.nist.gov/vuln/detail/CVE-2021-26855\\nhttps://msrc.microsoft.com/update-guide/en-US/vulnerability/CVE-2021-26855",
+            "order": 5,
+            "actions": [
+                {
+                    "args": null,
+                    "enable": false,
+                    "action_type": "exploit",
+                    "os": "any",
+                    "must_sandbox": false,
+                    "is_endpoint": true,
+                    "severity": 0,
+                    "uuid": "640b9501-3f37-48eb-bd84-50e5069ff9f3",
+                    "ver": 0,
+                    "vid": "700309",
+                    "name": "Application Vulnerability - Microsoft Exchange,  CVE-2021-26855,  Server-Side Request Forgery Vulnerability",
+                    "created_at": "",
+                    "updated_at": "",
+                    "is_apt": false,
+                    "old_tags": null,
+                    "arch": [
+                        "x86_64"
+                    ],
+                    "is_vulnhub": false,
+                    "is_self": false,
+                    "is_delete": false,
+                    "last_run": {
+                        "time": "",
+                        "error": false,
+                        "count": 0,
+                        "jobId": 0,
+                        "jobGroupId": 0,
+                        "jobGroupActionId": 0
+                    },
+                    "selfActionTags": null
+                }
+            ]
+        }
+    ],
+    "updated_at": "2025-04-30 16:36:34"
+}

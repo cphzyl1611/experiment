@@ -1,0 +1,250 @@
+{
+    "id": "7d00d7cb-71a4-485e-83af-6342b830fbad",
+    "vid": "386393",
+    "stop_on_error": false,
+    "name": "Malicious Campaign Scenario - LightSpy spyware download threat targeting macOS users",
+    "desc": "This validation scenario includes downloading various variants of the LightSpy spyware targeting macOS users. The new macOS variant of the LightSpy spyware exploits a Safari WebKit vulnerability to spread Mach-O binaries disguised as PNG images. The malware establishes persistence, gains root privileges, and connects to the Command and Control server to execute commands and download plugins. The plugins support audio capture, photos, screen recording, file collection, and data extraction from browsers and iCloud keychains. This macOS variant exploits known vulnerabilities and has been active since at least January 2024. Advanced surveillance capabilities have been found in its variants. Please refer to: https://www.rewterz.com/threat-advisory/advanced-surveillance-capabilities-found-in-macos-variant-of-lightspy-spyware-active-iocs",
+    "simulation_type": "eval",
+    "is_apt": false,
+    "remendation": 5,
+    "product": "network",
+    "sequence_steps": [
+        {
+            "name": "Advanced Surveillance Capabilities Found in macOS Variant of LightSpy Spyware – Active IOCs - Rewterz #1",
+            "desc": "",
+            "order": 1,
+            "actions": [
+                {
+                    "enable": false,
+                    "action_type": "file_transfer",
+                    "os": "any",
+                    "must_sandbox": false,
+                    "is_endpoint": false,
+                    "severity": 0,
+                    "uuid": "d2ca8c83-ee8a-4a44-804a-6859bfc51b17",
+                    "ver": 0,
+                    "vid": "373821",
+                    "name": "Malicious File Transfer - LightSpy spyware file for macOS users,  download,  variant -1",
+                    "action_mitigation": "",
+                    "created_at": "",
+                    "updated_at": "",
+                    "is_apt": false,
+                    "is_self": false,
+                    "is_net_host_cli": false,
+                    "is_delete": false,
+                    "is_vulnhub": false,
+                    "old_tags": null,
+                    "required_parms": [],
+                    "is_http": false,
+                    "args": {
+                        "content_encoding": "",
+                        "custom_shell_path": "",
+                        "dns_domain": "",
+                        "orig_file_name": "0f66a4daba647486d2c9d838592cba298df2dbf38f2008b6571af8a562bc306c.macho",
+                        "path": "",
+                        "target_port": "80",
+                        "transfer": {
+                            "method": "get",
+                            "protocol": "http"
+                        },
+                        "tunnel": {
+                            "protocol": ""
+                        }
+                    },
+                    "arch": null,
+                    "last_run": {
+                        "time": "",
+                        "error": false,
+                        "count": 0,
+                        "jobId": 0,
+                        "jobGroupId": 0,
+                        "jobGroupActionId": 0
+                    },
+                    "selfActionTags": null
+                }
+            ]
+        },
+        {
+            "name": "Advanced Surveillance Capabilities Found in macOS Variant of LightSpy Spyware – Active IOCs - Rewterz #2",
+            "desc": "",
+            "order": 2,
+            "actions": [
+                {
+                    "enable": false,
+                    "action_type": "file_transfer",
+                    "os": "any",
+                    "must_sandbox": false,
+                    "is_endpoint": false,
+                    "severity": 0,
+                    "uuid": "51908e88-d6d8-4f1e-9ffe-15bae1b84049",
+                    "ver": 0,
+                    "vid": "373820",
+                    "name": "Malicious File Transfer - LightSpy spyware file for macOS users,  download,  variant -2",
+                    "action_mitigation": "",
+                    "created_at": "",
+                    "updated_at": "",
+                    "is_apt": false,
+                    "is_self": false,
+                    "is_net_host_cli": false,
+                    "is_delete": false,
+                    "is_vulnhub": false,
+                    "old_tags": null,
+                    "required_parms": [],
+                    "is_http": false,
+                    "args": {
+                        "content_encoding": "",
+                        "custom_shell_path": "",
+                        "dns_domain": "",
+                        "orig_file_name": "/Users/asclepi/Downloads/4b973335755bd8d48f34081b6d1bea9ed18ac1f68879d4b0a9211bbab8fa5ff4",
+                        "path": "",
+                        "target_port": "80",
+                        "transfer": {
+                            "method": "get",
+                            "protocol": "http"
+                        },
+                        "tunnel": {
+                            "protocol": ""
+                        }
+                    },
+                    "arch": null,
+                    "last_run": {
+                        "time": "",
+                        "error": false,
+                        "count": 0,
+                        "jobId": 0,
+                        "jobGroupId": 0,
+                        "jobGroupActionId": 0
+                    },
+                    "selfActionTags": null
+                }
+            ]
+        },
+        {
+            "name": "Advanced Surveillance Capabilities Found in macOS Variant of LightSpy Spyware – Active IOCs - Rewterz #3",
+            "desc": "",
+            "order": 3,
+            "actions": [
+                {
+                    "enable": false,
+                    "action_type": "file_transfer",
+                    "os": "any",
+                    "must_sandbox": false,
+                    "is_endpoint": false,
+                    "severity": 0,
+                    "uuid": "c98e4796-63b5-41c0-9830-378372463809",
+                    "ver": 0,
+                    "vid": "373819",
+                    "name": "Malicious File Transfer - LightSpy spyware file for macOS users,  download,  variant -3",
+                    "action_mitigation": "",
+                    "created_at": "",
+                    "updated_at": "",
+                    "is_apt": false,
+                    "is_self": false,
+                    "is_net_host_cli": false,
+                    "is_delete": false,
+                    "is_vulnhub": false,
+                    "old_tags": null,
+                    "required_parms": [],
+                    "is_http": false,
+                    "args": {
+                        "content_encoding": "",
+                        "custom_shell_path": "",
+                        "dns_domain": "",
+                        "orig_file_name": "",
+                        "path": "",
+                        "target_port": "80",
+                        "transfer": {
+                            "method": "get",
+                            "protocol": "http"
+                        },
+                        "tunnel": {
+                            "protocol": ""
+                        }
+                    },
+                    "arch": null,
+                    "last_run": {
+                        "time": "",
+                        "error": false,
+                        "count": 0,
+                        "jobId": 0,
+                        "jobGroupId": 0,
+                        "jobGroupActionId": 0
+                    },
+                    "selfActionTags": null
+                }
+            ]
+        },
+        {
+            "name": "Advanced Surveillance Capabilities Found in macOS Variant of LightSpy Spyware – Active IOCs - Rewterz #4",
+            "desc": "",
+            "order": 4,
+            "actions": [
+                {
+                    "enable": false,
+                    "action_type": "file_transfer",
+                    "os": "any",
+                    "must_sandbox": false,
+                    "is_endpoint": false,
+                    "severity": 0,
+                    "uuid": "b7039c53-f563-408a-8d35-53e1863389fd",
+                    "ver": 0,
+                    "vid": "373818",
+                    "name": "Malicious File Transfer - LightSpy spyware file for macOS users,  download,  variant -4",
+                    "action_mitigation": "",
+                    "created_at": "",
+                    "updated_at": "",
+                    "is_apt": false,
+                    "is_self": false,
+                    "is_net_host_cli": false,
+                    "is_delete": false,
+                    "is_vulnhub": false,
+                    "old_tags": null,
+                    "required_parms": [],
+                    "is_http": false,
+                    "args": {
+                        "content_encoding": "",
+                        "custom_shell_path": "",
+                        "dns_domain": "",
+                        "orig_file_name": "20004312341.png",
+                        "path": "",
+                        "target_port": "80",
+                        "transfer": {
+                            "method": "get",
+                            "protocol": "http"
+                        },
+                        "tunnel": {
+                            "protocol": ""
+                        }
+                    },
+                    "arch": null,
+                    "last_run": {
+                        "time": "",
+                        "error": false,
+                        "count": 0,
+                        "jobId": 0,
+                        "jobGroupId": 0,
+                        "jobGroupActionId": 0
+                    },
+                    "selfActionTags": null
+                }
+            ]
+        }
+    ],
+    "tags": {
+        "is_self": false,
+        "verodin": [
+            "ATT\u0026CK:Command and Control",
+            "ATT\u0026CK:T1105"
+        ],
+        "user": [],
+        "os": [],
+        "src_destination": [],
+        "run_as": [],
+        "control": [],
+        "user_os": [],
+        "user_src_destination": [],
+        "user_run_as": [],
+        "user_control": []
+    },
+    "updated_at": "2025-04-25 23:13:52"
+}

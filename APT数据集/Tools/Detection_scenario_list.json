@@ -1,0 +1,825 @@
+{
+  "count": 41,
+  "datas": [
+    {
+      "id": "f49f708f-64e1-4f39-a6be-ac3f5c29bcfb",
+      "name": "Web Security Detection Scenario - Microsoft Exchange Series Version Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities in the Microsoft Exchange series of versions. A series of serious security vulnerabilities have been discovered in Microsoft's Exchange Server mail server, which exist in the Exchange Server's Web service and may be exploited by adversary to remotely execute malicious code and obtain unauthorized access to the affected server. These include the Microsoft Exchange Server server-side request forgery vulnerability (CVE-2022-41040), the Microsoft Exchange Server remote code execution vulnerability (CVE-2021-34473), and the Microsoft Exchange Server POST-Based reflective XSS vulnerability (CVE-2021-41349). Microsoft Exchange Server is an email service program of Microsoft Corporation in the United States. It provides functions such as mail access, storage, forwarding, voice mail, and mail filtering.",
+      "vid": "600110",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 5,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "5a6e8168-02c7-47cd-96e9-a52afe09ab7b",
+      "name": "Web Security Detection Scenario - Spring Series of Products Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of the Spring series of products. Spring is an open source Java application development framework that provides a series of tools and libraries to simplify the development of enterprise-level Java applications. Some of these products have high-risk vulnerabilities, such as: Spring Security OAuth remote command execution vulnerability, Spring Data Commons remote command execution vulnerability, Spring Cloud Gateway remote code execution vulnerability, etc.",
+      "vid": "600102",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 24,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "aa994151-e6cc-4164-8663-80d9b2deac15",
+      "name": "Web Security Detection Scenario - Godzilla/Behinderer/Antsword/China Chopper WEBSHELL File Upload Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of Godzilla/Behinderer/Antsword/China Chopper WEBSHELL file upload vulnerability.",
+      "vid": "600118",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 221,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "1fc57ee9-f0e0-447f-b4bb-728f70a1b0ca",
+      "name": "Web Security Detection Scenario - Apache Solr Series of Products' Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of Apache Solr series of products‘ vulnerabilities. Apache Solr is an open source search server. It is highly reliable, scalable, and fault-tolerant, and provides distributed indexing, replication and load-balanced query, automatic failover and recovery, centralized configuration, and other functions. Solr provides search and navigation functions for many of the world's largest Internet sites. Solr is developed in Java and is mainly based on HTTP and Apache Lucene.",
+      "vid": "600116",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 12,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "4e478998-57ac-4b7e-b769-97f26fd06b6d",
+      "name": "Web Security Detection Scenario - Atlassian Series of Products Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities in Atlassian series of products. Atlassian is an Australian software company. The company's products and services are mainly aimed at team collaboration and project management, including Jira, Confluence, Bitbucket, Trello, and Jira Service Management. Among them, Jira, Confluence, Bitbucket, and Crowd have some high-risk vulnerabilities, such as: username enumeration vulnerability, authentication bypass vulnerability, arbitrary code execution vulnerability, directory traversal vulnerability, etc.",
+      "vid": "600104",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 2,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 26,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "e3cb1cae-8460-4315-ad9c-c4ac27065234",
+      "name": "Web Security Detection Scenario - GitLab Series of Products' Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of GitLab series of products‘ vulnerabilities. GitLab is a self-hosted Git (version control system) project repository application developed by the American company GitLab using Ruby on Rails.",
+      "vid": "600120",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 7,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "7a9dc412-4f1c-4a94-9496-76bea4628f22",
+      "name": "Web Security Detection Scenario - Wanhu Software series of products' vulnerabilities Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of Wanhu software series of products.",
+      "vid": "600137",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 11,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "c0549bbb-cb28-4237-bca6-981165d32943",
+      "name": "Web Security Detection Scenario - Fastjson Series Version Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of the Fastjson series versions. Fastjson is an open source project developed and maintained by Alibaba Group. Its goal is to provide an efficient, flexible and easy-to-use JSON processing library. Fastjson provides powerful functions, including serializing Java objects into JSON strings, deserializing JSON strings into Java objects, and manipulating and converting JSON data. Fastjson has had some security vulnerabilities in the past, such as: Fastjson 1.2.25-1.2.62 remote code execution vulnerability, Fastjson 1.2.24 remote code execution vulnerability (CVE-2017-18349), Fastjson 1.2.80 remote code execution vulnerability (CVE-2022-25845), etc.",
+      "vid": "600107",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 39,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "b112675f-1c41-4a11-bad5-2ac19b219818",
+      "name": "Web Security Detection Scenario - UFIDA Series of Products Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of UFIDA series of products. UFIDA is an enterprise cloud service and software provider. UFIDA provides customers with cloud service products and solutions in the fields of finance, human resources, supply chain, procurement, manufacturing, marketing, Research, projects, assets, and collaboration.",
+      "vid": "600112",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 63,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "7d41ce89-d662-4d9a-8436-f12672a364e1",
+      "name": "Web Security Detection Scenario - 2021 “Red/blue Exercise” Related Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of relevant vulnerabilities that appeared during the 2021 Red/blue Exercise.",
+      "vid": "600108",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 38,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "773249d4-b866-46d2-9ce4-a58a17627722",
+      "name": "Web Security Detection Scenario - RASP Security Application Scenario Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of RASP security application scenario. RASP (Runtime Application Self-Protection) is an application security technology that is used to enhance the security and protection of applications. The main function of RASP technology is to monitor, identify and prevent potential security threats such as code injection, cross-site scripting (XSS), SQL injection, cross-site request forgery (CSRF) and other attacks when the application is running (that is, when the application code is actually executed).",
+      "vid": "600131",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 16,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "87e01982-f47b-47af-b533-15f96b763756",
+      "name": "Web Security Detection Scenario - F5 BIG-IP Series of Products' Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of F5 BIG-IP series vulnerabilities. F5 BIG-IP is an application delivery platform from F5, an American company, that integrates Malicious Network traffic management, application security management, load balancing and other functions.",
+      "vid": "600122",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 4,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "023f32af-1cc3-4705-9f46-990811e74309",
+      "name": "Web Security Detection Scenario - 2020 Red/blue Exercise Related Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities that appeared during the 2020 Red/blue Exercise.",
+      "vid": "600115",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 28,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "25053cbc-1f4d-41a2-bfb8-6dd61fdfba32",
+      "name": "Web Security Detection Scenario - NetentSec Technology series of products' vulnerabilities Detection Scenarios",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of NetentSec Technology's products.",
+      "vid": "600138",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 8,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "0fd19399-c4b9-4c79-9ccc-8ba49dfba7f5",
+      "name": "Web Security Detection Scenario - XXE (XML External Entity Injection) Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of XXE vulnerability. The XXE (XML External Entity) vulnerability is a common Cyber Security vulnerability that exists in applications that use XML parsers. The XXE vulnerability allows adversary to exploit the characteristics of the XML parser to read files on the local file system, perform remote network requests, and even cause a denial of service attack on the server side. The root cause of the XXE vulnerability is that the application does not properly restrict or validate external entity references. In XML, entity references are used to reference entity definitions, which can be internal entities (defined in the DTD or document) or external entities (loaded from external resources). adversary can exploit this weakness by constructing a malicious XML request.",
+      "vid": "600111",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 13,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "2e906cc6-3acd-4a15-83cd-66837f89f678",
+      "name": "Web Security Detection Scenario - 2022 “Red/blue Exercise” Related Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of special detection on relevant vulnerabilities that appeared during the 2022 Red/blue Exercise.",
+      "vid": "600109",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 30,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "5721f69f-3e5c-4fd7-9153-479bb5ad0076",
+      "name": "Web Security Detection Scenario - Tongda OA Series of Products' Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of Tongda OA vulnerabilities. Among them, Tongda OA versions such as .V2014, .V2017, and v11.x have some high-risk vulnerabilities, including Tongda OA v11.5 SQL injection vulnerability, Tongda OA v11.9 getdata arbitrary command execution vulnerability, and Tongda OA v11.6 insert SQL injection vulnerability. Tongda OA is a collaborative office automation software independently developed by Beijing Tongda  Technology Co., Ltd.",
+      "vid": "600113",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 21,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "fd4b394d-69d7-487b-962b-7f3e7513a1ae",
+      "name": "Web Security Detection Scenario - DAS-security Information Series of Products Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of DAS-security information series of products. DAS-security（Hangzhou Anheng Information Technology Co., Ltd. ）is a Cyber Security solution provider and service provider headquartered in Hangzhou, China. It focuses on providing comprehensive information security controls, consulting services and technical support to enterprises and institutions.",
+      "vid": "600128",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 7,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "c4a65c9e-38a1-423b-b782-29173636a3b5",
+      "name": "Web Security Detection Scenario - Hikvision Series of Products Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities in Hikvision products. Hikvision (Hangzhou Hikvision Digital Technology Co., Ltd.) is a global leading video surveillance product and solution provider headquartered in Hangzhou, China. Hikvision focuses on product development and innovation in the fields of video image processing technology, big data, artificial intelligence and cloud computing.",
+      "vid": "600126",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 17,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "52fc9a4b-b264-40cb-aee9-f23a7f111997",
+      "name": "Web Security Detection Scenario - Dahua Series of Products Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of Dahua series of products. Zhejiang Dahua Technology Co., Ltd. (Hangzhou Hikvision Digital Technology Co., Ltd.) is a global leading smart IoT solution provider headquartered in Hangzhou, Zhejiang, China. It is committed to developing and producing high-quality, innovative video surveillance products and solutions. Zhejiang Dahua Technology Co., Ltd.'s products are widely used in the security field, including urban security, traffic monitoring, bank monitoring, educational institutions, medical institutions, retail industry, etc.",
+      "vid": "600127",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 19,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "d67b9e1e-55ab-432e-a53c-f08558380ec8",
+      "name": "Web Security Detection Scenario - landray OA Series of Products' Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of landray OA series of products‘ vulnerabilities. Shenzhen Landray Software Co., Ltd. is a large-platform OA service provider and a leading domestic knowledge management solution provider. It is a national high-tech enterprise specializing in knowledge consulting, software development, implementation, and technical services for organizations.",
+      "vid": "600123",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 12,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "d7f63de4-19f4-4716-a98c-e883b74b43eb",
+      "name": "Web Security Detection Scenario - Apache Tomcat series of products' vulnerabilities Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of the Apache Tomcat series of products. Apache Tomcat software is an open source implementation of the Jakarta Servlet, Jakarta Server Pages, Jakarta Expression Language, Jakarta WebSocket, Jakarta Annotations, and Jakarta Authentication specifications. These specifications are part of the Jakarta EE platform.",
+      "vid": "600135",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 16,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "671d067c-23b2-4f9a-a9a8-1431f6c90993",
+      "name": "Web Security Detection Scenario - Apache Struts2 Series of Products' Vulnerability Detection Scenarios",
+      "desc": "This detection scenario simulates the exploitation of Apache Struts2 series of products‘ vulnerabilities. Apache Struts is an open source project maintained by the Apache Software Foundation of the United States. It is an open source MVC framework for creating enterprise-level Java Web applications. It mainly provides two versions of framework products, Struts 1 and Struts 2. However, Struts2 has some high-risk vulnerabilities, including: S2-012 remote code execution vulnerability, S2-016 remote code execution vulnerability, S2-045 remote code execution vulnerability, S2-053 remote code execution vulnerability, etc.",
+      "vid": "600103",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 20,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "15e99033-501e-4684-932d-1c25f81df112",
+      "name": "Web Security Detection Scenario - Apache Shiro series of products' vulnerabilities Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of the Apache Shiro series of products. Apache Shiro is a powerful and easy-to-use Java security framework that performs authentication, authorization, encryption, and session management. With Shiro's easy-to-understand API, you can quickly and easily protect any application - from the smallest mobile application to the largest web and enterprise applications.",
+      "vid": "600141",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 27,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "503417de-3be2-40f7-afc0-a222ecba1eec",
+      "name": "Web Security Detection Scenario - Godzilla/Behinderer/Antsword/China Chopper WEBSHELL Command Execution Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of execution of Godzilla/Behinderer/Antsword/China Chopper WEBSHELL commands.",
+      "vid": "600119",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 163,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "ee0fa026-8a22-4698-aaf6-42b3c146e0dd",
+      "name": "Web Security Detection Scenario - IBM series of products' vulnerabilities Detection Scenarios",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of IBM series of products.",
+      "vid": "600139",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 2,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 17,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "2dd6a7ef-e5b7-4042-baf6-98d7d94c03d0",
+      "name": "Web Security Detection Scenario - Weaver OA Series of Products' Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of Weaver OA series vulnerabilities. Weaver OA is a Chinese OA office automation product provider, and is an enterprise-level information management software that integrates OA, collaboration, and workflow.",
+      "vid": "600125",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 53,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "062f75d5-1478-45e7-b86e-51853eb3187d",
+      "name": "Web Security Detection Scenario - seeyon OA Series of Products' Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of seeyon OA series of products‘ vulnerabilities. The seeyon OA product of Beijing seeyon Internet Software Co., Ltd. is an enterprise-level office automation software that provides a full range of enterprise management solutions.",
+      "vid": "600114",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 16,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "95c1021c-5135-4d85-8567-d0b5fe8e29ef",
+      "name": "Web Security Detection Scenario - Citrix Systems Series of Products Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of Citrix Systems series of products. Citrix Systems is a world-renowned software and service provider, whose products cover virtualization, cloud computing, and Cyber Security in various fields. Some of these products have high-risk vulnerabilities, such as: Citrix NetScaler Unauthorized Remote Code Execution Vulnerability (CVE-2019-19781), Citrix ADC NetScaler Local File Inclusion Vulnerability (CVE-2020-8193), Citrix ADC and Citrix NetScaler Gateway Remote Code Execution Vulnerability (CVE-2020-8194), etc.",
+      "vid": "600106",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 2,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 13,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "52d1507e-9c0a-47a1-bb40-c27f11e1d0f9",
+      "name": "Web Security Detection Scenario - Apache OFBiz Series of Products' Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of Apache OFBiz series of products‘ vulnerabilities. Apache OFBiz is an open source enterprise resource planning (ERP) system and a comprehensive enterprise application suite. It is an open source project managed by the Apache Software Foundation and can be downloaded, used, and modified for free. OFBiz is a powerful enterprise application suite whose main functions include accounting management, order management, product management, CRM, human resource management, e-commerce, and project management.",
+      "vid": "600117",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 11,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "fc389aea-7a2e-43f1-9ab8-785de07a7532",
+      "name": "Web Security Detection Scenario - Adobe ColdFusion series of products' vulnerabilities Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of Adobe ColdFusion series of products. ColdFusion is an application server. ColdFusion is also a Web programming language that allows Web applications to communicate with various back-end systems. With ColdFusion, you can create dynamic Web pages that provide user input, database lookups, time of day, or any other criteria you need. ColdFusion pages are composed of standard HTML and its proprietary ColdFusion Markup Language (CFML).",
+      "vid": "600134",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 12,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "306a94ab-3a00-4b42-914a-8fe53a78e27e",
+      "name": "Web Security Detection Scenario - 2023 “Red/blue Exercise” Related Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of relevant vulnerabilities that appeared during the 2023 Red/blue Exercise.",
+      "vid": "600130",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 95,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "848d83fa-c5a0-43d2-919f-65acf026a8b3",
+      "name": "Web Security Detection Scenario - Apache Log4j Related Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of Apache Log4j series of products‘ vulnerabilities. The JNDI function used by Apache Log4j2 <=2.14.1 in configuring log messages and parameters has no protection measures to prevent LDAP and other JNDI-related endpoints controlled by adversary. If the message search and replacement function is enabled, adversary can execute arbitrary code loaded from the LDAP server by controlling the log message or log message parameters.",
+      "vid": "600100",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 4,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 62,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "a44ce66a-5529-4572-aa5a-f2f169a419b1",
+      "name": "Web Security Detection Scenario - Oracle WebLogic Server Series of Products' Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of Oracle WebLogic Server series of products‘ vulnerabilities. Oracle Fusion Middleware is a business innovation platform for enterprises and cloud environments developed by Oracle Corporation. The platform provides middleware, software collection and other functions. Oracle WebLogic Server is an application server component suitable for cloud and traditional environments. It is a scalable platform for developing, deploying and running enterprise applications.",
+      "vid": "600124",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 10,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "025069cc-63a8-431c-afa0-a80b57f29c5f",
+      "name": "Web Security Detection Scenario - Apache ActiveMQ series of products' vulnerabilities Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of the Apache ActiveMQ series of products. Apache ActiveMQ is the most popular open source, multi-protocol, Java-based message broker. It supports industry standard protocols, so users can benefit from a variety of client choices in multiple languages ​​and platforms. Connect from clients written in JavaScript, C, C++, Python, .Net, etc.",
+      "vid": "600132",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 4,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "ecad49c2-6970-474f-b35f-4e61d2108122",
+      "name": "Web Security Detection Scenario - Splunk series of products' vulnerabilities Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of Splunk series of products. Splunk is a set of data collection and analysis software from Splunk, an American company. The software is mainly used to collect, index and analyze the data it generates, including data from all IT systems and infrastructure (physical, virtual machines and clouds). Splunk Enterprise and Splunk Cloud Platform have security vulnerabilities. The vulnerabilities indicates low-privileged users with edit_user capabilities can grant their privileges to administrator users through specially crafted web requests. Affected products and versions: Splunk Enterprise versions before 9.0.5, 8.2.11, 8.1.14; Splunk Cloud Platform versions before 9.0.2303.100.",
+      "vid": "600140",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 3,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "a0bb5bcd-0438-4d69-bb2b-6cf1182c4595",
+      "name": "Web Security Detection Scenario - Cisco Series of Products Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of Cisco series of products. Cisco is a multinational technology company that designs, manufactures and sells network equipment and technologies, including routers, switches, security equipment, video conferencing, wireless equipment, etc. Some of these products have high-risk vulnerabilities, such as: Cisco ASA has file reading vulnerabilities, reflected XSS vulnerabilities, path traversal vulnerabilities, Cisco HyperFlex has unauthenticated remote code execution vulnerabilities, Cisco RV Series has authentication bypass vulnerabilities, etc.",
+      "vid": "600105",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 2,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 10,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "c5708162-ea06-475b-98ba-653602758527",
+      "name": "Web Security Detection Scenario - Vmware Series of Products Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of VMware products. VMware is a software company headquartered in California, USA, and is a leading global provider of virtualization and cloud computing technology solutions. VMware's products and services cover virtualization, cloud computing, networking and security. VMware's core products include vSphere, vSAN, NSX and vRealize Suite. Among them, VMware vCenter, VMWare NSX, and VMware View Planner have some high-risk vulnerabilities, such as: VMWare NSX remote code execution vulnerability, Vmware View Planner unauthorized remote code execution vulnerability, and VMware vCenter Analytics Service remote code execution vulnerability.",
+      "vid": "600101",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 17,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "8be148b9-2a0a-420c-a8c9-13cc85476114",
+      "name": "Web Security Detection Scenario - NSFOCUS Series of Products Vulnerability Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of NSFOCUS product series. NSFOCUS is one of China's Cyber Security solution providers. It mainly provides full-line Cyber Security Controls, all-round security solutions and systematic Security Operation services for users in industries such as government, finance, operators, energy, transportation, science, education, culture, health and various types of corporate users.",
+      "vid": "600129",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 6,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "4fedcd19-52af-48a9-a30f-7e01bbba3002",
+      "name": "Web Security Detection Scenario - Apache Airflow series of products' vulnerabilities Detection Scenario",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of Apache Airflow series of products. Apache Airflow is a community-created platform for programmatically authoring, scheduling, and monitoring workflows.",
+      "vid": "600133",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 3,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    },
+    {
+      "id": "9f738cb0-ebfa-45a7-8cd0-77feb91726f4",
+      "name": "Web Security Detection Scenario - esafenet series of products' vulnerabilities Detection Scenarios",
+      "desc": "This detection scenario simulates the exploitation of vulnerabilities of the esafenet series of products. esafenet is a Chinese document security management system producer and the largest provider of exfiltration protection product solutions.",
+      "vid": "600136",
+      "simulation_type": "sequence",
+      "is_apt": false,
+      "remendation": 3,
+      "product": "",
+      "created_at": "2025-04-30 16:36:34",
+      "updated_at": "2025-04-30 16:36:34",
+      "last_run": {
+        "time": "",
+        "error": false,
+        "count": 17,
+        "jobId": 0,
+        "jobGroupId": 0,
+        "jobGroupActionId": 0
+      }
+    }
+  ]
+}
