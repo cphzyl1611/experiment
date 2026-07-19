@@ -242,13 +242,40 @@ each other in reality, but that correspondence cannot be established by any name
 (exact or fuzzy) without either better source identifiers or manual/LLM-assisted review — both of
 which are explicitly out of scope for Gate S0.
 
-## 11. Recommended canonical action unit
+## 11. Two-layer identity model
 
-**`playbook_id + stage_identifier + raw_action_index`**, materialized as
-`canonical_action_key_candidate` (format `{playbook_id}::{stage_identifier}::A{raw_action_index:03d}`,
-e.g. `6000002::S01::A001`) in `data/audit/s0/raw_playbook_inventory.csv`.
+Gate S0 uses **two distinct identities**, not one, because the annotated benchmark layer and the raw
+execution layer answer different questions and are governed by different source files. A record
+resolved under one layer is not automatically resolved under the other, and this audit does not
+collapse them together.
 
-Candidates considered and rejected:
+### 11.1 Annotated benchmark identity (1,758 layer)
+
+Each of the 1,758 Markdown attribution rows (§5) already has one identity —
+`(playbook_reference, stage_reference, action_reference)`, recorded as `source_row_number` in
+`data/audit/s0/markdown_attribution_inventory.csv` — and that identity is already complete for
+attribution, canonical-phase, defense-opportunity, and `stage_logic` purposes. This is the same
+identity the paper's "53 playbooks / 1,758 actions" denominator refers to, and it is the identity
+the external APT-Taxonomy repository's own generated artifacts already carry one-to-one (§7):
+`benchmark/data/annotations.jsonl`, `action_phases.jsonl`, and `opportunity_map.jsonl` each contain
+exactly 1,758 lines, one per annotated benchmark record, already populated with attribution
+(`attck_technique`, `attribution_reason`), canonical-phase, and defense-opportunity fields. **This
+audit finds no gap in control-point, canonical-phase, or defense-opportunity coverage at the
+annotated-benchmark layer — that layer is already complete for all 1,758 records.** The annotated
+benchmark identity is the identity to use for attribution, canonical-phase assignment,
+defense-opportunity mapping, `stage_logic`, and any later empirical scoring.
+
+### 11.2 Raw execution identity (1,796 layer)
+
+A second identity is needed to name one executable unit of raw source material — the actual JSON
+action object that would be replayed: **corpus revision + playbook ID + raw stage index + raw
+action index**. Corpus revision is the audited repository commit (§2,
+`98ed8b6eb3574c18c8127075af8d0da546da27ba`; every input file's own SHA-256 is separately recorded in
+`count_reconciliation.json`). The remaining three components are materialized as
+`canonical_action_key_candidate` in `data/audit/s0/raw_playbook_inventory.csv`
+(`{playbook_id}::{stage_identifier}::A{raw_action_index:03d}`, e.g. `6000002::S01::A001`).
+
+Candidates considered and rejected for this raw execution identity:
 
 - **Raw JSON `vid`/`uuid` alone** — rejected. 357 of 1,082 distinct `vid` values are reused across
   different playbooks and stages (§10); a bare `vid` cannot distinguish two genuinely different
@@ -260,17 +287,32 @@ Candidates considered and rejected:
   single stage are real and structurally distinct, e.g. two RDP brute-force variants), and the two
   artifacts don't even agree on wording for the same action (§10).
 
-The recommended `playbook_id + stage_identifier + raw_action_index` key satisfies every stated
-requirement: it uniquely identifies one raw dataset action (verified — zero duplicate keys in
-`raw_playbook_inventory.csv`); it is stable if descriptions are edited (it never reads
-`action_name` or `desc`); it preserves playbook and stage membership by construction; it does not
-collapse two distinct repeated-name actions in the same stage (verified by the multi-stage,
-repeated-name unit test); and it does not expand a single raw action merely because multiple
-Markdown/planning records reference it (`raw_action_multiplicity.csv` reports multiplicity
-per-key without altering the key itself). Its one limitation: it is a **positional surrogate**,
-not a dataset-native ID — if a future edit reorders actions within a stage in the raw JSON, the
-key for the reordered actions will change. No stable, globally unique, dataset-native action ID
-exists in the raw schema, so this positional surrogate is the best available option.
+The recommended `playbook_id + stage_identifier + raw_action_index` key (scoped to the corpus
+revision above) satisfies every stated requirement: it uniquely identifies one raw dataset action
+(verified — zero duplicate keys in `raw_playbook_inventory.csv`); it is stable if descriptions are
+edited (it never reads `action_name` or `desc`); it preserves playbook and stage membership by
+construction; it does not collapse two distinct repeated-name actions in the same stage (verified
+by the multi-stage, repeated-name unit test); and it does not expand a single raw action merely
+because multiple Markdown/planning records reference it (`raw_action_multiplicity.csv` reports
+multiplicity per-key without altering the key itself). Its one limitation: it is a **positional
+surrogate**, not a dataset-native ID — if a future edit reorders actions within a stage in the raw
+JSON, the key for the reordered actions will change, which is why it is scoped to a corpus revision
+rather than treated as permanent. No stable, globally unique, dataset-native action ID exists in
+the raw schema, so this positional surrogate is the best available option.
+
+### 11.3 Relationship between the two layers
+
+The two identities are deliberately kept separate. The annotated benchmark identity (§11.1) names
+*what is scored*; the raw execution identity (§11.2) names *what would actually be executed*. §10
+already establishes that a complete, exact, deterministic crosswalk between the two does not
+currently exist: strict name-matching links only 3 of 1,758 rows directly, the old pipeline's fuzzy
+matcher links 1,179 of 1,758, and the true structural gap between the two artifacts is 38 actions,
+not 617 (§10). **A complete 1,796-to-1,758 crosswalk is not required to exist before Gate S0 closes,
+and is not required before later work generates empirical-subset candidates (§13).** It becomes
+load-bearing only per-candidate: before an individual candidate selected under the annotated
+benchmark identity can actually be executed or scored empirically, whoever selects it must attach
+one or more **reviewed raw execution bindings** (§13) rather than relying on the unresolved bulk
+crosswalk.
 
 ## 12. Impact on the paper denominator
 
@@ -287,14 +329,27 @@ false negatives.
 
 ## 13. Impact on later empirical-subset design
 
-Any later empirical-subset selection (explicitly out of scope for this gate) must **not** sample
-from `experiment_action_pool.csv`'s 2,375 rows treating each as one independent action — 335 of
-those rows share an `action_id`/`vid` with another row in a different playbook, and up to 579 rows
-are Markdown-only entries with no verified raw-JSON linkage at all under strict matching. It should
-instead key off `canonical_action_key_candidate` (§11) against `raw_playbook_inventory.csv`'s
-1,796 raw actions, using `raw_action_multiplicity.csv` to see, per raw action, how many merged
-planning records currently reference it (0, 1, or more) before deciding how to treat that action in
-a later subset design.
+Any later empirical-subset selection (explicitly out of scope for this gate) must **begin from the
+1,758 annotated benchmark records** (§11.1), not from `experiment_action_pool.csv`'s 2,375 rows
+treated as independent actions — 335 of those rows share an `action_id`/`vid` with another row in a
+different playbook, and up to 579 rows are Markdown-only entries with no verified raw-JSON linkage
+at all under strict matching (§10). The annotated benchmark layer already carries complete
+attribution, canonical-phase, and defense-opportunity fields for all 1,758 records (§11.1), so
+candidate generation itself does not depend on first resolving the raw-to-annotation crosswalk.
+
+For each candidate actually selected from the 1,758, later work must attach one or more **reviewed
+raw execution bindings**: specific `canonical_action_key_candidate` values from
+`raw_playbook_inventory.csv`'s 1,796 raw actions (§11.2), confirmed by documented review rather than
+inferred by fuzzy name-matching, before that candidate can be executed or scored empirically.
+`raw_action_multiplicity.csv` (per raw action, how many existing merged planning records already
+reference it — 0, 1, or more) is a useful starting point for that per-candidate review, but a row in
+that file is not itself a reviewed binding.
+
+**A complete 1,796-to-1,758 crosswalk is not required before candidate generation begins.** Only a
+reviewed, per-candidate execution binding gates the execution or empirical scoring of that one
+candidate (§11.3). These are two independent requirements and must not be conflated: the absence of
+a bulk crosswalk does not block selecting candidates from the 1,758, and the presence of candidates
+does not by itself authorize execution or scoring without a reviewed binding for each one.
 
 ## 14. Limitations
 
@@ -324,10 +379,14 @@ a later subset design.
 Both 1,758 and 2,375 are reproduced by a deterministic, documented rule from tracked source data
 (`reproduced_1758: true`, `reproduced_2375: true` in `data/audit/s0/count_reconciliation.json`),
 independently corroborated by an external project's separate re-parse of the same Markdown source.
-A canonical action identity (`playbook_id + stage_identifier + raw_action_index`) has been
-recommended, is uniquely computable from the raw dataset alone, and is verified duplicate-free
-across all 1,796 raw actions. The residual open question — precisely how the 2,375 merged records
-and the 1,758/1,796 source counts correspond at the level of an individual action — is *not*
-blocking: it is a matching-algorithm limitation inherent to the two artifacts' differing naming
-conventions, fully characterized in §10, and does not prevent later work from using the raw
-dataset (1,796 actions, keyed canonically) as the structural basis for empirical-subset design.
+Two identities have been established, not one (§11): an **annotated benchmark identity**, already
+complete for all 1,758 records — including attribution, canonical-phase, and defense-opportunity
+fields (§11.1) — and a **raw execution identity** (`corpus revision + playbook_id + stage_identifier
++ raw_action_index`, §11.2), uniquely computable from the raw dataset alone and verified
+duplicate-free across all 1,796 raw actions. The residual open question — precisely how the 2,375
+merged records and the 1,758/1,796 source counts correspond at the level of an individual action —
+is *not* blocking, and a complete 1,796-to-1,758 crosswalk is *not* required before later work
+generates empirical-subset candidates from the 1,758 (§13): it is a matching-algorithm limitation
+inherent to the two artifacts' differing naming conventions, fully characterized in §10. It becomes
+load-bearing only when an individual selected candidate needs a reviewed raw execution binding
+(§11.3, §13) in order to be executed or scored.
