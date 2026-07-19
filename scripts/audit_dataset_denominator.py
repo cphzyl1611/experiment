@@ -361,6 +361,218 @@ def match_markdown_rows(markdown_rows: list[dict], raw_rows: list[dict]) -> list
     return matched
 
 
+def build_markdown_name_index(markdown_rows: list[dict]) -> dict[tuple[str, str, str], list[int]]:
+    index: dict[tuple[str, str, str], list[int]] = {}
+    for row in markdown_rows:
+        key = (row["playbook_reference"], row["stage_reference"], normalize_name(row["action_name"]))
+        index.setdefault(key, []).append(row["source_row_number"])
+    for candidates in index.values():
+        candidates.sort()
+    return index
+
+
+def classify_merged_record_origin(source_file_value: str) -> str:
+    value = source_file_value or ""
+    parts = [part.strip() for part in value.split(";") if part.strip()]
+    has_md = any(part.endswith(".md") for part in parts)
+    has_json = any(part.endswith(".json") for part in parts)
+    if has_md and has_json:
+        return "markdown_and_json_matched"
+    if has_md:
+        return "markdown_only_unmatched"
+    if has_json:
+        return "json_only_unmatched"
+    return "unknown_origin"
+
+
+def build_merged_record_lineage(
+    action_pool_rows: list[dict],
+    raw_name_index: dict[tuple[str, str, str], list[str]],
+    markdown_name_index: dict[tuple[str, str, str], list[int]],
+) -> list[dict]:
+    lineage: list[dict] = []
+    for row_number, row in enumerate(action_pool_rows, start=1):
+        playbook_id = row.get("playbook_id", "")
+        stage_id = row.get("stage_id", "")
+        action_name = row.get("action_name", "")
+        key = (playbook_id, stage_id, normalize_name(action_name))
+
+        raw_candidates = raw_name_index.get(key, [])
+        matched_raw_cardinality = len(raw_candidates)
+        matched_raw_canonical_key = raw_candidates[0] if raw_candidates else ""
+
+        md_candidates = markdown_name_index.get(key, [])
+        matched_markdown_cardinality = len(md_candidates)
+        matched_markdown_row = str(md_candidates[0]) if md_candidates else ""
+
+        if matched_raw_cardinality == 1:
+            multiplicity_reason = "single_raw_match"
+        elif matched_raw_cardinality == 0:
+            multiplicity_reason = "zero_raw_match"
+        else:
+            multiplicity_reason = "ambiguous_raw_name_collision"
+
+        warnings = []
+        if matched_raw_cardinality == 0:
+            warnings.append("no_raw_match")
+        if matched_markdown_cardinality == 0:
+            warnings.append("no_markdown_row")
+
+        lineage.append(
+            {
+                "merged_row_number": str(row_number),
+                "current_record_id": row.get("action_id", ""),
+                "playbook_id": playbook_id,
+                "stage_id": stage_id,
+                "action_name": action_name,
+                "source_origin": classify_merged_record_origin(row.get("source_file", "")),
+                "matched_raw_canonical_key": matched_raw_canonical_key,
+                "matched_raw_cardinality": str(matched_raw_cardinality),
+                "matched_markdown_row": matched_markdown_row,
+                "matched_markdown_cardinality": str(matched_markdown_cardinality),
+                "multiplicity_reason": multiplicity_reason,
+                "warning_type": ";".join(warnings),
+            }
+        )
+    return lineage
+
+
+def build_raw_action_multiplicity(
+    raw_rows: list[dict],
+    lineage_rows: list[dict],
+    markdown_name_index: dict[tuple[str, str, str], list[int]],
+) -> list[dict]:
+    merged_counts: dict[str, int] = {}
+    for row in lineage_rows:
+        key = row["matched_raw_canonical_key"]
+        if key:
+            merged_counts[key] = merged_counts.get(key, 0) + 1
+
+    result: list[dict] = []
+    for raw_row in raw_rows:
+        canonical_key = raw_row["canonical_action_key_candidate"]
+        merged_record_count = merged_counts.get(canonical_key, 0)
+        md_key = (raw_row["playbook_id"], raw_row["stage_identifier"], normalize_name(raw_row["action_name"]))
+        matched_markdown_row_count = len(markdown_name_index.get(md_key, []))
+
+        if merged_record_count == 1:
+            reason = "single_merged_record"
+        elif merged_record_count == 0:
+            reason = "zero_merged_records_unclaimed"
+        else:
+            reason = "multiple_merged_records"
+
+        result.append(
+            {
+                "canonical_action_key_candidate": canonical_key,
+                "playbook_id": raw_row["playbook_id"],
+                "stage_identifier": raw_row["stage_identifier"],
+                "raw_action_index": raw_row["raw_action_index"],
+                "action_name": raw_row["action_name"],
+                "merged_record_count": str(merged_record_count),
+                "matched_markdown_row_count": str(matched_markdown_row_count),
+                "expansion_or_duplication_reason": reason,
+            }
+        )
+    result.sort(key=lambda r: r["canonical_action_key_candidate"])
+    return result
+
+
+def build_duplicate_candidate_keys(raw_rows: list[dict], action_pool_rows: list[dict]) -> list[dict]:
+    results: list[dict] = []
+
+    vid_occurrences: dict[str, list[str]] = {}
+    for row in raw_rows:
+        vid = row.get("action_vid", "")
+        if vid:
+            vid_occurrences.setdefault(vid, []).append(row["canonical_action_key_candidate"])
+    for vid, keys in vid_occurrences.items():
+        if len(keys) > 1:
+            keys_sorted = sorted(keys)
+            results.append(
+                {
+                    "candidate_key_type": "raw_action_id_vid",
+                    "candidate_key_value": vid,
+                    "occurrence_count": str(len(keys_sorted)),
+                    "occurrences": ";".join(keys_sorted),
+                    "note": "Same raw action_id (vid) reused across multiple structurally distinct raw actions; unsafe as a standalone canonical key.",
+                }
+            )
+
+    id_occurrences: dict[str, list[str]] = {}
+    for row_number, row in enumerate(action_pool_rows, start=1):
+        record_id = row.get("action_id", "")
+        if record_id:
+            id_occurrences.setdefault(record_id, []).append(
+                f"row{row_number}:{row.get('playbook_id', '')}/{row.get('stage_id', '')}"
+            )
+    for record_id, occurrences in id_occurrences.items():
+        if len(occurrences) > 1:
+            occurrences_sorted = sorted(occurrences)
+            results.append(
+                {
+                    "candidate_key_type": "current_record_id",
+                    "candidate_key_value": record_id,
+                    "occurrence_count": str(len(occurrences_sorted)),
+                    "occurrences": ";".join(occurrences_sorted),
+                    "note": "Existing generated action_id column is duplicated across distinct merged records; unsafe as a standalone canonical key.",
+                }
+            )
+
+    results.sort(key=lambda r: (r["candidate_key_type"], r["candidate_key_value"]))
+    return results
+
+
+def build_unmatched_records(
+    matched_markdown_rows: list[dict],
+    raw_action_multiplicity_rows: list[dict],
+    lineage_rows: list[dict],
+) -> list[dict]:
+    records: list[dict] = []
+
+    for row in matched_markdown_rows:
+        if row["match_status"] != "EXACT_MATCH":
+            records.append(
+                {
+                    "record_category": "markdown_row_no_raw_match",
+                    "source_identifier": str(row["source_row_number"]),
+                    "playbook_id": row["playbook_reference"],
+                    "stage_reference": row["stage_reference"],
+                    "action_name": row["action_name"],
+                    "detail": row["match_status"],
+                }
+            )
+
+    for row in raw_action_multiplicity_rows:
+        if int(row["merged_record_count"]) == 0:
+            records.append(
+                {
+                    "record_category": "raw_action_no_merged_record",
+                    "source_identifier": row["canonical_action_key_candidate"],
+                    "playbook_id": row["playbook_id"],
+                    "stage_reference": row["stage_identifier"],
+                    "action_name": row["action_name"],
+                    "detail": row["expansion_or_duplication_reason"],
+                }
+            )
+
+    for row in lineage_rows:
+        if row["source_origin"] == "unknown_origin":
+            records.append(
+                {
+                    "record_category": "merged_record_unknown_origin",
+                    "source_identifier": row["current_record_id"] or f"row{row['merged_row_number']}",
+                    "playbook_id": row["playbook_id"],
+                    "stage_reference": row["stage_id"],
+                    "action_name": row["action_name"],
+                    "detail": row["multiplicity_reason"],
+                }
+            )
+
+    records.sort(key=lambda r: (r["record_category"], r["source_identifier"]))
+    return records
+
+
 def sha256_file(path: Path) -> str:
     digest = hashlib.sha256()
     with path.open("rb") as handle:

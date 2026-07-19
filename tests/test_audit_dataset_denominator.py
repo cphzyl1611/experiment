@@ -256,5 +256,91 @@ class MatchMarkdownRowsTests(unittest.TestCase):
         self.assertEqual(result[0]["match_status"], "PLAYBOOK_NOT_FOUND")
 
 
+def _pool_row(playbook_id, stage_id, action_id, action_name, source_file, **overrides):
+    row = {
+        "playbook_id": playbook_id,
+        "stage_id": stage_id,
+        "action_id": action_id,
+        "action_name": action_name,
+        "source_file": source_file,
+    }
+    row.update(overrides)
+    return row
+
+
+class MergedRecordOriginTests(unittest.TestCase):
+    def test_classify_merged_record_origin(self):
+        audit = load_audit()
+        self.assertEqual(
+            audit.classify_merged_record_origin("docs/交付物1_剧本分类表.md; APT数据集/playbooks/x.json"),
+            "markdown_and_json_matched",
+        )
+        self.assertEqual(audit.classify_merged_record_origin("docs/交付物1_剧本分类表.md"), "markdown_only_unmatched")
+        self.assertEqual(audit.classify_merged_record_origin("APT数据集/playbooks/x.json"), "json_only_unmatched")
+        self.assertEqual(audit.classify_merged_record_origin(""), "unknown_origin")
+
+
+class MergedRecordLineageTests(unittest.TestCase):
+    def test_raw_action_matched_by_two_merged_records_is_flagged(self):
+        audit = load_audit()
+        raw_rows = [_raw_row("7000001", "S01", 1, "Whoami")]
+        raw_index = audit.build_raw_name_index(raw_rows)
+        md_index = audit.build_markdown_name_index([])
+
+        pool_rows = [
+            _pool_row("7000001", "S01", "A1", "Whoami", "docs/交付物1_剧本分类表.md; x.json"),
+            _pool_row("7000001", "S01", "A2", "Whoami", "docs/交付物1_剧本分类表.md; x.json"),
+        ]
+        lineage = audit.build_merged_record_lineage(pool_rows, raw_index, md_index)
+        self.assertEqual(len(lineage), 2)
+        self.assertEqual(lineage[0]["matched_raw_cardinality"], "1")
+        multiplicity = audit.build_raw_action_multiplicity(raw_rows, lineage, md_index)
+        self.assertEqual(len(multiplicity), 1)
+        self.assertEqual(multiplicity[0]["merged_record_count"], "2")
+        self.assertEqual(multiplicity[0]["expansion_or_duplication_reason"], "multiple_merged_records")
+
+    def test_json_only_lineage_row_origin(self):
+        audit = load_audit()
+        raw_rows = [_raw_row("7000001", "S01", 1, "Ipconfig")]
+        raw_index = audit.build_raw_name_index(raw_rows)
+        md_index = audit.build_markdown_name_index([])
+        pool_rows = [_pool_row("7000001", "S01", "v1", "Ipconfig", "APT数据集/playbooks/7000001.json")]
+        lineage = audit.build_merged_record_lineage(pool_rows, raw_index, md_index)
+        self.assertEqual(lineage[0]["source_origin"], "json_only_unmatched")
+        self.assertEqual(lineage[0]["matched_raw_cardinality"], "1")
+
+
+class DuplicateCandidateKeyTests(unittest.TestCase):
+    def test_duplicate_vid_across_playbooks_detected(self):
+        audit = load_audit()
+        raw_rows = [
+            _raw_row("7000001", "S01", 1, "Whoami", action_vid="shared-vid"),
+            _raw_row("7000002", "S01", 1, "Whoami", action_vid="shared-vid"),
+        ]
+        pool_rows = []
+        duplicates = audit.build_duplicate_candidate_keys(raw_rows, pool_rows)
+        vid_dups = [d for d in duplicates if d["candidate_key_type"] == "raw_action_id_vid"]
+        self.assertEqual(len(vid_dups), 1)
+        self.assertEqual(vid_dups[0]["candidate_key_value"], "shared-vid")
+        self.assertEqual(vid_dups[0]["occurrence_count"], "2")
+
+
+class UnmatchedRecordsTests(unittest.TestCase):
+    def test_unmatched_markdown_row_is_reported(self):
+        audit = load_audit()
+        raw_rows = [_raw_row("7000001", "S01", 1, "Something Else")]
+        md_rows = [_md_row("7000001", "S01", 1, "Whoami")]
+        matched_md = audit.match_markdown_rows(md_rows, raw_rows)
+        raw_index = audit.build_raw_name_index(raw_rows)
+        md_index = audit.build_markdown_name_index(matched_md)
+        lineage = audit.build_merged_record_lineage([], raw_index, md_index)
+        multiplicity = audit.build_raw_action_multiplicity(raw_rows, lineage, md_index)
+
+        unmatched = audit.build_unmatched_records(matched_md, multiplicity, lineage)
+        categories = {row["record_category"] for row in unmatched}
+        self.assertIn("markdown_row_no_raw_match", categories)
+        self.assertIn("raw_action_no_merged_record", categories)
+
+
 if __name__ == "__main__":
     unittest.main()
