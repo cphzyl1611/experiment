@@ -468,5 +468,40 @@ class MainOrchestrationTests(unittest.TestCase):
             self.assertEqual(reconciliation["json_only_unmatched_count"], 1)
 
 
+class IntegrationRealRepoTests(unittest.TestCase):
+    def test_audit_against_real_repository_reproduces_known_counts(self):
+        audit = load_audit()
+
+        watched_files = [
+            ROOT / "docs" / "交付物1_剧本分类表.md",
+            ROOT / "data" / "parsed" / "experiment_action_pool.csv",
+            ROOT / "APT数据集" / "playbooks" / "6000002.json",
+        ]
+        hashes_before = [audit.sha256_file(p) for p in watched_files]
+
+        with tempfile.TemporaryDirectory() as tmp:
+            output_dir = Path(tmp) / "s0_integration"
+            rc = audit.main(["--repo-root", str(ROOT), "--output-dir", str(output_dir)])
+            self.assertEqual(rc, 0)
+
+            reconciliation = json.loads((output_dir / "count_reconciliation.json").read_text(encoding="utf-8"))
+
+            self.assertEqual(reconciliation["raw_playbook_count"], 53)
+            self.assertEqual(reconciliation["raw_json_action_count"], 1796)
+            self.assertEqual(reconciliation["markdown_attribution_row_count"], 1758)
+            self.assertEqual(reconciliation["merged_record_count"], 2375)
+            self.assertTrue(reconciliation["reproduced_1758"])
+            self.assertTrue(reconciliation["reproduced_2375"])
+
+            self.assertEqual(
+                reconciliation["merged_record_count"],
+                reconciliation["markdown_attribution_row_count"]
+                + reconciliation["json_only_unmatched_count"],
+            )
+
+        hashes_after = [audit.sha256_file(p) for p in watched_files]
+        self.assertEqual(hashes_before, hashes_after)
+
+
 if __name__ == "__main__":
     unittest.main()
