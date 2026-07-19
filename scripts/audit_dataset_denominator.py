@@ -103,6 +103,118 @@ class MalformedInputError(Exception):
     """Raised when a required input file cannot be parsed."""
 
 
+def normalize_name(value: object) -> str:
+    text = "" if value is None else str(value)
+    text = text.replace("<br>", " ").replace("<br/>", " ").replace("\r", " ").replace("\n", " ")
+    text = re.sub(r"\s+", " ", text).strip()
+    return text.casefold()
+
+
+def discover_playbook_files(playbooks_dir: Path) -> list[Path]:
+    if not playbooks_dir.exists():
+        return []
+    return sorted(playbooks_dir.glob("*.json"), key=lambda p: p.name)
+
+
+def load_playbook_payload(path: Path) -> dict:
+    try:
+        payload = json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        raise MalformedInputError(f"{path}: {exc}") from exc
+    if not isinstance(payload, dict):
+        raise MalformedInputError(f"{path}: top-level JSON value is not an object")
+    return payload
+
+
+def _relative(path: Path, repo_root: Path) -> str:
+    try:
+        return str(path.relative_to(repo_root))
+    except ValueError:
+        return str(path)
+
+
+def build_raw_action_inventory(
+    playbook_paths: list[Path], repo_root: Path
+) -> tuple[list[dict], list[dict]]:
+    rows: list[dict] = []
+    issues: list[dict] = []
+
+    for path in playbook_paths:
+        payload = load_playbook_payload(path)
+        playbook_file = _relative(path, repo_root)
+        playbook_id = str(payload.get("vid") or payload.get("id") or path.stem)
+        playbook_name = str(payload.get("name") or "")
+
+        stages_key = "pipeline" if "pipeline" in payload else "sequence_steps"
+        stages = payload.get(stages_key) or payload.get("pipeline") or payload.get("sequence_steps") or []
+        if not isinstance(stages, list):
+            issues.append({"playbook_file": playbook_file, "issue": "pipeline/sequence_steps is not a list"})
+            stages = []
+
+        for stage_index, stage in enumerate(stages, start=1):
+            if not isinstance(stage, dict):
+                issues.append(
+                    {"playbook_file": playbook_file, "issue": f"stage at position {stage_index} is not an object"}
+                )
+                continue
+            raw_stage_order = stage.get("step") or stage.get("order") or stage_index
+            try:
+                stage_order = int(raw_stage_order)
+            except (TypeError, ValueError):
+                stage_order = stage_index
+            stage_identifier = f"S{stage_order:02d}"
+            stage_name = str(stage.get("name") or stage.get("desc") or "")
+
+            actions = stage.get("actions") or []
+            if not isinstance(actions, list):
+                issues.append(
+                    {
+                        "playbook_file": playbook_file,
+                        "issue": f"stage {stage_index} ({stage_identifier}) actions is not a list",
+                    }
+                )
+                actions = []
+
+            raw_action_index = 0
+            for action in actions:
+                if not isinstance(action, dict):
+                    issues.append(
+                        {
+                            "playbook_file": playbook_file,
+                            "issue": f"stage {stage_index} ({stage_identifier}) contains a non-object action entry",
+                        }
+                    )
+                    continue
+                raw_action_index += 1
+                action_vid = str(action.get("vid") or "")
+                action_uuid = str(action.get("uuid") or "")
+                raw_action_id = action_vid or action_uuid
+                action_name = str(action.get("name") or "")
+                canonical_key = f"{playbook_id}::{stage_identifier}::A{raw_action_index:03d}"
+                structural_path = f"$.{stages_key}[{stage_index - 1}].actions[{raw_action_index - 1}]"
+
+                rows.append(
+                    {
+                        "playbook_file": playbook_file,
+                        "playbook_id": playbook_id,
+                        "playbook_name": playbook_name,
+                        "stage_index": str(stage_index),
+                        "stage_identifier": stage_identifier,
+                        "stage_name": stage_name,
+                        "raw_action_index": str(raw_action_index),
+                        "raw_action_id": raw_action_id,
+                        "action_vid": action_vid,
+                        "action_uuid": action_uuid,
+                        "action_name": action_name,
+                        "structural_json_path": structural_path,
+                        "canonical_action_key_candidate": canonical_key,
+                    }
+                )
+
+    rows.sort(key=lambda r: (r["playbook_id"], int(r["stage_index"]), int(r["raw_action_index"])))
+    return rows, issues
+
+
 def sha256_file(path: Path) -> str:
     digest = hashlib.sha256()
     with path.open("rb") as handle:
