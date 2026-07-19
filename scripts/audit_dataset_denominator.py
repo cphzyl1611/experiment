@@ -51,6 +51,7 @@ MARKDOWN_INVENTORY_FIELDS = [
     "match_status",
     "matched_raw_canonical_key",
     "missing_metadata_fields",
+    "source_file",
 ]
 
 LINEAGE_FIELDS = [
@@ -213,6 +214,100 @@ def build_raw_action_inventory(
 
     rows.sort(key=lambda r: (r["playbook_id"], int(r["stage_index"]), int(r["raw_action_index"])))
     return rows, issues
+
+
+_PLAYBOOK_HEADER_RE = re.compile(r"^##\s*剧本\s+(\d+)\s*[：:]\s*(.+?)\s*$")
+_STAGE_HEADER_RE = re.compile(r"^###\s*阶段\s*(\d+)\s*[：:]\s*(.+?)\s*$")
+_ATTRIBUTION_FIELDS_FOR_COMPLETENESS = ("attck_technique", "l4_code", "l4_name", "l1_domain", "stage_logic")
+
+
+def _split_table_row(line: str) -> list[str]:
+    stripped = line.strip()
+    if not stripped.startswith("|") or not stripped.endswith("|"):
+        return []
+    return [part.strip() for part in stripped.strip("|").split("|")]
+
+
+def _is_placeholder(value: str) -> bool:
+    return value.strip() in EMPTY_TOKENS
+
+
+def parse_markdown_attribution(text: str, source_file: str) -> list[dict]:
+    rows: list[dict] = []
+    current_playbook_id = ""
+    current_stage_identifier = ""
+    action_reference = 0
+
+    for line_number, raw_line in enumerate(text.splitlines(), start=1):
+        line = raw_line.strip()
+
+        playbook_match = _PLAYBOOK_HEADER_RE.match(line)
+        if playbook_match:
+            current_playbook_id = playbook_match.group(1)
+            current_stage_identifier = ""
+            action_reference = 0
+            continue
+
+        stage_match = _STAGE_HEADER_RE.match(line)
+        if stage_match:
+            stage_order = int(stage_match.group(1))
+            current_stage_identifier = f"S{stage_order:02d}"
+            action_reference = 0
+            continue
+
+        cells = _split_table_row(line)
+        if len(cells) < 9:
+            continue
+        if cells[0] == "动作" or set(cells[0]) <= {"-"}:
+            continue
+        if not current_playbook_id or not current_stage_identifier:
+            continue
+
+        action_reference += 1
+        (
+            action_name,
+            attck_technique,
+            l4_code,
+            l4_name,
+            l1_domain,
+            secondary_tags,
+            confidence,
+            attribution_reason,
+            stage_logic,
+        ) = cells[:9]
+
+        field_values = {
+            "attck_technique": attck_technique,
+            "l4_code": l4_code,
+            "l4_name": l4_name,
+            "l1_domain": l1_domain,
+            "stage_logic": stage_logic,
+        }
+        missing = [name for name in _ATTRIBUTION_FIELDS_FOR_COMPLETENESS if _is_placeholder(field_values[name])]
+
+        rows.append(
+            {
+                "source_row_number": line_number,
+                "playbook_reference": current_playbook_id,
+                "stage_reference": current_stage_identifier,
+                "action_reference": str(action_reference),
+                "action_name": action_name,
+                "attck_technique": attck_technique,
+                "l4_code": l4_code,
+                "l4_name": l4_name,
+                "l1_domain": l1_domain,
+                "secondary_tags": secondary_tags,
+                "confidence": confidence,
+                "attribution_reason": attribution_reason,
+                "stage_logic": stage_logic,
+                "match_status": "",
+                "matched_raw_canonical_key": "",
+                "missing_metadata_fields": ";".join(missing),
+                "source_file": source_file,
+            }
+        )
+
+    return rows
 
 
 def sha256_file(path: Path) -> str:

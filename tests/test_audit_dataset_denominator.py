@@ -117,5 +117,68 @@ class RawActionInventoryTests(unittest.TestCase):
         )
 
 
+class MarkdownAttributionInventoryTests(unittest.TestCase):
+    def test_parse_markdown_attribution_tracks_row_numbers_and_stage(self):
+        audit = load_audit()
+        text = (
+            "## 剧本 7000001：Fixture Playbook\n"
+            "\n"
+            "### 阶段1：Stage One\n"
+            "\n"
+            "| 动作 | ATT&CK技术 | 主归因L4代码 | 主归因L4名称 | L1域 | 次弱点标签 | 置信度 | 归因理由 | 阶段逻辑 |\n"
+            "|------|-----------|------------|------------|------|----------|------|--------|--------|\n"
+            "| Whoami | T1033 | 2.3.2.1 | Name | D2 | — | 高 | reason | Cluster |\n"
+        )
+        rows = audit.parse_markdown_attribution(text, "docs/交付物1_剧本分类表.md")
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["playbook_reference"], "7000001")
+        self.assertEqual(rows[0]["stage_reference"], "S01")
+        self.assertEqual(rows[0]["action_reference"], "1")
+        self.assertEqual(rows[0]["source_row_number"], 7)
+        self.assertEqual(rows[0]["action_name"], "Whoami")
+        self.assertEqual(rows[0]["attck_technique"], "T1033")
+        self.assertEqual(rows[0]["stage_logic"], "Cluster")
+
+    def test_parse_markdown_attribution_two_playbooks_multiple_stages(self):
+        audit = load_audit()
+        text = (
+            "## 剧本 7000001：First\n"
+            "### 阶段1：Stage One\n"
+            "| 动作 | ATT&CK技术 | 主归因L4代码 | 主归因L4名称 | L1域 | 次弱点标签 | 置信度 | 归因理由 | 阶段逻辑 |\n"
+            "|------|-----------|------------|------------|------|----------|------|--------|--------|\n"
+            "| Action A | T1001 | 1.1.1.1 | Name | D1 | — | 高 | r | OR |\n"
+            "### 阶段2：Stage Two\n"
+            "| 动作 | ATT&CK技术 | 主归因L4代码 | 主归因L4名称 | L1域 | 次弱点标签 | 置信度 | 归因理由 | 阶段逻辑 |\n"
+            "|------|-----------|------------|------------|------|----------|------|--------|--------|\n"
+            "| Action B | T1002 | 1.1.1.2 | Name | D1 | — | 高 | r | AND |\n"
+            "## 剧本 7000002：Second\n"
+            "### 阶段1：Stage One\n"
+            "| 动作 | ATT&CK技术 | 主归因L4代码 | 主归因L4名称 | L1域 | 次弱点标签 | 置信度 | 归因理由 | 阶段逻辑 |\n"
+            "|------|-----------|------------|------------|------|----------|------|--------|--------|\n"
+            "| Action C | T1003 | 1.1.1.3 | Name | D1 | — | 高 | r | Cluster |\n"
+        )
+        rows = audit.parse_markdown_attribution(text, "fixture.md")
+        self.assertEqual(len(rows), 3)
+        self.assertEqual([r["playbook_reference"] for r in rows], ["7000001", "7000001", "7000002"])
+        self.assertEqual([r["action_name"] for r in rows], ["Action A", "Action B", "Action C"])
+
+    def test_parse_markdown_attribution_flags_missing_metadata_placeholders(self):
+        audit = load_audit()
+        text = (
+            "## 剧本 7000001：Fixture\n"
+            "### 阶段1：Stage\n"
+            "| 动作 | ATT&CK技术 | 主归因L4代码 | 主归因L4名称 | L1域 | 次弱点标签 | 置信度 | 归因理由 | 阶段逻辑 |\n"
+            "|------|-----------|------------|------------|------|----------|------|--------|--------|\n"
+            "| Action A | — | — | — | — | — | 高 | r | — |\n"
+        )
+        rows = audit.parse_markdown_attribution(text, "fixture.md")
+        self.assertEqual(len(rows), 1)
+        fields = rows[0]["missing_metadata_fields"].split(";")
+        self.assertIn("attck_technique", fields)
+        self.assertIn("l4_code", fields)
+        self.assertIn("l1_domain", fields)
+        self.assertIn("stage_logic", fields)
+
+
 if __name__ == "__main__":
     unittest.main()
