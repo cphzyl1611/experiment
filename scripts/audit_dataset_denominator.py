@@ -573,6 +573,69 @@ def build_unmatched_records(
     return records
 
 
+def write_csv_rows(path: Path, rows: list[dict], fieldnames: list[str]) -> None:
+    path.parent.mkdir(parents=True, exist_ok=True)
+    with path.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=fieldnames, extrasaction="ignore")
+        writer.writeheader()
+        for row in rows:
+            writer.writerow({field: row.get(field, "") for field in fieldnames})
+
+
+def read_csv_dicts(path: Path) -> list[dict]:
+    if not path.exists():
+        raise MalformedInputError(f"{path}: required CSV input does not exist")
+    try:
+        with path.open("r", encoding="utf-8-sig", newline="") as handle:
+            return list(csv.DictReader(handle))
+    except (OSError, csv.Error) as exc:
+        raise MalformedInputError(f"{path}: {exc}") from exc
+
+
+def build_count_reconciliation(
+    *,
+    repo_commit: str,
+    input_hashes: dict[str, str],
+    raw_playbook_count: int,
+    raw_action_count: int,
+    markdown_row_count: int,
+    merged_record_count: int,
+    json_only_unmatched_count: int,
+    markdown_matched_count: int,
+    markdown_only_unmatched_count: int,
+    duplicate_action_id_count: int,
+    recommended_canonical_unit: str,
+) -> dict:
+    formula_holds = merged_record_count == markdown_row_count + json_only_unmatched_count
+    reproduced_1758 = markdown_row_count == 1758
+    reproduced_2375 = formula_holds and merged_record_count == 2375
+    return {
+        "repository_commit": repo_commit,
+        "input_file_hashes_sha256": input_hashes,
+        "raw_playbook_count": raw_playbook_count,
+        "raw_json_action_count": raw_action_count,
+        "markdown_attribution_row_count": markdown_row_count,
+        "markdown_matched_count": markdown_matched_count,
+        "markdown_only_unmatched_count": markdown_only_unmatched_count,
+        "merged_record_count": merged_record_count,
+        "json_only_unmatched_count": json_only_unmatched_count,
+        "duplicate_action_id_count": duplicate_action_id_count,
+        "reproduced_1758": reproduced_1758,
+        "reproduced_1758_formula": "markdown_attribution_row_count == 1758",
+        "reproduced_2375": reproduced_2375,
+        "reproduced_2375_formula": "merged_record_count == markdown_attribution_row_count + json_only_unmatched_count == 2375",
+        "reconciliation_formula_holds": formula_holds,
+        "recommended_canonical_action_unit": recommended_canonical_unit,
+    }
+
+
+def write_sha256sums(output_dir: Path, generated_files: list[Path]) -> None:
+    lines = []
+    for path in sorted(generated_files, key=lambda p: p.name):
+        lines.append(f"{sha256_file(path)}  {path.name}\n")
+    (output_dir / "SHA256SUMS").write_text("".join(lines), encoding="utf-8")
+
+
 def sha256_file(path: Path) -> str:
     digest = hashlib.sha256()
     with path.open("rb") as handle:
@@ -612,8 +675,138 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     return parser.parse_args(argv)
 
 
+def _resolve(base: Path, maybe_relative: Path) -> Path:
+    return maybe_relative if maybe_relative.is_absolute() else base / maybe_relative
+
+
 def main(argv: list[str] | None = None) -> int:
-    parse_args(argv)
+    args = parse_args(argv)
+    repo_root = args.repo_root.resolve()
+    output_dir = _resolve(repo_root, args.output_dir)
+    playbooks_dir = _resolve(repo_root, args.playbooks_dir)
+    markdown_source = _resolve(repo_root, args.markdown_source)
+    action_pool_csv = _resolve(repo_root, args.action_pool_csv)
+    feasibility_csv = _resolve(repo_root, args.feasibility_csv)
+    run_plan_csv = _resolve(repo_root, args.run_plan_csv)
+
+    try:
+        playbook_paths = discover_playbook_files(playbooks_dir)
+        if not playbook_paths:
+            raise MalformedInputError(f"{playbooks_dir}: no playbook JSON files found")
+        raw_rows, raw_issues = build_raw_action_inventory(playbook_paths, repo_root)
+
+        if not markdown_source.exists():
+            raise MalformedInputError(f"{markdown_source}: required markdown source does not exist")
+        markdown_text = markdown_source.read_text(encoding="utf-8")
+        markdown_rows = parse_markdown_attribution(markdown_text, _relative(markdown_source, repo_root))
+        matched_markdown_rows = match_markdown_rows(markdown_rows, raw_rows)
+
+        action_pool_rows = read_csv_dicts(action_pool_csv)
+        feasibility_rows = read_csv_dicts(feasibility_csv)
+        run_plan_rows = read_csv_dicts(run_plan_csv)
+    except MalformedInputError as exc:
+        print(f"FATAL: {exc}", file=sys.stderr)
+        return 1
+
+    raw_name_index = build_raw_name_index(raw_rows)
+    markdown_name_index = build_markdown_name_index(matched_markdown_rows)
+
+    lineage_rows = build_merged_record_lineage(action_pool_rows, raw_name_index, markdown_name_index)
+    multiplicity_rows = build_raw_action_multiplicity(raw_rows, lineage_rows, markdown_name_index)
+    duplicate_rows = build_duplicate_candidate_keys(raw_rows, action_pool_rows)
+    unmatched_rows = build_unmatched_records(matched_markdown_rows, multiplicity_rows, lineage_rows)
+
+    raw_playbook_count = len({row["playbook_id"] for row in raw_rows})
+    raw_action_count = len(raw_rows)
+    markdown_row_count = len(matched_markdown_rows)
+    merged_record_count = len(action_pool_rows)
+    origin_counts = {
+        "markdown_and_json_matched": 0,
+        "markdown_only_unmatched": 0,
+        "json_only_unmatched": 0,
+        "unknown_origin": 0,
+    }
+    for row in lineage_rows:
+        origin_counts[row["source_origin"]] = origin_counts.get(row["source_origin"], 0) + 1
+    duplicate_action_id_count = sum(
+        1 for row in duplicate_rows if row["candidate_key_type"] == "current_record_id"
+    )
+
+    try:
+        repo_commit = git_commit(repo_root)
+    except Exception:  # noqa: BLE001 - git metadata is best-effort, never fatal
+        repo_commit = "UNKNOWN"
+
+    input_hashes = {
+        _relative(markdown_source, repo_root): sha256_file(markdown_source),
+        _relative(action_pool_csv, repo_root): sha256_file(action_pool_csv),
+        _relative(feasibility_csv, repo_root): sha256_file(feasibility_csv),
+        _relative(run_plan_csv, repo_root): sha256_file(run_plan_csv),
+    }
+    for path in playbook_paths:
+        input_hashes[_relative(path, repo_root)] = sha256_file(path)
+
+    reconciliation = build_count_reconciliation(
+        repo_commit=repo_commit,
+        input_hashes=input_hashes,
+        raw_playbook_count=raw_playbook_count,
+        raw_action_count=raw_action_count,
+        markdown_row_count=markdown_row_count,
+        merged_record_count=merged_record_count,
+        json_only_unmatched_count=origin_counts["json_only_unmatched"],
+        markdown_matched_count=origin_counts["markdown_and_json_matched"],
+        markdown_only_unmatched_count=origin_counts["markdown_only_unmatched"],
+        duplicate_action_id_count=duplicate_action_id_count,
+        recommended_canonical_unit="playbook_id + stage_identifier + raw_action_index "
+        "(canonical_action_key_candidate, e.g. 6000002::S01::A001)",
+    )
+    reconciliation["raw_playbook_json_parse_issues"] = raw_issues
+    reconciliation["feasibility_row_count"] = len(feasibility_rows)
+    reconciliation["run_plan_row_count"] = len(run_plan_rows)
+
+    sorted_raw_rows = sorted(
+        raw_rows, key=lambda r: (r["playbook_id"], int(r["stage_index"]), int(r["raw_action_index"]))
+    )
+    sorted_markdown_rows = sorted(matched_markdown_rows, key=lambda r: r["source_row_number"])
+    sorted_lineage_rows = sorted(lineage_rows, key=lambda r: int(r["merged_row_number"]))
+    sorted_multiplicity_rows = sorted(multiplicity_rows, key=lambda r: r["canonical_action_key_candidate"])
+    sorted_duplicate_rows = sorted(
+        duplicate_rows, key=lambda r: (r["candidate_key_type"], r["candidate_key_value"])
+    )
+    sorted_unmatched_rows = sorted(
+        unmatched_rows, key=lambda r: (r["record_category"], r["source_identifier"])
+    )
+
+    output_dir.mkdir(parents=True, exist_ok=True)
+    written_files: list[Path] = []
+
+    def _write(name: str, rows: list[dict], fieldnames: list[str]) -> None:
+        path = output_dir / name
+        write_csv_rows(path, rows, fieldnames)
+        written_files.append(path)
+
+    _write("raw_playbook_inventory.csv", sorted_raw_rows, RAW_INVENTORY_FIELDS)
+    _write("markdown_attribution_inventory.csv", sorted_markdown_rows, MARKDOWN_INVENTORY_FIELDS)
+    _write("merged_record_lineage.csv", sorted_lineage_rows, LINEAGE_FIELDS)
+    _write("raw_action_multiplicity.csv", sorted_multiplicity_rows, MULTIPLICITY_FIELDS)
+    _write("duplicate_candidate_keys.csv", sorted_duplicate_rows, DUPLICATE_KEY_FIELDS)
+    _write("unmatched_records.csv", sorted_unmatched_rows, UNMATCHED_FIELDS)
+
+    reconciliation_path = output_dir / "count_reconciliation.json"
+    reconciliation_path.write_text(
+        json.dumps(reconciliation, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf-8"
+    )
+    written_files.append(reconciliation_path)
+
+    write_sha256sums(output_dir, written_files)
+
+    print(f"Raw playbooks: {raw_playbook_count}")
+    print(f"Raw JSON actions: {raw_action_count}")
+    print(f"Markdown attribution rows: {markdown_row_count}")
+    print(f"Merged/planning records: {merged_record_count}")
+    print(f"json_only_unmatched_count: {origin_counts['json_only_unmatched']}")
+    print(f"reproduced_1758: {reconciliation['reproduced_1758']}")
+    print(f"reproduced_2375: {reconciliation['reproduced_2375']}")
     return 0
 
 

@@ -342,5 +342,131 @@ class UnmatchedRecordsTests(unittest.TestCase):
         self.assertIn("raw_action_no_merged_record", categories)
 
 
+def _build_fixture_repo(root: Path, *, break_playbook_json: bool = False) -> None:
+    playbooks_dir = root / "APT数据集" / "playbooks"
+    playbooks_dir.mkdir(parents=True)
+    docs_dir = root / "docs"
+    docs_dir.mkdir(parents=True)
+    (root / "data" / "parsed").mkdir(parents=True)
+    (root / "data" / "feasibility").mkdir(parents=True)
+    (root / "data" / "run_plans").mkdir(parents=True)
+
+    playbook_payload = {
+        "vid": "7000001",
+        "name": "Fixture Playbook",
+        "pipeline": [
+            {
+                "step": 1,
+                "name": "Stage One",
+                "actions": [
+                    {"vid": "900001", "uuid": "u1", "name": "Whoami"},
+                    {"vid": "900002", "uuid": "u2", "name": "Ipconfig"},
+                ],
+            }
+        ],
+    }
+    playbook_path = playbooks_dir / "7000001.json"
+    if break_playbook_json:
+        playbook_path.write_text("{not valid json", encoding="utf-8")
+    else:
+        playbook_path.write_text(json.dumps(playbook_payload, ensure_ascii=False), encoding="utf-8")
+
+    markdown_text = (
+        "## 剧本 7000001：Fixture Playbook\n"
+        "### 阶段1：Stage One\n"
+        "| 动作 | ATT&CK技术 | 主归因L4代码 | 主归因L4名称 | L1域 | 次弱点标签 | 置信度 | 归因理由 | 阶段逻辑 |\n"
+        "|------|-----------|------------|------------|------|----------|------|--------|--------|\n"
+        "| Whoami | T1033 | 2.3.2.1 | Name | D2 | — | 高 | reason | Cluster |\n"
+    )
+    (docs_dir / "交付物1_剧本分类表.md").write_text(markdown_text, encoding="utf-8")
+
+    action_pool_fields = ["playbook_id", "stage_id", "action_id", "action_name", "source_file"]
+    action_pool_rows = [
+        {
+            "playbook_id": "7000001",
+            "stage_id": "S01",
+            "action_id": "900001",
+            "action_name": "Whoami",
+            "source_file": "docs/交付物1_剧本分类表.md; APT数据集/playbooks/7000001.json",
+        },
+        {
+            "playbook_id": "7000001",
+            "stage_id": "S01",
+            "action_id": "900002",
+            "action_name": "Ipconfig",
+            "source_file": "APT数据集/playbooks/7000001.json",
+        },
+    ]
+    with (root / "data" / "parsed" / "experiment_action_pool.csv").open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=action_pool_fields)
+        writer.writeheader()
+        writer.writerows(action_pool_rows)
+
+    for rel_path in ("data/feasibility/feasibility_labels.csv", "data/run_plans/run_plan.csv"):
+        with (root / rel_path).open("w", encoding="utf-8", newline="") as handle:
+            writer = csv.DictWriter(handle, fieldnames=action_pool_fields)
+            writer.writeheader()
+            writer.writerows(action_pool_rows)
+
+
+class WriteCsvRowsTests(unittest.TestCase):
+    def test_write_csv_rows_uses_plain_utf8_no_bom(self):
+        audit = load_audit()
+        with tempfile.TemporaryDirectory() as tmp:
+            path = Path(tmp) / "out.csv"
+            audit.write_csv_rows(path, [{"a": "1", "b": "主机"}], ["a", "b"])
+            raw_bytes = path.read_bytes()
+            self.assertFalse(raw_bytes.startswith(b"\xef\xbb\xbf"))
+            self.assertIn("主机".encode("utf-8"), raw_bytes)
+
+
+class MainOrchestrationTests(unittest.TestCase):
+    def _args(self, tmp_path: Path, output_dir: Path) -> list[str]:
+        return [
+            "--repo-root",
+            str(tmp_path),
+            "--output-dir",
+            str(output_dir),
+        ]
+
+    def test_main_fails_fast_on_malformed_playbook_json_without_writing_outputs(self):
+        audit = load_audit()
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            _build_fixture_repo(tmp_path, break_playbook_json=True)
+            output_dir = tmp_path / "audit_out"
+            rc = audit.main(self._args(tmp_path, output_dir))
+            self.assertNotEqual(rc, 0)
+            self.assertFalse(output_dir.exists() and any(output_dir.iterdir()))
+
+    def test_main_succeeds_and_is_deterministic_across_two_runs(self):
+        audit = load_audit()
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp)
+            _build_fixture_repo(tmp_path)
+            out1 = tmp_path / "out1"
+            out2 = tmp_path / "out2"
+            rc1 = audit.main(self._args(tmp_path, out1))
+            rc2 = audit.main(self._args(tmp_path, out2))
+            self.assertEqual(rc1, 0)
+            self.assertEqual(rc2, 0)
+
+            files1 = sorted(p.name for p in out1.iterdir())
+            files2 = sorted(p.name for p in out2.iterdir())
+            self.assertEqual(files1, files2)
+            for name in files1:
+                self.assertEqual(
+                    audit.sha256_file(out1 / name),
+                    audit.sha256_file(out2 / name),
+                    msg=f"{name} differs between runs",
+                )
+
+            reconciliation = json.loads((out1 / "count_reconciliation.json").read_text(encoding="utf-8"))
+            self.assertEqual(reconciliation["raw_json_action_count"], 2)
+            self.assertEqual(reconciliation["markdown_attribution_row_count"], 1)
+            self.assertEqual(reconciliation["merged_record_count"], 2)
+            self.assertEqual(reconciliation["json_only_unmatched_count"], 1)
+
+
 if __name__ == "__main__":
     unittest.main()
