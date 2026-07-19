@@ -310,6 +310,57 @@ def parse_markdown_attribution(text: str, source_file: str) -> list[dict]:
     return rows
 
 
+def build_raw_name_index(raw_rows: list[dict]) -> dict[tuple[str, str, str], list[str]]:
+    index: dict[tuple[str, str, str], list[str]] = {}
+    for row in raw_rows:
+        key = (row["playbook_id"], row["stage_identifier"], normalize_name(row["action_name"]))
+        index.setdefault(key, []).append(row["canonical_action_key_candidate"])
+    for candidates in index.values():
+        candidates.sort()
+    return index
+
+
+def known_playbook_ids(raw_rows: list[dict]) -> set[str]:
+    return {row["playbook_id"] for row in raw_rows}
+
+
+def known_stage_identifiers_by_playbook(raw_rows: list[dict]) -> dict[str, set[str]]:
+    result: dict[str, set[str]] = {}
+    for row in raw_rows:
+        result.setdefault(row["playbook_id"], set()).add(row["stage_identifier"])
+    return result
+
+
+def match_markdown_rows(markdown_rows: list[dict], raw_rows: list[dict]) -> list[dict]:
+    raw_name_index = build_raw_name_index(raw_rows)
+    playbook_ids = known_playbook_ids(raw_rows)
+    stages_by_playbook = known_stage_identifiers_by_playbook(raw_rows)
+
+    matched: list[dict] = []
+    for row in markdown_rows:
+        new_row = dict(row)
+        playbook_id = row["playbook_reference"]
+        stage_id = row["stage_reference"]
+
+        if playbook_id not in playbook_ids:
+            new_row["match_status"] = "PLAYBOOK_NOT_FOUND"
+            new_row["matched_raw_canonical_key"] = ""
+        elif stage_id not in stages_by_playbook.get(playbook_id, set()):
+            new_row["match_status"] = "STAGE_NOT_FOUND_IN_PLAYBOOK"
+            new_row["matched_raw_canonical_key"] = ""
+        else:
+            key = (playbook_id, stage_id, normalize_name(row["action_name"]))
+            candidates = raw_name_index.get(key, [])
+            if candidates:
+                new_row["match_status"] = "EXACT_MATCH"
+                new_row["matched_raw_canonical_key"] = candidates[0]
+            else:
+                new_row["match_status"] = "NO_EXACT_NAME_MATCH_IN_STAGE"
+                new_row["matched_raw_canonical_key"] = ""
+        matched.append(new_row)
+    return matched
+
+
 def sha256_file(path: Path) -> str:
     digest = hashlib.sha256()
     with path.open("rb") as handle:

@@ -180,5 +180,81 @@ class MarkdownAttributionInventoryTests(unittest.TestCase):
         self.assertIn("stage_logic", fields)
 
 
+def _raw_row(playbook_id, stage_identifier, raw_action_index, action_name, **overrides):
+    row = {
+        "playbook_file": f"{playbook_id}.json",
+        "playbook_id": playbook_id,
+        "playbook_name": "",
+        "stage_index": str(int(stage_identifier[1:])),
+        "stage_identifier": stage_identifier,
+        "stage_name": "",
+        "raw_action_index": str(raw_action_index),
+        "raw_action_id": f"v{raw_action_index}",
+        "action_vid": f"v{raw_action_index}",
+        "action_uuid": f"u{raw_action_index}",
+        "action_name": action_name,
+        "structural_json_path": "$.pipeline[0].actions[0]",
+        "canonical_action_key_candidate": f"{playbook_id}::{stage_identifier}::A{raw_action_index:03d}",
+    }
+    row.update(overrides)
+    return row
+
+
+def _md_row(playbook_id, stage_identifier, action_reference, action_name, **overrides):
+    row = {
+        "source_row_number": 1,
+        "playbook_reference": playbook_id,
+        "stage_reference": stage_identifier,
+        "action_reference": str(action_reference),
+        "action_name": action_name,
+        "attck_technique": "T1000",
+        "l4_code": "1.1.1.1",
+        "l4_name": "name",
+        "l1_domain": "D1",
+        "secondary_tags": "—",
+        "confidence": "高",
+        "attribution_reason": "r",
+        "stage_logic": "OR",
+        "match_status": "",
+        "matched_raw_canonical_key": "",
+        "missing_metadata_fields": "",
+        "source_file": "fixture.md",
+    }
+    row.update(overrides)
+    return row
+
+
+class MatchMarkdownRowsTests(unittest.TestCase):
+    def test_exact_match_within_stage(self):
+        audit = load_audit()
+        raw_rows = [_raw_row("7000001", "S01", 1, "Whoami")]
+        md_rows = [_md_row("7000001", "S01", 1, "Whoami")]
+        result = audit.match_markdown_rows(md_rows, raw_rows)
+        self.assertEqual(result[0]["match_status"], "EXACT_MATCH")
+        self.assertEqual(result[0]["matched_raw_canonical_key"], "7000001::S01::A001")
+
+    def test_no_exact_match_in_stage(self):
+        audit = load_audit()
+        raw_rows = [_raw_row("7000001", "S01", 1, "Different Name")]
+        md_rows = [_md_row("7000001", "S01", 1, "Whoami")]
+        result = audit.match_markdown_rows(md_rows, raw_rows)
+        self.assertEqual(result[0]["match_status"], "NO_EXACT_NAME_MATCH_IN_STAGE")
+        self.assertEqual(result[0]["matched_raw_canonical_key"], "")
+
+    def test_stage_not_found_in_playbook(self):
+        audit = load_audit()
+        raw_rows = [_raw_row("7000001", "S01", 1, "Whoami")]
+        md_rows = [_md_row("7000001", "S02", 1, "Whoami")]
+        result = audit.match_markdown_rows(md_rows, raw_rows)
+        self.assertEqual(result[0]["match_status"], "STAGE_NOT_FOUND_IN_PLAYBOOK")
+
+    def test_playbook_not_found(self):
+        audit = load_audit()
+        raw_rows = [_raw_row("7000001", "S01", 1, "Whoami")]
+        md_rows = [_md_row("9999999", "S01", 1, "Whoami")]
+        result = audit.match_markdown_rows(md_rows, raw_rows)
+        self.assertEqual(result[0]["match_status"], "PLAYBOOK_NOT_FOUND")
+
+
 if __name__ == "__main__":
     unittest.main()
